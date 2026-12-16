@@ -3,3 +3,10 @@ beautifulsoup4>=4.12
 yarl>=1.9
 huggingface_hub>=0.24
 PyYAML>=6
+httpx>=0.29
+openai>=3.61
+pydantic>=2.14
+pypdf>=7.2
+PySocks>=1.7
+stirrup==0.2.2
+trafilatura>=2.4

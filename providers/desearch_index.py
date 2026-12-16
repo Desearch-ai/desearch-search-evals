@@ -74,15 +74,3 @@ async def search(session, question, profile, key):
         "confidence": raw.get("confidence"),
         "elapsed_seconds": time.monotonic() - started,
     }
-
-
-async def document(session, url, profile, key):
-    """Full text of an indexed page, or None when the corpus does not hold it."""
-    status, raw = await _post(
-        session, profile["base_url"].rstrip("/") + "/v1/document", {"url": url}, key
-    )
-    if status == 404:
-        return None
-    if status != 200:
-        raise RuntimeError(f"Desearch index returned {status}")
-    return raw.get("text") or ""

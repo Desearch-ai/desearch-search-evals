@@ -1,8 +1,48 @@
 # Desearch Search Evals
 
-Compare ranked search results from Desearch, Exa, Parallel, Perplexity and Tavily on
-questions with verified answers. A question counts as answered when at least one of a
-provider's top results states the verified answer, whichever publisher it comes from.
+Compare web search APIs for AI agents.
+
+| | Agent benchmarks | Search-only benchmarks |
+| --- | --- | --- |
+| Question | Does an agent using this search reach the right answer? | Do the top results state the right answer? |
+| Method | One fixed agent searches, reads pages and answers | Each question is searched once, no agent |
+| Benchmarks | BrowseComp, DeepSearchQA, AA-Omniscience, FRAMES | SimpleQA Verified, SealQA, FRAMES, news |
+| Providers | Desearch, Exa, Parallel, Octen, Tavily | Desearch, Exa, Parallel, Perplexity, Tavily |
+| Start | [Quick start](#agent-benchmarks) | [Search-only benchmarks](#search-only-benchmarks) |
+
+## Setup
+
+Python 3.12 or newer.
+
+```bash
+python -m pip install -r requirements.txt
+cp .env.example .env
+```
+
+Fill in the keys you need: `OPENAI_API_KEY` for the agent benchmarks, `OPENROUTER_API_KEY` for
+the search-only judge and Perplexity, and one key per provider you test. `HF_TOKEN` is only for
+publishing.
+
+## Agent benchmarks
+
+Try two questions, then run a full set with each provider and compare:
+
+```bash
+python -m agents run --benchmark aa_omniscience --provider exa --limit 2 --name trial
+python -m agents run --benchmark aa_omniscience --provider exa --set heldout50
+python -m agents run --benchmark aa_omniscience --provider desearch --set heldout50
+python -m agents compare aa_omniscience/exa/default aa_omniscience/desearch/default
+```
+
+An interrupted run continues when you run the same command again. The model, prompts, limits,
+page reader and judge are the same for every provider. [Agent benchmarks](docs/agentic-benchmarks.md)
+covers the method, cost per question, how to read the results, what Desearch has indexed, and how
+to add a provider.
+
+## Search-only benchmarks
+
+A question counts as answered when at least one of a provider's top results states the
+verified answer, whichever publisher it comes from.
 
 ```text
 Freeze questions with verified answers
@@ -16,18 +56,9 @@ Report hit@1/5/10, then calibrate the judge against human labels
 Export results for the UI and, separately, publish
 ```
 
-## Setup
+### 1. Freeze questions
 
-```bash
-python -m pip install -r requirements.txt
-cp .env.example .env
-```
-
-Set `EXA_API_KEY`, `PARALLEL_API_KEY`, `TAVILY_API_KEY` and `OPENROUTER_API_KEY` (Perplexity search and the judge). Set `HF_TOKEN` for publishing.
-
-## 1. Freeze questions
-
-### Public benchmark: SimpleQA Verified
+#### Public benchmark: SimpleQA Verified
 
 ```bash
 python -m scripts.prepare_benchmark \
@@ -42,7 +73,7 @@ The importer keeps the official wording and answers, including tolerances such a
 `(or collier)` and `(acceptable range: anything between 198 and 202)`. It uses only the
 held-out partition for evaluation and never filters questions by index coverage.
 
-### News: one question per event
+#### News: one question per event
 
 ```bash
 python -m scripts.prepare_news \
@@ -60,7 +91,7 @@ independent owners state its answer, and has a second model verify it. `--exclud
 keeps events used for pilots or calibration out of the evaluation set. See
 [news sampling](docs/news-sampling.md) for what these questions can and cannot show.
 
-## 2. Run searches and grading
+### 2. Run searches and grading
 
 ```bash
 python -m scripts.run_benchmark \
@@ -82,7 +113,7 @@ Desearch results are produced by the Desearch index and imported as frozen files
 Run the same command to resume. Searches, page fetches and judge calls are cached.
 Use a new run directory when questions or provider profiles change.
 
-## 3. Calibrate the judge
+### 3. Calibrate the judge
 
 Scores are not published until the judge has been checked against human labels drawn
 from the same run.
@@ -101,7 +132,7 @@ the judge's verdict. Model pre-labels are suggestions for the reviewer, never la
 The report then states the judge's precision on counted hits and the share of rejected
 results that did state the answer, weighted by group size.
 
-## 4. Export, view and publish
+### 4. Export, view and publish
 
 ```bash
 python -m scripts.upload_to_hf --run runs/news/run --dry-run
@@ -130,7 +161,7 @@ cd ui && npm run data:fetch -- ../runs/hf-bundle
 python -m scripts.upload_to_hf --bundle ... --upload
 ```
 
-## Providers and modes
+### Providers and modes
 
 | Provider | Transport | Modes |
 | --- | --- | --- |
@@ -143,7 +174,7 @@ python -m scripts.upload_to_hf --bundle ... --upload
 Every profile gets the same question text, returns up to 10 results and sends no date
 filters. Deep-research and generated-answer products are excluded.
 
-## Scores
+### Scores
 
 | Metric | Meaning |
 | --- | --- |
@@ -154,24 +185,15 @@ filters. Deep-research and generated-answer products are excluded.
 Any publisher counts and repeated coverage adds nothing. Failed and empty searches score
 zero and stay in the denominator. Pages that copy a benchmark's own questions earn no
 credit. These scores measure whether results carry the answer, not recall over every
-relevant page on the web. See the [evaluation protocol](docs/source-evaluation.md).
-
-## Agentic benchmarks
-
-BrowseComp ships no reference URLs, so retrieval cannot be scored: finding the page is the
-task. Those benchmarks run an agent that searches, reads pages and submits one answer, with
-the model, turn budget, page fetcher and judge identical across providers, so the search API
-is the only variable. See [agentic benchmarks](docs/agentic-benchmarks.md).
-
-```bash
-python -m scripts.run_agent_benchmark --questions runs/browsecomp/dataset/questions100.jsonl \
-  --config configs/agent_browsecomp.json --run runs/browsecomp/run100 --grader exact
-```
+relevant page on the web. Desearch has added public pages that answer SimpleQA Verified,
+SealQA and FRAMES questions to its index, so those sets favour it. See the [evaluation protocol](docs/source-evaluation.md).
 
 ## Structure
 
 ```text
-providers/          API calls, mode validation, local imports
+agents/             Agent benchmarks: agent, search tools, datasets, graders, command line
+questions/agent/    Question ids of the agent benchmarks
+providers/          Search-only: API calls, mode validation, local imports
 evaluators/         Answer matching, judge prompt, grading, page fetching, reports
 scripts/            Question preparation, runner, calibration, publishing
 configs/            Provider profiles
@@ -190,4 +212,5 @@ python -m pytest
 
 ## License
 
-Code: MIT. Dataset licensing follows the source dataset.
+Code: MIT. Dataset licensing follows the source dataset. [NOTICE](NOTICE) lists the grading prompts
+and code taken from other projects.
