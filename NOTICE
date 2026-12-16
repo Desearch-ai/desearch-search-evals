@@ -1,0 +1,52 @@
+desearch-search-evals includes material from the following projects.
+
+1. exa-labs/benchmarks
+   The BrowseComp, DeepSearchQA and AA-Omniscience graders, the judge client
+   behaviour and the pinned-source loaders in search_evals/graders.py and search_evals/datasets.py
+   are ported from https://github.com/exa-labs/benchmarks.
+
+   MIT License
+
+   Copyright (c) 2025 Exa Labs
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+2. openai/simple-evals (MIT License)
+   The BrowseComp query template and the decryption scheme of the BrowseComp test set:
+   https://github.com/openai/simple-evals/blob/main/browsecomp_eval.py
+
+3. centerforaisafety/hle (MIT License)
+   The BrowseComp judge template, as used by simple-evals:
+   https://github.com/centerforaisafety/hle/blob/main/hle_eval/run_judge_results.py
+
+4. DeepSearchQA (Google DeepMind)
+   The DeepSearchQA judge prompt is from Appendix A of the paper:
+   https://storage.googleapis.com/deepmind-media/DeepSearchQA/DeepSearchQA_benchmark_paper.pdf
+   Dataset: https://huggingface.co/datasets/google/deepsearchqa
+
+5. AA-Omniscience (Artificial Analysis, Apache-2.0 dataset)
+   The grader template in search_evals/templates/aa_omniscience_grader.txt follows the
+   AA-Omniscience paper. Dataset: https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public
+
+6. perplexityai/search_evals (MIT License)
+   The FRAMES autorater prompt (FRAMES paper, Fig. 6), from commit ddab108:
+   https://github.com/perplexityai/search_evals
+
+7. Datasets, downloaded at run time and never redistributed: BrowseComp (MIT),
+   DeepSearchQA, AA-Omniscience (Apache-2.0) and FRAMES (Apache-2.0).
