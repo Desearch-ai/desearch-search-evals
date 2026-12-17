@@ -1,0 +1,342 @@
+{
+ "model": "gpt-5.6-luna",
+ "turns": 25,
+ "prices": {
+  "desearch": 0.003,
+  "exa": 0.007,
+  "parallel": 0.005,
+  "tavily": 0.008
+ },
+ "benchmarks": [
+  {
+   "id": "aa_omniscience",
+   "label": "AA-Omniscience",
+   "metric": "Correct answers",
+   "questions": 600,
+   "browse": true,
+   "providers": [
+    {
+     "provider": "desearch",
+     "score": 0.8966666666666666,
+     "margin": 0.024356572768701207,
+     "searches": 2.8916666666666666,
+     "tokens": 62799.13,
+     "search_s": 1.940128530259366,
+     "cost": 0.008675,
+     "task_s": 23.314331666666664,
+     "level": true,
+     "note": "Own index"
+    },
+    {
+     "provider": "exa",
+     "score": 0.9083333333333333,
+     "margin": 0.023108460084387106,
+     "searches": 2.8133333333333335,
+     "tokens": 56930.15666666667,
+     "search_s": 2.099286137440758,
+     "cost": 0.019658333333333333,
+     "task_s": 21.797875,
+     "level": true
+    },
+    {
+     "provider": "parallel",
+     "score": 0.9116666666666666,
+     "margin": 0.022726000282755215,
+     "searches": 1.875,
+     "tokens": 34762.465,
+     "search_s": 2.201633777777778,
+     "cost": 0.009375,
+     "task_s": 19.109658333333332,
+     "level": true
+    },
+    {
+     "provider": "tavily",
+     "score": 0.8716666666666667,
+     "margin": 0.026762421276719198,
+     "searches": 4.7716666666666665,
+     "tokens": 102516.55833333333,
+     "search_s": 1.2827170799860288,
+     "cost": 0.03812,
+     "task_s": 23.87183333333333,
+     "level": false,
+     "note": "Basic search"
+    }
+   ]
+  },
+  {
+   "id": "dsqa",
+   "label": "DeepSearchQA",
+   "metric": "F1 score",
+   "questions": 900,
+   "browse": true,
+   "providers": [
+    {
+     "provider": "desearch",
+     "score": 0.8215871888310065,
+     "margin": 0.019536584264916036,
+     "searches": 12.597777777777777,
+     "tokens": 276840.3822222222,
+     "search_s": 1.1671889222085023,
+     "cost": 0.03779333333333334,
+     "task_s": 60.33145111111111,
+     "level": false,
+     "note": "Own index"
+    },
+    {
+     "provider": "exa",
+     "score": 0.8355340385406921,
+     "margin": 0.01921712584588902,
+     "searches": 9.636666666666667,
+     "tokens": 189079.34333333332,
+     "search_s": 2.2342544678888503,
+     "cost": 0.06645333333333334,
+     "task_s": 58.98979666666667,
+     "level": true
+    },
+    {
+     "provider": "parallel",
+     "score": 0.8433599698156614,
+     "margin": 0.01830851601233568,
+     "searches": 5.546666666666667,
+     "tokens": 125974.40777777777,
+     "search_s": 2.5261374198717945,
+     "cost": 0.027733333333333336,
+     "task_s": 49.84169888888889,
+     "level": true
+    },
+    {
+     "provider": "tavily",
+     "score": 0.8119942000719707,
+     "margin": 0.020034384979173297,
+     "searches": 14.213333333333333,
+     "tokens": 314636.18888888886,
+     "search_s": 1.2861235928705441,
+     "cost": 0.11273777777777777,
+     "task_s": 60.915083333333335,
+     "level": false,
+     "note": "Basic search"
+    }
+   ]
+  },
+  {
+   "id": "browsecomp",
+   "label": "BrowseComp",
+   "metric": "Correct answers",
+   "questions": 200,
+   "browse": false,
+   "providers": [
+    {
+     "provider": "desearch",
+     "score": 0.735,
+     "margin": 0.06131915191813891,
+     "searches": 27.22,
+     "tokens": 682813.695,
+     "search_s": 1.6134379132990448,
+     "cost": 0.08166000000000001,
+     "task_s": 97.46874,
+     "level": true,
+     "note": "Own index"
+    },
+    {
+     "provider": "exa",
+     "score": 0.795,
+     "margin": 0.056090592552266026,
+     "searches": 18.78,
+     "tokens": 455757.68,
+     "search_s": 2.5433491344873502,
+     "cost": 0.13132,
+     "task_s": 90.90718000000001,
+     "level": true
+    },
+    {
+     "provider": "parallel",
+     "score": 0.77,
+     "margin": 0.05847077008877058,
+     "searches": 8.23,
+     "tokens": 250200.12,
+     "search_s": 2.3110030376670716,
+     "cost": 0.04115,
+     "task_s": 64.56968499999999,
+     "level": true
+    },
+    {
+     "provider": "tavily",
+     "score": 0.52,
+     "margin": 0.06924100519201032,
+     "searches": 33.005,
+     "tokens": 964687.945,
+     "search_s": 1.2458689592485988,
+     "cost": 0.26388,
+     "task_s": 110.19918,
+     "level": false,
+     "note": "Basic search"
+    }
+   ]
+  },
+  {
+   "id": "frames",
+   "label": "FRAMES",
+   "metric": "Correct answers",
+   "questions": 100,
+   "browse": true,
+   "providers": [
+    {
+     "provider": "desearch",
+     "score": 0.88,
+     "margin": 0.06401333194473371,
+     "searches": 5.78,
+     "tokens": 72363.15,
+     "search_s": 1.6816487889273357,
+     "cost": 0.01734,
+     "task_s": 28.89844,
+     "level": true,
+     "note": "Own index"
+    },
+    {
+     "provider": "exa",
+     "score": 0.91,
+     "margin": 0.05637420428787363,
+     "searches": 4.06,
+     "tokens": 42981.76,
+     "search_s": 1.201448275862069,
+     "cost": 0.02842,
+     "task_s": 26.02925,
+     "level": true
+    },
+    {
+     "provider": "parallel",
+     "score": 0.89,
+     "margin": 0.061635343396103145,
+     "searches": 2.52,
+     "tokens": 34588.47,
+     "search_s": 1.557420634920635,
+     "cost": 0.0126,
+     "task_s": 23.88121,
+     "level": true
+    },
+    {
+     "provider": "tavily",
+     "score": 0.87,
+     "margin": 0.06591547314553692,
+     "searches": 5.6,
+     "tokens": 59690.77,
+     "search_s": 1.195567857142857,
+     "cost": 0.044800000000000006,
+     "task_s": 24.58743,
+     "level": true,
+     "note": "Basic search"
+    }
+   ]
+  },
+  {
+   "id": "sealqa",
+   "label": "SealQA",
+   "metric": "Correct answers",
+   "questions": 100,
+   "browse": true,
+   "providers": [
+    {
+     "provider": "desearch",
+     "level": true,
+     "score": 0.76,
+     "margin": 0.08370829349592548,
+     "searches": 6.16,
+     "tokens": 93534.52,
+     "search_s": 1.7065243506493508,
+     "task_s": 37.977239999999995,
+     "cost": 0.01848,
+     "note": "Own index"
+    },
+    {
+     "provider": "exa",
+     "level": true,
+     "score": 0.71,
+     "margin": 0.08893736222758128,
+     "searches": 4.53,
+     "tokens": 70751.26,
+     "search_s": 0.8463907284768212,
+     "task_s": 33.895900000000005,
+     "cost": 0.03171
+    },
+    {
+     "provider": "parallel",
+     "level": true,
+     "score": 0.7,
+     "margin": 0.08981848362113448,
+     "searches": 3.25,
+     "tokens": 59015.24,
+     "search_s": 0.8666799999999999,
+     "task_s": 31.003040000000002,
+     "cost": 0.01625
+    },
+    {
+     "provider": "tavily",
+     "score": 0.63,
+     "margin": 0.09462964440385475,
+     "searches": 7.12,
+     "tokens": 130780.57,
+     "search_s": 1.2980758426966292,
+     "cost": 0.05688,
+     "task_s": 35.50147,
+     "level": false,
+     "note": "Basic search"
+    }
+   ]
+  },
+  {
+   "id": "simpleqa_verified",
+   "label": "SimpleQA Verified",
+   "metric": "Correct answers",
+   "questions": 100,
+   "browse": true,
+   "providers": [
+    {
+     "provider": "desearch",
+     "level": true,
+     "score": 1.0,
+     "margin": 0.0,
+     "searches": 2.1,
+     "tokens": 18556.7,
+     "search_s": 1.6374619047619048,
+     "task_s": 22.42141,
+     "cost": 0.0063,
+     "note": "Own index"
+    },
+    {
+     "provider": "exa",
+     "level": true,
+     "score": 0.99,
+     "margin": 0.01950175376728976,
+     "searches": 1.55,
+     "tokens": 12816.17,
+     "search_s": 0.843941935483871,
+     "task_s": 16.98055,
+     "cost": 0.01085
+    },
+    {
+     "provider": "parallel",
+     "level": true,
+     "score": 1.0,
+     "margin": 0.0,
+     "searches": 1.27,
+     "tokens": 14304.97,
+     "search_s": 0.8584881889763779,
+     "task_s": 15.8424,
+     "cost": 0.00635
+    },
+    {
+     "provider": "tavily",
+     "score": 1.0,
+     "margin": 0.0,
+     "searches": 2.45,
+     "tokens": 19896.29,
+     "search_s": 1.239681632653061,
+     "cost": 0.0196,
+     "task_s": 13.82502,
+     "level": true,
+     "note": "Basic search"
+    }
+   ]
+  }
+ ]
+}

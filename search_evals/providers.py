@@ -59,6 +59,7 @@ class Provider:
     headers: ClassVar[dict[str, str]] = {}
     params: type[BaseModel] = Query
     description = ""
+    list_price = 0.0
 
     def __init__(self):
         self.key = os.environ.get(self.key_env, "")
@@ -120,6 +121,7 @@ class Desearch(Provider):
     key_env = "DESEARCH_API_KEY"
     key_header = "Authorization"
     url = "https://api.desearch.ai/search"
+    list_price = 0.003
     description = (
         "Search the web. Returns up to 10 results with title, url, date and highlights."
     )
@@ -143,6 +145,7 @@ class Exa(Provider):
     name = "exa"
     key_env = "EXA_API_KEY"
     url = "https://api.exa.ai/search"
+    list_price = 0.007
     headers: ClassVar = {"Exa-Beta": "dynamic-highlights-2026-08-28"}
     description = (
         "Search the web. Returns up to 10 results with title, url, date and highlights."
@@ -212,7 +215,7 @@ class Tavily(Provider):
     key_header = "Authorization"
     key_prefix = "Bearer "
     url = "https://api.tavily.com/search"
-    credit_price = 0.008
+    list_price = 0.008
     description = (
         "Search the web. Returns up to 10 results with title, url, date and excerpts."
     )
@@ -232,7 +235,7 @@ class Tavily(Provider):
             {k: v for k, v in row.items() if v is not None}
             for row in data.get("results") or []
         ]
-        return Found(results=results, ms=ms, cost=self.credit_price * credits)
+        return Found(results=results, ms=ms, cost=self.list_price * credits)
 
     @staticmethod
     def fields(result: dict) -> tuple[str, str, str]:
