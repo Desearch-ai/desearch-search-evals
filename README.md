@@ -9,6 +9,13 @@ changes, so the provider with the highest score gave the agent the best results.
 
 **Benchmarks:** BrowseComp, DeepSearchQA, AA-Omniscience, FRAMES
 
+## Our results
+
+The [results page](https://22.desearch.ai) compares Desearch, Exa, Parallel and Tavily. Its source and
+data are in [`ui/`](ui/README.md). It also shows SealQA and SimpleQA Verified, run with the same agent;
+the command below does not include those two yet. Desearch was called on its own index directly, so a
+run through its public API can score differently.
+
 ## Run it
 
 You need [uv](https://docs.astral.sh/uv/getting-started/installation/).
@@ -52,6 +59,7 @@ Answers are saved as they finish. If you stop, run the same command to continue.
 | `--concurrency 8` | Questions at a time per provider, 4 by default |
 | `--out results-2` | Another results folder |
 | `--report` | Show the leaderboard without running anything |
+| `--page ui/public/data` | Also write the data for the [results page](ui/README.md) |
 
 ## Cost
 

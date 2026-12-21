@@ -7,7 +7,7 @@ import asyncio
 import os
 from pathlib import Path
 
-from search_evals import leaderboard, run
+from search_evals import leaderboard, run, site
 from search_evals.datasets import SourceError, sample
 from search_evals.providers import PROVIDERS
 from search_evals.settings import BENCHMARKS, TYPICAL_INPUT_TOKENS
@@ -65,6 +65,9 @@ def parse(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--report", action="store_true", help="show the leaderboard without running"
     )
+    parser.add_argument(
+        "--page", type=Path, metavar="FOLDER", help="also write the results page's data"
+    )
     return parser.parse_args(argv)
 
 
@@ -114,6 +117,10 @@ def execute(args: argparse.Namespace) -> None:
     text = leaderboard.build(args.out, names, questions)
     (args.out / "leaderboard.md").write_text(text)
     print(f"\n{text}\nSaved to {args.out / 'leaderboard.md'}")
+
+    if args.page:
+        site.write(args.out, names, questions, args.page)
+        print(f"Page data saved to {args.page}")
 
 
 def main(argv: list[str] | None = None) -> None:

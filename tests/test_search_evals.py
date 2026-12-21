@@ -8,7 +8,7 @@ import pytest
 from pydantic import BaseModel
 from stirrup.core.models import AssistantMessage, TokenUsage, ToolCall
 
-from search_evals import agent, cli, datasets, graders, leaderboard, run, settings
+from search_evals import agent, cli, datasets, graders, leaderboard, run, settings, site
 from search_evals.agent import FetchParams, Trace, make_tools
 from search_evals.datasets import Task
 from search_evals.leaks import leaked
@@ -501,3 +501,20 @@ def test_a_question_over_the_time_limit_is_saved_as_unanswered(scripted, monkeyp
     saved = asyncio.run(agent.answer("frames", Task("q1", "Q", "A", {}), scripted))
 
     assert saved["timed_out"] and saved["answer"] == ""
+
+
+def test_the_page_gets_shared_questions_and_no_browsecomp_text(tmp_path, monkeypatch):
+    questions = {i: Task(i, "Secret?", "Hidden", {}) for i in ("q1", "q2")}
+    monkeypatch.setattr(site, "tasks", lambda benchmark: questions)
+    for provider, ids in {"exa": ("q1", "q2"), "parallel": ("q1",)}.items():
+        for task_id in ids:
+            path = run.answer_path(tmp_path, "browsecomp", provider, task_id)
+            run.write_json(path, record(task_id, "Hidden") | {"score": 1.0})
+
+    folder = tmp_path / "data"
+    site.write(tmp_path, ["exa", "parallel"], {"browsecomp": ["q1", "q2"]}, folder)
+
+    summary = json.loads((folder / "summary.json").read_text())
+    assert summary["benchmarks"][0]["questions"] == 1
+    assert not (folder / "browsecomp.json").exists()
+    assert "Secret?" not in (folder / "summary.json").read_text()
