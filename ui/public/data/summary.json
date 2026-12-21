@@ -127,13 +127,13 @@
    "providers": [
     {
      "provider": "desearch",
-     "score": 0.735,
-     "margin": 0.06131915191813891,
-     "searches": 27.22,
-     "tokens": 682813.695,
-     "search_s": 1.6134379132990448,
-     "cost": 0.08166000000000001,
-     "task_s": 97.46874,
+     "score": 0.745,
+     "margin": 0.060407282673532,
+     "searches": 22.595,
+     "tokens": 621395.135,
+     "search_s": 2.0466503651250276,
+     "cost": 0.067785,
+     "task_s": 83.118395,
      "level": true,
      "note": "Own index"
     },
