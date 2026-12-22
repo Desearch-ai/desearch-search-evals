@@ -32,6 +32,20 @@
      "searches": 5,
      "turns": 5,
      "seconds": 26.434
+    },
+    "you": {
+     "answer": "**0 people.** Mishary Alafasy is described as receiving the **first** Arab Creativity Oscar (on October 25, 2008), so no one won that award before him. [Tawthiq profile](https://tawthiq.org/en/people/mishary-bin-rashid-alafasy)",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 15.274
+    },
+    "linkup": {
+     "answer": "0 people. Mishary Alafasy received the **first** Arab Creativity Oscar on October 25, 2008, so no one won it before him. Source: [Sphere’s biography of Mishary Alafasy](https://sphere.al/en/artists/artist-6nd2oiKS), which cites KUNA.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 6,
+     "seconds": 23.642
     }
    }
   },
@@ -67,6 +81,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 9.671
+    },
+    "you": {
+     "answer": "Dora Altbir Drullinsky won Chile’s National Prize for Exact Sciences in 2019, recognized for her contributions to nanoscience and nanotechnology.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 11.903
+    },
+    "linkup": {
+     "answer": "Dora Altbir Drullinsky won Chile’s 2019 National Prize for Exact Sciences, recognizing her contributions to physics, nanoscience, and nanotechnology. The Chilean Ministry of Education announced her unanimous selection on August 27, 2019: https://www.mineduc.cl/dora-altbir-premio-nacional-de-ciencias-exactas-2019/",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 10.441
     }
    }
   },
@@ -102,6 +130,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 13.904
+    },
+    "you": {
+     "answer": "The 2007 *Ys ORIGIN* Original Soundtrack has **37 tracks** in total—19 on Disc 1 and 18 on Disc 2. This is corroborated by Spotify’s album listing (“37 songs”) and the detailed tracklists from KHInsider and MusicBrainz.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.859
+    },
+    "linkup": {
+     "answer": "The 2007 *Ys Origin Original Sound Track* contains **37 tracks** across two discs. Apple Music lists it as 37 songs, and the track listings contain 19 tracks on Disc 1 plus 18 on Disc 2.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 11.188
     }
    }
   },
@@ -137,6 +179,20 @@
      "searches": 1,
      "turns": 2,
      "seconds": 7.168
+    },
+    "you": {
+     "answer": "Rosalía released the EP *Fucking Money Man* in 2019.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 5.843
+    },
+    "linkup": {
+     "answer": "Rosalía released the EP **_Fucking Money Man_** in 2019.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 5.681
     }
    }
   },
@@ -172,6 +228,20 @@
      "searches": 3,
      "turns": 4,
      "seconds": 13.866
+    },
+    "you": {
+     "answer": "William Lawrence Morrison graduated from the University of Sydney in **1949**, earning a degree in economics. This is recorded by the Encyclopedia of Australian Science and Innovation, which identifies the 1949 education entry as an economics degree at Sydney University.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 12.933
+    },
+    "linkup": {
+     "answer": "William Lawrence Morrison graduated with an honours degree in economics from the University of Sydney in **1949**.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 10.786
     }
    }
   },
@@ -207,6 +277,20 @@
      "searches": 1,
      "turns": 4,
      "seconds": 12.646
+    },
+    "you": {
+     "answer": "Bihar was awarded international recognition at COP28 for its afforestation efforts, particularly through the Jal-Jeevan-Hariyali Abhiyan. (Sources: [The Hindu](https://www.thehindu.com/news/national/bihar-receives-global-acclaim-at-cop-28-for-afforestation-initiatives/article67598694.ece); [India Today](https://www.indiatoday.in/environment/story/bihar-afforestation-jal-jeevan-hariyali-abhiyan-cop28-climate-summit-dubai-2471049-2023-12-02))",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 13.516
+    },
+    "linkup": {
+     "answer": "**Bihar** was awarded international recognition at COP-28 for its afforestation efforts, particularly through the *Jal-Jeevan-Hariyali Abhiyan*.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 11.426
     }
    }
   },
@@ -242,6 +326,20 @@
      "searches": 1,
      "turns": 2,
      "seconds": 5.032
+    },
+    "you": {
+     "answer": "Professor Julia Rucklidge earned her Bachelor of Science from McGill University in 1992.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 23.294
+    },
+    "linkup": {
+     "answer": "Professor Julia Rucklidge earned her Bachelor of Science from McGill University in **1992**. The University of Canterbury’s official profile lists her BSc there as running from September 1988 to May 1992: https://profiles.canterbury.ac.nz/Julia-Rucklidge",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 10.589
     }
    }
   },
@@ -277,6 +375,20 @@
      "searches": 1,
      "turns": 2,
      "seconds": 6.646
+    },
+    "you": {
+     "answer": "Rev. Dr. Lee B. Spitzer was awarded his PhD in **Theology**, for his work on Baptists and the Holocaust. This is stated in his biography at Baptist Holocaust Studies: https://www.baptistholocauststudies.org/about. VU Amsterdam’s research record identifies the dissertation as *The Hand of Sincere Friendship: The Responses of Baptists in the United States to Nazi Anti-Semitism and the Persecution of the Jewish People, 1933–1948*: https://research.vu.nl/files/42163060/complete%20dissertation.pdf",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 10.586
+    },
+    "linkup": {
+     "answer": "Rev. Dr. Lee B. Spitzer was awarded his PhD in **Theology**, for his work on Baptists and the Holocaust. (Source: Baptist Holocaust Studies, “About Dr. Spitzer”: https://www.baptistholocauststudies.org/about)",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 10.04
     }
    }
   },
@@ -312,6 +424,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 16.06
+    },
+    "you": {
+     "answer": "LEGO part ID **4178** appears in **10 sets**. BrickLink’s catalog entry for “Train Base 6 x 16 Cutout” explicitly lists “Item Appears In: 10 Sets.” (Rebrickable and Brick Architect also report 10.)",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 14.995
+    },
+    "linkup": {
+     "answer": "LEGO part ID **4178** (Vehicle Base, Train 6 x 16) appears in **10 sets**. This is corroborated by Rebrickable and StudFinder, both of which list it as appearing in 10 sets.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 5,
+     "seconds": 17.667
     }
    }
   },
@@ -347,6 +473,20 @@
      "searches": 1,
      "turns": 2,
      "seconds": 8.194
+    },
+    "you": {
+     "answer": "The KMSP Tower near Ramby Avenue is located near **Interstate 694 (I-694)** in Shoreview, Minnesota.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 7.218
+    },
+    "linkup": {
+     "answer": "The interstate is **Interstate 694 (I-694)**, near the KMSP Tower in Shoreview, Minnesota.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 9.344
     }
    }
   },
@@ -382,6 +522,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 10.566
+    },
+    "you": {
+     "answer": "Kemka Ajoku attained his bachelor’s degree in **Mechanical Engineering** (a B.Eng. from Covenant University) in 2020. Source: [Ajoku’s CV](https://www.kemkaajoku.com/cv).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 9.537
+    },
+    "linkup": {
+     "answer": "Kemka Ajoku attained his bachelor’s degree in **Mechanical Engineering** in 2020, at Covenant University. Sources: [his CV](https://www.kemkaajoku.com/cv) and [PORT Magazine](https://www.port-magazine.com/art-photography/finding-common-ground/).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 10.616
     }
    }
   },
@@ -417,6 +571,20 @@
      "searches": 4,
      "turns": 4,
      "seconds": 24.068
+    },
+    "you": {
+     "answer": "The Winnipeg Free Press ceased publishing its regular Sunday edition on **1 November 2009**. Its final full/regular Sunday paper was published on **25 October 2009**; the replacement *On7* tabloid began the following Sunday, 1 November. This is consistent with the Free Press’s 25 October article, which calls that day the last Sunday edition and says *On7* would start on Nov. 1: https://www.winnipegfreepress.com/local/2009/10/25/the-end-of-an-era-the-beginning-of-a-new-one",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 16.647
+    },
+    "linkup": {
+     "answer": "The Winnipeg Free Press ceased publishing its regular Sunday edition on **1 November 2009**. Its final regular Sunday *Free Press* was printed on 25 October 2009; the Sunday-only *On7* tabloid began on 1 November.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 4,
+     "seconds": 19.606
     }
    }
   },
@@ -452,6 +620,20 @@
      "searches": 1,
      "turns": 2,
      "seconds": 6.988
+    },
+    "you": {
+     "answer": "The man on the Bannerman family crest is holding a **sword** in his right hand. (Sources: [ScotsTee](https://scotstee.com/blogs/clan-bannerman-tartans-crest-and-the-story-behind) and [Tartans.com](https://www.tartans.com/clans/Bannerman/bannerman.html).)",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 11.601
+    },
+    "linkup": {
+     "answer": "He is holding a sword (described heraldically as “a sword, Proper”).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 7.336
     }
    }
   },
@@ -487,6 +669,20 @@
      "searches": 2,
      "turns": 5,
      "seconds": 14.929
+    },
+    "you": {
+     "answer": "Robert Adams exhibited **fourteen** early oil portraits in the Northampton Public Library in April 1946. This is reported in biographies citing Alastair Grieve’s *The Sculpture of Robert Adams* (1992), p. 263: https://art.wikisort.org/artist/en/Artist/Robert_Adams_(sculptor)",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 12.706
+    },
+    "linkup": {
+     "answer": "Robert Adams exhibited **fourteen** of his early oil portraits in the Northampton Public Library in April 1946. (Source: [Robert Adams—Wikipedia](https://en.wikipedia.org/wiki/Robert_Adams_(sculptor)))",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 12.811
     }
    }
   },
@@ -522,6 +718,20 @@
      "searches": 4,
      "turns": 3,
      "seconds": 13.024
+    },
+    "you": {
+     "answer": "A rare **gilded silver funerary (mummy) mask** was found on the face of the mummy inside the damaged wooden coffin at Saqqara. It belonged to a priest of the goddess Mut.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.067
+    },
+    "linkup": {
+     "answer": "The item was a **gilded silver funerary mask**, found on the face of a mummy inside the badly damaged wooden coffin. It belonged to a priest—identified as the second priest of the goddess Mut—and was reported as the first such mask discovered in Egypt since 1939.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 12.763
     }
    }
   },
@@ -557,6 +767,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 13.315
+    },
+    "you": {
+     "answer": "The minor planet was **3437 Kapitsa** (provisional designation **1982 UZ5**), discovered in 1982 by Soviet astronomer **Lyudmila G. Karachkina** and named in memory of physicist Pyotr Leonidovich Kapitsa.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 11.571
+    },
+    "linkup": {
+     "answer": "The minor planet was **(3437) Kapitsa** (provisional designation **1982 UZ5**). The Minor Planet Center records it as discovered by L. G. Karachkina on October 20, 1982, and named in memory of physicist Pyotr Leonidovich Kapitsa: https://www.minorplanetcenter.net/cgi-bin/showcitation.cgi?num=003437",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 18.806
     }
    }
   },
@@ -592,6 +816,20 @@
      "searches": 1,
      "turns": 4,
      "seconds": 13.466
+    },
+    "you": {
+     "answer": "Gopalaswami Parthasarathy assumed charge as Vice Chancellor of Jawaharlal Nehru University on **28 April 1969**. The date is listed as the start of his tenure on JNU’s official Former Vice Chancellors page: https://www.jnu.ac.in/former-vice-chancellor",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 15.094
+    },
+    "linkup": {
+     "answer": "Gopalaswami Parthasarathy assumed charge as Vice Chancellor of Jawaharlal Nehru University on **28 April 1969**. This is the start date listed in JNU’s official record of former vice chancellors: [JNU official website](https://www.jnu.ac.in/former-vice-chancellor).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 17.561
     }
    }
   },
@@ -627,6 +865,20 @@
      "searches": 4,
      "turns": 7,
      "seconds": 19.062
+    },
+    "you": {
+     "answer": "Edward Oakley Thorp first married Vivian in **January 1956**. The UC Irvine archival guide records the marriage as January 1956, and a biographical listing gives the specific date as January 28, 1956. Sources: [UC Irvine/Online Archive of California](https://oac.cdlib.org/findaid/ark:/13030/c8cn79mx) and [Prabook](https://prabook.com/web/edward_oakley.thorp/34924).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 13.137
+    },
+    "linkup": {
+     "answer": "Edward Oakley Thorp first married Vivian in **January 1956**. The UC Irvine finding aid for his papers confirms the month and year; a biographical entry gives the specific date as January 28, 1956.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 17.589
     }
    }
   },
@@ -662,6 +914,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 12.73
+    },
+    "you": {
+     "answer": "Justin Kemboi Chesire’s gun time was **3:11:22** (3 hours, 11 minutes, 22 seconds). The 2019 results list his net time separately as 3:11:19. [SportSplits results](https://www.sportsplits.com/races/15435/events/1/)",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 12.488
+    },
+    "linkup": {
+     "answer": "Justin Kemboi Chesire’s gun time was **03:11:22** (3 hours, 11 minutes, 22 seconds). SportSplits lists his net time separately as 03:11:19, so the requested gun time is 03:11:22. Sources: [SportSplits individual result](https://www.sportsplits.com/races/15435/events/1/results/individuals/40500) and [SportSplits race results](https://www.sportsplits.com/races/15435).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 4,
+     "seconds": 15.653
     }
    }
   },
@@ -697,6 +963,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 10.279
+    },
+    "you": {
+     "answer": "A. N. Ray’s grandfather was **Dr. Debendra Nath Ray**. This is stated in the Supreme Court of India’s biographical profile of Ray, which identifies him as the son of Sati Nath Ray and grandson of Dr. Debendra Nath Ray.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 22.954
+    },
+    "linkup": {
+     "answer": "The grandfather of A.N. Ray (Ajit Nath Ray), the 14th Chief Justice of India, was **Dr. Debendra Nath Ray**. This is stated in A.N. Ray’s official Supreme Court of India biography, which identifies him as the son of Sati Nath Ray and grandson of Dr. Debendra Nath Ray.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 9.11
     }
    }
   },
@@ -732,6 +1012,20 @@
      "searches": 4,
      "turns": 6,
      "seconds": 24.377
+    },
+    "you": {
+     "answer": "In 1989, the Cape Town Cycle Tour (then the Cape Argus Cycle Tour) was **105 kilometers** long. The event’s historical results list records the 1989 course as 105 km, noting that the finish-line move to Maiden’s Cove added an extra kilometer. [Cape Town Cycle Tour results](http://results.cycletour.co.za/results_by_person.aspx?PID=20687&SID=1)",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 14.058
+    },
+    "linkup": {
+     "answer": "In 1989, the Cape Argus Cycle Tour was **105 kilometers** long. The 11 March 1989 race record lists the distance as 105 km. (Source: [Siteducyclisme race record](https://siteducyclisme.com/ritfiche.php?ritid=376027))",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 5,
+     "seconds": 18.964
     }
    }
   },
@@ -767,6 +1061,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 10.186
+    },
+    "you": {
+     "answer": "The SROSS-C satellite was launched on **20 May 1992** (the 20th day of May, 1992) from the Satish Dhawan Space Centre in Sriharikota, India. This date is confirmed by ISRO’s official mission records.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 13.817
+    },
+    "linkup": {
+     "answer": "The SROSS-C satellite was launched on **20 May 1992**.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.291
     }
    }
   },
@@ -802,6 +1110,20 @@
      "searches": 4,
      "turns": 4,
      "seconds": 16.944
+    },
+    "you": {
+     "answer": "George T. Fulford’s son-in-law was **Arthur Charles Hardy** (commonly known as Senator A. C. Hardy). The Lyn Museum’s account identifies Hardy as Dorothy Fulford’s husband and states that he was sworn into the Privy Council on July 31, 1930: https://www.lynmuseum.ca/2019/03/22/avondale-farm-the-early-years/",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 5,
+     "seconds": 15.927
+    },
+    "linkup": {
+     "answer": "George T. Fulford’s son-in-law was **Arthur Charles Winnett Hardy**, commonly referred to as **Arthur C. Hardy** or Senator A.C. Hardy. The Heritage Place Museum notes that Hardy married Fulford’s daughter Dorothy and was sworn into the Privy Council on July 31, 1930.",
+     "score": 0.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 8.933
     }
    }
   },
@@ -837,6 +1159,20 @@
      "searches": 1,
      "turns": 2,
      "seconds": 5.285
+    },
+    "you": {
+     "answer": "The 20th match of IPL 2015 was played at **M. Chinnaswamy Stadium, Bengaluru (Bangalore)**, on April 22, 2015. ([Cricbuzz](https://www.cricbuzz.com/cricket-match-facts/14614/rcb-vs-csk-20th-match-indian-premier-league-2015); [ESPNcricinfo](https://www.espncricinfo.com/series/pepsi-indian-premier-league-2015-791129/royal-challengers-bangalore-vs-chennai-super-kings-20th-match-829745/full-scorecard))",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 5.772
+    },
+    "linkup": {
+     "answer": "The 20th match of IPL 2015 was played at **M. Chinnaswamy Stadium in Bengaluru** (Royal Challengers Bangalore vs Chennai Super Kings, April 22, 2015).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 10.772
     }
    }
   },
@@ -872,6 +1208,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 9.969
+    },
+    "you": {
+     "answer": "08-1981",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 13.635
+    },
+    "linkup": {
+     "answer": "08-1981",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 11.933
     }
    }
   },
@@ -907,6 +1257,20 @@
      "searches": 2,
      "turns": 6,
      "seconds": 13.626
+    },
+    "you": {
+     "answer": "In 2017, Beloit College renamed its Center for the Sciences the **Marjorie and James Sanger Center for the Sciences**, honoring longtime supporters Marjorie and James Sanger.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 7.154
+    },
+    "linkup": {
+     "answer": "In 2017, Beloit College’s Center for the Sciences was renamed the **Marjorie and James Sanger Center for the Sciences**. [Beloit College announcement](https://www.beloit.edu/live/news/155-naming-the-science-center)",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 9.128
     }
    }
   },
@@ -942,6 +1306,20 @@
      "searches": 3,
      "turns": 5,
      "seconds": 18.563
+    },
+    "you": {
+     "answer": "Özbek, Şabanözü had a population of **121 people** according to the 2021 census (31 December 2021 ADNKS data).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.295
+    },
+    "linkup": {
+     "answer": "Özbek, Şabanözü had a population of **121 people** according to the 2021 census.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 9.692
     }
    }
   },
@@ -977,6 +1355,20 @@
      "searches": 3,
      "turns": 4,
      "seconds": 15.368
+    },
+    "you": {
+     "answer": "Michaela Hübschle first studied at the **University of Pretoria** in South Africa. The Namibian Parliament’s profile lists her BA there (1973), and the biographical account specifies that she studied there from 1970 to 1973 after attending school in her hometown.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 11.226
+    },
+    "linkup": {
+     "answer": "Michaela Hübschle first studied at the **University of Pretoria** in South Africa (from 1970 to 1973), where she earned a B.A.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 14.253
     }
    }
   },
@@ -1012,6 +1404,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 10.55
+    },
+    "you": {
+     "answer": "BBC Monthey (also listed as Monthey or BBC Monthey-Chablais) won the 2016–17 Championnat LNA season, defeating the Lions de Genève in the final.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 7.199
+    },
+    "linkup": {
+     "answer": "**BBC Monthey** won the 2016–17 Championnat LNA season, defeating the Lions de Genève in the championship final. It was Monthey’s third Swiss national title. Sources: [season summary](https://en.wikipedia.org/wiki/2016%E2%80%9317_Championnat_LNA_season) and [contemporary final report](https://lenouvelliste.ch/articles/sports/basketball/live-balle-de-match-pour-le-bbc-monthey-a-geneve-677812).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 11.744
     }
    }
   },
@@ -1047,6 +1453,20 @@
      "searches": 6,
      "turns": 4,
      "seconds": 21.005
+    },
+    "you": {
+     "answer": "Narayan Gopal released (more precisely, recorded) **137 songs** during his lifetime. This is the figure reported by *Makalu Khabar* and *The Rising Nepal* (via the Himalayan Tribune). Some later film and compilation releases used archived recordings, but those were not additional songs recorded after his death.\n\nSources: [Makalu Khabar](https://english.makalukhabar.com/32nd-death-anniversary-of-narayan-gopal-marked/); [Himalayan Tribune](https://himalayantribune.com/2020/12/05/swar-samrat-narayan-gopal-remembered/).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 20.407
+    },
+    "linkup": {
+     "answer": "Narayan Gopal released (recorded) **137 songs** during his lifetime. The figure refers to recorded releases; although he reportedly sang more than 500 songs in various settings, only 137 were recorded. This is supported by the Narayan Gopal archive’s biography and *The Rising Nepal*’s remembrance article.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 19.895
     }
    }
   },
@@ -1082,6 +1502,20 @@
      "searches": 6,
      "turns": 5,
      "seconds": 25.334
+    },
+    "you": {
+     "answer": "School was out for **four days** after the 1961 fire at Tomball High School. The Tomball ISD school-history page states that “School was dismissed for four days.” ([Tomball High School—Our School](https://ths.tomballisd.net/our-school))",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 11.933
+    },
+    "linkup": {
+     "answer": "School was out for **four days** after the 1961 fire at Tomball High School. The Tomball ISD school history says the building was destroyed by an electrical fire and “school was dismissed for four days.”",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 8.902
     }
    }
   },
@@ -1117,6 +1551,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 7.674
+    },
+    "you": {
+     "answer": "Prem Lal (P.L.) Singh was the mayor who declared Kathmandu Municipality a metropolitan city in 1995. The declaration took effect on December 15, 1995. Sources: [Kathmandu Post](https://kathmandupost.com/opinion/2016/02/21/kathmandu-city) and [KMC anniversary report](https://kathmandupost.com/valley/2015/12/15/kmc-celebrates-21st-anniversary).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.21
+    },
+    "linkup": {
+     "answer": "Prem Lal (P. L.) Singh declared Kathmandu Municipality a metropolitan city in 1995.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 4.676
     }
    }
   },
@@ -1152,6 +1600,20 @@
      "searches": 3,
      "turns": 4,
      "seconds": 11.226
+    },
+    "you": {
+     "answer": "Gustav Holst attended **Cheltenham Grammar School** from 1886 to 1891. This is confirmed by the *Oxford Dictionary of National Biography* and the Wilson Museum’s Holst biography.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 9.708
+    },
+    "linkup": {
+     "answer": "Gustav Holst attended **Cheltenham Grammar School** from 1886 to 1891 (now known as **Pate’s Grammar School**). Sources: [Oxford Dictionary of National Biography](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/580675773) and [Holst Birthplace Museum](https://wilsonmuseum.org.uk/cheltenham-story/stories/holst-victorian-house/).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 4,
+     "seconds": 12.465
     }
    }
   },
@@ -1187,6 +1649,20 @@
      "searches": 3,
      "turns": 4,
      "seconds": 15.998
+    },
+    "you": {
+     "answer": "The patch note was released with **Mozilla Firefox 88.0** (released April 19, 2021). Mozilla’s official Firefox 88.0 release notes list “Smooth pinch-zooming using a touchpad is now supported on Linux” under “New”: https://www.firefox.com/en-US/firefox/88.0/releasenotes/",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 10.703
+    },
+    "linkup": {
+     "answer": "The patch note was released with **Mozilla Firefox 88.0** (Firefox 88), released on April 19, 2021. Mozilla’s release notes list: “Smooth pinch-zooming using a touchpad is now supported on Linux.”\n\nSource: [Firefox 88.0 Release Notes](https://www.firefox.com/en-US/firefox/88.0/releasenotes/)",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 6,
+     "seconds": 19.031
     }
    }
   },
@@ -1222,6 +1698,20 @@
      "searches": 3,
      "turns": 6,
      "seconds": 18.572
+    },
+    "you": {
+     "answer": "Alphonse Mucha’s *Holy Mount Athos* (1926), number 17 in *The Slav Epic*, measures **405 × 480 cm**—approximately **405 cm high by 480 cm wide**. This is confirmed by the Mucha Foundation’s artwork record and the Art Gallery of New South Wales.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 16.469
+    },
+    "linkup": {
+     "answer": "The painting **“Holy Mount Athos”** (The Slav Epic, cycle no. 17) measures **405 × 480 cm** (height × width), according to the Mucha Foundation’s catalogue: https://www.muchafoundation.org/en/gallery/themes/theme/slav-epic/object/230",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 11.099
     }
    }
   },
@@ -1257,6 +1747,20 @@
      "searches": 2,
      "turns": 4,
      "seconds": 12.684
+    },
+    "you": {
+     "answer": "The municipality of Tipacoque was created on **28 November 1968** (by Boyacá Ordinance No. 17 of 1968). This is recorded by the official municipal history page and the Boyacá departmental ordinance archive: [Alcaldía de Tipacoque](https://tipacoque-boyaca.gov.co/noticias/tipacoque-50-anos-de-fundacion) and [Ordinance No. 17 of 1968 (PDF)](https://planeacion.boyaca.gov.co/descargas/Limites_Municipales/ordenanzas_limites/MPIO%20DE%20TIPACOQUE_ORDENANZA%20No.%2017%20DE%201968%20-%20Nov%2028.pdf).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 13.754
+    },
+    "linkup": {
+     "answer": "The municipality of Tipacoque, Boyacá, was created on **28 November 1968** (by Boyacá **Ordinance No. 17 of 1968**, sanctioned that day).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 13.815
     }
    }
   },
@@ -1292,6 +1796,20 @@
      "searches": 3,
      "turns": 5,
      "seconds": 17.148
+    },
+    "you": {
+     "answer": "Cities: Skylines was released for Google Stadia on **17 May 2022**. This is listed in the platform release information on [Wikipedia](https://en.wikipedia.org/wiki/Cities:_Skylines) and for the Stadia Edition on [MobyGames](https://www.mobygames.com/game/198003/cities-skylines-stadia-edition/).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 15.562
+    },
+    "linkup": {
+     "answer": "Cities: Skylines was released for Google Stadia on **17 May 2022**.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 15.156
     }
    }
   },
@@ -1327,6 +1845,20 @@
      "searches": 2,
      "turns": 4,
      "seconds": 12.235
+    },
+    "you": {
+     "answer": "The Google Sheets function is **`EPOCHTODATE`**. It converts a Unix epoch timestamp (in seconds, milliseconds, or microseconds) into a datetime in UTC. Example: `=EPOCHTODATE(A1,1)` for a timestamp in seconds.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 8.355
+    },
+    "linkup": {
+     "answer": "The Google Sheets function is **`EPOCHTODATE`**. It converts a Unix epoch timestamp to a datetime in **UTC** (for example, `=EPOCHTODATE(A1)`).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 7.307
     }
    }
   },
@@ -1362,6 +1894,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 7.337
+    },
+    "you": {
+     "answer": "The surname was **Winter** (Martin Winter). The Royal Society of Chemistry’s Faraday Medal winners list identifies Martin Winter as the 2019 recipient; the Electrochem 2019 conference report corroborates this.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 12.393
+    },
+    "linkup": {
+     "answer": "The surname was **Winter** (Martin Winter). The University of Münster reported that he received the RSC Electrochemistry Group’s Faraday Medal at Electrochem2019.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 12.346
     }
    }
   },
@@ -1397,6 +1943,20 @@
      "searches": 2,
      "turns": 5,
      "seconds": 14.501
+    },
+    "you": {
+     "answer": "The binomial name of *Acidalia virginaria* is **_Scopula modicaria_** (Leech, 1897).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 9.117
+    },
+    "linkup": {
+     "answer": "The binomial name is *Scopula modicaria* (Leech, 1897); *Acidalia virginaria* Imaidzumi, 1941 is a synonym.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 13.669
     }
    }
   },
@@ -1432,6 +1992,20 @@
      "searches": 4,
      "turns": 3,
      "seconds": 11.499
+    },
+    "you": {
+     "answer": "The attraction removed was **Slangen (The Snake)**, a family roller coaster. It was demolished to make room for **Dæmonen (The Demon)**, which opened in 2004.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 5.632
+    },
+    "linkup": {
+     "answer": "The attraction removed was **Slangen (“The Snake”)**, a family roller coaster (also referred to as **Kometen**). It was cleared in 2003 to make room for Dæmonen, which opened in 2004.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 15.053
     }
    }
   },
@@ -1467,6 +2041,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 11.554
+    },
+    "you": {
+     "answer": "Harvard University. Robert Rutherford Holt earned his M.A. there in 1941 and his Ph.D. in 1944. (Sources: [The Provincetown Independent](https://provincetownindependent.org/obituaries/2024/04/17/psychologist-and-peace-activist-robert-holt-dies-at-106/) and [Library of Congress authority record](https://id.loc.gov/authorities/names/n50028142.html).)",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 11.212
+    },
+    "linkup": {
+     "answer": "Harvard University granted Robert Rutherford Holt both his master’s degree (1941) and Ph.D. (1944).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 9.688
     }
    }
   },
@@ -1502,6 +2090,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 8.331
+    },
+    "you": {
+     "answer": "Princess Shruti Rajya Lakshmi Devi Shah completed her bachelor’s degree at **Padma Kanya Campus** in Kathmandu, Nepal. The biography at Ask Me About Nepal states that she returned from Mayo College Girls School in Ajmer to Nepal for her bachelor’s degree at Padma Kanya Campus.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 12.373
+    },
+    "linkup": {
+     "answer": "Princess Shruti Rajya Lakshmi Devi Shah completed her bachelor’s degree at **Padma Kanya Campus** in Kathmandu, Nepal—now known as **Padma Kanya Multiple Campus**. [Biography source](https://en.wikipedia.org/wiki/Princess_Shruti_of_Nepal) · [Campus information](https://en.wikipedia.org/wiki/Padma_Kanya_Multiple_Campus)",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 4,
+     "seconds": 18.376
     }
    }
   },
@@ -1537,6 +2139,20 @@
      "searches": 1,
      "turns": 2,
      "seconds": 6.238
+    },
+    "you": {
+     "answer": "Beji Caid Essebsi. He won Tunisia’s first free presidential election after the 2011 revolution, in December 2014 (the runoff was held on 21 December). Moncef Marzouki, who preceded him, had been chosen by the Constituent Assembly rather than by universal suffrage. Sources: BBC and Reuters.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 8.254
+    },
+    "linkup": {
+     "answer": "Béji Caïd Essebsi was the first Tunisian president elected by universal suffrage after the 2011 revolution. He won the December 2014 presidential election.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 7.789
     }
    }
   },
@@ -1572,6 +2188,20 @@
      "searches": 1,
      "turns": 2,
      "seconds": 7.382
+    },
+    "you": {
+     "answer": "Robert “Bob” Guy Walls was born in **New Zealand**, specifically in Upper Hutt.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 4,
+     "seconds": 14.203
+    },
+    "linkup": {
+     "answer": "Robert “Bob” Guy Walls was born in **New Zealand** (in Upper Hutt).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 9.043
     }
    }
   },
@@ -1607,6 +2237,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 11.526
+    },
+    "you": {
+     "answer": "The “Neptune and Triton” sculpture was carved for the garden of Villa Montalto (also known as Villa Peretti Montalto) in Rome. It was commissioned by Cardinal Alessandro Peretti Montalto and carved by Gian Lorenzo Bernini in 1622–23. Source: Victoria and Albert Museum, “Neptune and Triton” collection record.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 15.149
+    },
+    "linkup": {
+     "answer": "Bernini’s *Neptune and Triton* was carved for the garden of Villa Montalto in Rome, commissioned by Alessandro Peretti, Cardinal Montalto. It originally stood beside the garden’s large fishpond, the Peschiera. (Victoria and Albert Museum: https://collections.vam.ac.uk/item/O17204/neptune-and-triton-figure-group-bernini-gian-lorenzo/)",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 9.389
     }
    }
   },
@@ -1642,6 +2286,20 @@
      "searches": 4,
      "turns": 4,
      "seconds": 12.769
+    },
+    "you": {
+     "answer": "Takao Kondo of Nagoya University received the 2015 Gilbert Morgan Smith Medal. The National Academy of Sciences’ 2015 awards listing identifies Kondo as the Gilbert Morgan Smith Medal recipient, and the NAS award page lists him under the 2015 recipients.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 5,
+     "seconds": 13.503
+    },
+    "linkup": {
+     "answer": "Takao Kondo of Nagoya University received the Gilbert Morgan Smith Medal in 2015. The National Academy of Sciences recognized him for demonstrating circadian clocks in prokaryotes and discovering the central bacterial clock genes kaiABC.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 5,
+     "seconds": 14.098
     }
    }
   },
@@ -1677,6 +2335,20 @@
      "searches": 2,
      "turns": 5,
      "seconds": 17.242
+    },
+    "you": {
+     "answer": "The loser, Adolf Anderssen, was awarded **£20**. Contemporary match terms stated that the winner would receive £50 and the loser £20; some later summaries describe the broader £100 stake, but the loser’s specified payment was £20. Sources: [Chess Archaeology’s 1866 match record](http://www.chessarch.com/archive/1866.07.18_Anderssen-Steinitz/index.shtml) and [Chess.com’s Steinitz biography](https://www.chess.com/article/view/william-wilhelm-steinitz).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 12.658
+    },
+    "linkup": {
+     "answer": "The loser, Adolf Anderssen, was awarded **£20**. Steinitz won the 1866 match and received £100, while Anderssen received £20. Source: [Chess.com’s biography of Wilhelm Steinitz](https://www.chess.com/article/view/william-wilhelm-steinitz).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 11.958
     }
    }
   },
@@ -1712,6 +2384,20 @@
      "searches": 4,
      "turns": 5,
      "seconds": 29.861
+    },
+    "you": {
+     "answer": "Johann Caspar Füssli and his wife, Elisabeth Waser, had **18 children** (7 sons and 11 daughters).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 13.326
+    },
+    "linkup": {
+     "answer": "Johann Caspar Füssli and his wife, Elisabeth Waser, had **18 children**. (Sources: [Wikipedia](https://en.wikipedia.org/wiki/Johann_Caspar_F%C3%BCssli); [Dictionary of Art Historians](https://arthistorians.info/fuselih/).)",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 10.065
     }
    }
   },
@@ -1747,6 +2433,20 @@
      "searches": 3,
      "turns": 4,
      "seconds": 13.788
+    },
+    "you": {
+     "answer": "Activision Blizzard announced the upcoming establishment of its new esports division in **October 2015** (specifically, October 22, 2015).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 11.962
+    },
+    "linkup": {
+     "answer": "Activision Blizzard announced the upcoming new esports division in **October 2015**. The company’s official release is dated October 22, 2015.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 6,
+     "seconds": 22.727
     }
    }
   },
@@ -1782,6 +2482,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 11.933
+    },
+    "you": {
+     "answer": "August Scherl demonstrated the gyro-monorail at the **Berlin Zoological Gardens (Berlin Zoo)**, specifically in its exhibition hall, in 1909.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 14.126
+    },
+    "linkup": {
+     "answer": "August Scherl demonstrated his gyro-monorail at the **Berlin Zoological Gardens** (the Berlin Zoo) on November 10, 1909.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 8.787
     }
    }
   },
@@ -1817,6 +2531,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 11.96
+    },
+    "you": {
+     "answer": "The judge was **Charles Jacobs**. He was described as the photojournalist and editor of two dance magazines on the 1958 Miss World judging panel.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 11.295
+    },
+    "linkup": {
+     "answer": "The judge was **Charles Jacobs**. The official Miss World page for the 1958 contest identifies him as a “photojournalist and editor of two major dance magazines.”",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 5,
+     "seconds": 17.885
     }
    }
   },
@@ -1852,6 +2580,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 11.296
+    },
+    "you": {
+     "answer": "M. S. Subbulakshmi’s first recording was released when she was **10 years old**.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 11.766
+    },
+    "linkup": {
+     "answer": "M. S. Subbulakshmi’s first recording was released when she was **10 years old** (in 1926). The recording was for HMV and featured the Tamil song “Maragathavadivu.” Source: [The Indian Express](https://indianexpress.com/article/entertainment/tamil/ms-subbulakshmi-life-story-from-devadasi-daughter-to-winning-bharat-ratna-10883308/).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 10.476
     }
    }
   },
@@ -1887,6 +2629,20 @@
      "searches": 1,
      "turns": 4,
      "seconds": 10.82
+    },
+    "you": {
+     "answer": "Hsien-Chung Wang had **three daughters**. The Cornell memorial identifies them as Angela, Louise, and Clara; the *Complete Dictionary of Scientific Biography* likewise says he traveled with his wife and “three daughters.”\n\nSources: [Cornell memorial](https://ecommons.cornell.edu/bitstream/handle/1813/18102/Wang_Hsien-Chung_1978.pdf) · [Complete Dictionary of Scientific Biography](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/wang-hsien-chung)",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 15.224
+    },
+    "linkup": {
+     "answer": "Hsien-Chung Wang had **three daughters**—Angela, Louise, and Clara. This is stated in Cornell University’s memorial statement: https://ecommons.cornell.edu/bitstream/handle/1813/18102/Wang_Hsien-Chung_1978.pdf",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 11.222
     }
    }
   },
@@ -1922,6 +2678,20 @@
      "searches": 4,
      "turns": 6,
      "seconds": 19.259
+    },
+    "you": {
+     "answer": "Japan—Richard Serra created his first outdoor sculptures in 1970, installing *To Encircle Base Plate (Hexagram)* and *Sugi Tree* in Ueno Park, Tokyo.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.692
+    },
+    "linkup": {
+     "answer": "Richard Serra created his first outdoor sculptures in **Japan**, installing *To Encircle Base Plate (Hexagram)* and *Sugi Tree* in Tokyo’s Ueno Park in 1970.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 13.742
     }
    }
   },
@@ -1957,6 +2727,20 @@
      "searches": 4,
      "turns": 4,
      "seconds": 18.417
+    },
+    "you": {
+     "answer": "In 1997, Jun Takahashi won the **New Face/Shiseido Award** at the **Mainichi Fashion Grand Prix** (also described as the Mainichi Fashion Grand Prix New Face Prize). Sources: [Tokyo Opera City Art Gallery](https://www.operacity.jp/ag/exh181/e/profile.php) and [Art in the Streets](https://artinthestreets.org/contributor/jun-takahashi).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 12.387
+    },
+    "linkup": {
+     "answer": "Jun Takahashi won the **New Face Prize (Newcomer Award) in the Mainichi Fashion Grand Prix** in 1997. Some sources also note that he received the associated **Shiseido Encouragement Award** that year. The official UNDERCOVER history lists the 1997 honor as the Mainichi Fashion Grand Prix Newcomer Award: https://undercoverism.com/historyofu",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 5,
+     "seconds": 28.974
     }
    }
   },
@@ -1992,6 +2776,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 7.827
+    },
+    "you": {
+     "answer": "Norman Rockwell was hired as art director of *Boys’ Life*, the official publication of the Boy Scouts of America.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.991
+    },
+    "linkup": {
+     "answer": "Norman Rockwell was hired as the art director of **Boys’ Life**, the official publication of the Boy Scouts of America.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.078
     }
    }
   },
@@ -2027,6 +2825,20 @@
      "searches": 3,
      "turns": 6,
      "seconds": 23.496
+    },
+    "you": {
+     "answer": "**Blades in the Dark** by John Harper won the 2016 Indie RPG of the Year award.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 8.885
+    },
+    "linkup": {
+     "answer": "**Blades in the Dark**, by John Harper, won the 2016 Indie RPG of the Year award. The official Indie RPG Awards page identifies it as the winner and praises its mechanically rich Powered by the Apocalypse design.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 9.405
     }
    }
   },
@@ -2062,6 +2874,20 @@
      "searches": 1,
      "turns": 2,
      "seconds": 5.132
+    },
+    "you": {
+     "answer": "Ahmed Samir Farag was born on **20 May 1986**.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 5.97
+    },
+    "linkup": {
+     "answer": "Ahmed Samir Farag was born on **20 May 1986**.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 9.281
     }
    }
   },
@@ -2097,6 +2923,20 @@
      "searches": 4,
      "turns": 4,
      "seconds": 19.04
+    },
+    "you": {
+     "answer": "Ahmet Cemal Eringen’s Ph.D. dissertation was titled **“Solution of the Two-dimensional Mixed-mixed Boundary Value Problem of Elasticity for Rectangular, Orthotropic Media and Application to the Buckling of Sandwich Beams.”** The Mathematics Genealogy Project lists it as his dissertation, and a later scholarly review cites the same 1948 Polytechnic Institute of Brooklyn thesis.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 21.597
+    },
+    "linkup": {
+     "answer": "Ahmet Cemal Eringen’s Ph.D. dissertation was titled **“Solution of the Two-Dimensional Mixed-Mixed Boundary Value Problem of Elasticity for Rectangular, Orthotropic Media and Application to the Buckling of Sandwich Beams.”**\n\nThis title is listed by the Mathematics Genealogy Project and in the ProQuest dissertation record, which identifies the dissertation as a 1948 Polytechnic Institute of Brooklyn thesis.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 4,
+     "seconds": 18.171
     }
    }
   },
@@ -2132,6 +2972,20 @@
      "searches": 2,
      "turns": 4,
      "seconds": 12.226
+    },
+    "you": {
+     "answer": "Himachal Pradesh is also known as **Veer Bhumi** (Land of the Brave).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 4.704
+    },
+    "linkup": {
+     "answer": "Himachal Pradesh is also known as **Veer Bhoomi**, meaning “Land of the Brave.”",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 7.56
     }
    }
   },
@@ -2167,6 +3021,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 10.422
+    },
+    "you": {
+     "answer": "Nigerian artist Uzo Njoku was born in **1996**. This is reported in biographies from Arena Social Arts Club and Voltz Clarke Gallery.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 5.391
+    },
+    "linkup": {
+     "answer": "Nigerian artist Uzo Njoku was born in **1996**. This is stated in biographies from Harsh Collective and New City Arts, which identify her as “b. 1996” and say she was born in Lagos, Nigeria. Sources: [Harsh Collective](https://www.harshcollective.com/apartment-26-1) and [New City Arts](https://newcityarts.org/artists-click/uzo-njoku).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 11.296
     }
    }
   },
@@ -2202,6 +3070,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 12.137
+    },
+    "you": {
+     "answer": "BenJamin P. Johnson (usually called “Jamin”) took over development and curatorship of Brooding in the fall of 2014. The Riddlesbrood account says Ryan Long contracted with Jamin in September 2014 to advance the language for the 2015 production of *Harken*.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 13.06
+    },
+    "linkup": {
+     "answer": "BenJamin P. Johnson (known as “Jamin”) took over development and curatorship of the Brooding language in the fall of 2014. Riddlesbrood’s own account says Ryan Long contracted with Jamin in September 2014 to advance Brooding for the 2015 production of *Harken*.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 10.131
     }
    }
   },
@@ -2237,6 +3119,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 11.559
+    },
+    "you": {
+     "answer": "The Yamaha YM2203 can handle **3 concurrent FM synthesis channels (voices)**. Each FM channel has four operators. It also includes **3 separate SSG/PSG channels** (square-wave/noise), so the chip is sometimes described as having six total sound channels—but only three are FM voices.\n\nSources: [VGMPF YM2203 reference](https://vgmpf.com/Wiki/index.php?title=YM2203) and [Furnace YM2203 documentation](https://www.mintlify.com/tildearrow/furnace/chips/fm/ym2203-opn).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 16.467
+    },
+    "linkup": {
+     "answer": "The Yamaha YM2203 can handle **3 concurrent FM synthesis channels (voices)**. Each FM voice uses four operators. (It also includes 3 separate SSG/PSG channels, making 6 sound channels overall, but only 3 are FM.) Sources: [Yamaha YM2203 overview](https://en.wikipedia.org/wiki/Yamaha_YM2203) and the [YM2203 datasheet summary](https://datasheet4u.com/datasheets/Yamaha/YM2203/1258545).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 15.117
     }
    }
   },
@@ -2272,6 +3168,20 @@
      "searches": 1,
      "turns": 4,
      "seconds": 12.955
+    },
+    "you": {
+     "answer": "There were **3 total lunar eclipses** in 1982: **January 9, July 6, and December 30**. NASA’s lunar-eclipse table lists all three as “Total.”",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 13.477
+    },
+    "linkup": {
+     "answer": "There were **3 total lunar eclipses in 1982**—on January 9, July 6, and December 30, according to NASA’s lunar-eclipse table.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 12.604
     }
    }
   },
@@ -2307,6 +3217,20 @@
      "searches": 1,
      "turns": 4,
      "seconds": 14.255
+    },
+    "you": {
+     "answer": "James V. Allred was nominated by President Franklin D. Roosevelt on **January 5, 1939**. The Federal Judicial Center confirms this date in its biography of Allred: https://www.fjc.gov/history/judges/allred-james-v",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 12.779
+    },
+    "linkup": {
+     "answer": "James V. Allred was nominated by President Franklin D. Roosevelt on **January 5, 1939**.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 13.847
     }
    }
   },
@@ -2342,6 +3266,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 12.341
+    },
+    "you": {
+     "answer": "The sculpture is **_Fire Walker_**, created by William Kentridge in collaboration with Gerhard Marx in 2009.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 7.191
+    },
+    "linkup": {
+     "answer": "The sculpture is called **Fire Walker** (also styled **Firewalker**), created in collaboration with Gerhard Marx.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 12.684
     }
    }
   },
@@ -2377,6 +3315,20 @@
      "searches": 2,
      "turns": 4,
      "seconds": 9.499
+    },
+    "you": {
+     "answer": "The first Zildjian cymbals were created in **1618** by Avedis Zildjian. The Zildjian cymbal foundry/company was established later, in **1623**.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 14.173
+    },
+    "linkup": {
+     "answer": "The first Zildjian cymbals were created in **1618** by Avedis Zildjian in Constantinople (modern-day Istanbul). The Zildjian company itself was established later, in **1623**.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 5,
+     "seconds": 19.347
     }
    }
   },
@@ -2412,6 +3364,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 11.575
+    },
+    "you": {
+     "answer": "Two Cierva W.11 Air Horse rotorcraft were built in total. Sources: [Wikipedia](https://en.wikipedia.org/wiki/Cierva_W.11_Air_Horse) and [Southampton & Hampshire Aviation Society](https://www.shhas.co.uk/cierva-w11-air-horse).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.814
+    },
+    "linkup": {
+     "answer": "A total of **two** Cierva W.11 Air Horse rotorcraft were built—both prototypes for the British Ministry of Supply. The first flew and later crashed; the second was completed but never flew.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 12.768
     }
    }
   },
@@ -2447,6 +3413,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 10.665
+    },
+    "you": {
+     "answer": "The drug was **sulfanilamide**. The American Heart Association records that Dr. William Schwartz discovered it—originally used to treat bacterial infections—also acted as a diuretic in people with congestive heart failure.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 10.412
+    },
+    "linkup": {
+     "answer": "The drug was **sulfanilamide**. Dr. William Schwartz discovered that it increased sodium and water excretion in people with congestive heart failure, revealing its diuretic effect.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 8.56
     }
    }
   },
@@ -2482,6 +3462,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 15.035
+    },
+    "you": {
+     "answer": "Sweden won **6 bronze medals** at the 1956 Summer Olympics.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 11.044
+    },
+    "linkup": {
+     "answer": "Sweden won **6 bronze medals** at the 1956 Summer Olympics (counting the equestrian events held in Stockholm).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 10.203
     }
    }
   },
@@ -2517,6 +3511,20 @@
      "searches": 2,
      "turns": 4,
      "seconds": 13.696
+    },
+    "you": {
+     "answer": "At age eight, Aleister Crowley was first sent to **White Rock School (Habershon’s Prep School)** at St Leonards-on-Sea, near Hastings—run by H. T. Habershon and his sons as an evangelical Christian boarding school. (Sources: [Crowley’s *Confessions*](https://hermetic.com/crowley/confessions/chapter3); [Richard Kaczynski’s *Perdurabo*](https://richard-kaczynski.freenovelread.com/page,4,418724-perdurabo).)",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 4,
+     "seconds": 13.321
+    },
+    "linkup": {
+     "answer": "At age 8, Aleister Crowley was first sent to **H. T. Habershon’s evangelical Christian boarding school in Hastings**. He later attended Ebor preparatory school in Cambridge. (Source: [Wikipedia](https://en.wikipedia.org/wiki/Aleister_Crowley); corroborated by [Occult Encyclopedia](https://www.occult.live/index.php/Aleister_Crowley).)",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 16.889
     }
    }
   },
@@ -2552,6 +3560,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 11.622
+    },
+    "you": {
+     "answer": "Lolab Valley is approximately 30 kilometers from Bandipore (Bandipora) via Aloosa village, according to the official Bandipora district website.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 14.161
+    },
+    "linkup": {
+     "answer": "Lolab Valley is **30 kilometers** from Bandipora via Aloosa village, according to the official Bandipora district website.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 10.313
     }
    }
   },
@@ -2587,6 +3609,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 13.866
+    },
+    "you": {
+     "answer": "The Pakistan People’s Party (PPP) emerged as Pakistan’s **leading national opposition party four times**: after the **1990, 1997, 2002, and 2013** general elections.\n\nThe **2018 election is not counted**: the PPP came third nationally, behind PTI and PML-N; it later became a coalition partner in the federal government in April 2022. This four-occasion tally is also reported by the PPP’s own Research & Coordination Cell and corroborated by the National Assembly election record/history. Sources: [PPP Research & Coordination Cell](https://rccbh.pk/about-ppp), [International Parliamentary Union—2018 results](https://data.ipu.org/parliament/PK/PK-LC01/election/PK-LC01-E20180725/), [Dawn’s 2018 election tally](https://www.dawn.com/news/1423442).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 19.235
+    },
+    "linkup": {
+     "answer": "The Pakistan Peoples Party (PPP) emerged as Pakistan’s leading/largest opposition party **four times** at the national level: **1990, 1997, 2002, and 2013**. The party’s own Research & Coordination Cell lists these four occasions and notes that, in 2018, PPP finished third nationally and therefore did not lead the opposition.  \n\nSources: [PPP Research & Coordination Cell](https://rccbh.pk/about-ppp); [Dawn’s 2018 National Assembly results summary](https://www.dawn.com/news/1423605).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 5,
+     "seconds": 29.244
     }
    }
   },
@@ -2622,6 +3658,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 11.71
+    },
+    "you": {
+     "answer": "Gustav Arthur Cooper’s Ph.D. dissertation was titled **“Stratigraphy of the Hamilton Group of New York.”** Colgate University identifies this as his dissertation, and the ProQuest record gives the same title in all caps. The Smithsonian Archives’ finding aid refers to the retained draft more briefly as “Hamilton Group of New York.”\n\nSources: [Colgate University](https://news.colgate.edu/magazine/2023/05/05/collecting-10000-specimens-for-the-smithsonian/); [ProQuest](https://www.proquest.com/openview/38f911cf817cbc135de8e52e62af91a3/1?pq-origsite=gscholar&cbl=18750&diss=y); [Smithsonian Institution Archives](https://siarchives.si.edu/collections/siris_arc_217474).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 13.211
+    },
+    "linkup": {
+     "answer": "Gustav Arthur Cooper’s Ph.D. dissertation was titled **_Stratigraphy of the Hamilton Group of New York_**. This title is listed in the ProQuest dissertation record and corroborated by Colgate University’s profile of Cooper: https://www.proquest.com/openview/38f911cf817cbc135de8e52e62af91a3/1?pq-origsite=gscholar&cbl=18750&diss=y and https://news.colgate.edu/magazine/2023/05/05/collecting-10000-specimens-for-the-smithsonian/",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 4,
+     "seconds": 17.794
     }
    }
   },
@@ -2657,6 +3707,20 @@
      "searches": 2,
      "turns": 4,
      "seconds": 28.263
+    },
+    "you": {
+     "answer": "The college was **Islamia College of Science and Commerce, Srinagar (ICSC)**. The college’s official website says it was granted CPE (College with Potential for Excellence) status by the UGC in 2010, and identifies it as the only such college in Jammu and Kashmir at the time: http://islamiacollege.edu.in/AboutCollege.aspx",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 12.52
+    },
+    "linkup": {
+     "answer": "The college was **Islamia College of Science and Commerce, Srinagar**. The college’s official profile states that the UGC granted it **College with Potential for Excellence (CPE)** status in 2010; its Institutional Development Plan identifies it as the only such college in Jammu and Kashmir.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 19.919
     }
    }
   },
@@ -2692,6 +3756,20 @@
      "searches": 6,
      "turns": 8,
      "seconds": 31.231
+    },
+    "you": {
+     "answer": "Babar Awan was suspended/stripped of his PPP posts on **2 May 2012**. This is distinct from the Supreme Court’s suspension of his law-practice licence, which occurred on **17 January 2012**.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 16.139
+    },
+    "linkup": {
+     "answer": "The date was **2 May 2012**. On that date, the PPP removed/suspended Babar Awan from his party positions; the Bhutto murder-case reference was subsequently left adjourned and eventually dismissed. This should be distinguished from the **17 January 2012** suspension of Awan’s law-practice licence by the Supreme Court. Sources: [The Express Tribune (2 May 2012)](https://tribune.com.pk/story/372788/sidelined-babar-awan-stripped-of-all-ppp-posts) and [The Express Tribune’s Bhutto-reference summary](https://tribune.com.pk/story/2449118/bhutto-murder-reference-to-be-heard-after-11-years).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 5,
+     "seconds": 18.473
     }
    }
   },
@@ -2727,6 +3805,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 12.965
+    },
+    "you": {
+     "answer": "Seiko became the Official Timer at the **1964 Tokyo Olympics** (the Games of the XVIII Olympiad). Seiko’s official history says it supplied 1,278 timing devices for those Games.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 11.81
+    },
+    "linkup": {
+     "answer": "Seiko first became the Olympics’ Official Timer at the **1964 Tokyo Olympics**. Seiko’s official history identifies 1964 as its first Olympic appointment.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 11.029
     }
    }
   },
@@ -2762,6 +3854,20 @@
      "searches": 5,
      "turns": 5,
      "seconds": 22.223
+    },
+    "you": {
+     "answer": "Two Indigenous languages were designated in Togo in 1975: Ewé (Ewe) and Kabiyé.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 9.189
+    },
+    "linkup": {
+     "answer": "Two indigenous languages were designated in Togo in 1975: Ewé (Ewe) and Kabiyé.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 13.187
     }
    }
   },
@@ -2797,6 +3903,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 10.37
+    },
+    "you": {
+     "answer": "The 1960 Honda RC143 has a dry weight of **approximately 205 pounds** (93 kg × 2.20462 = 205.0 lb). Honda’s Collection Hall lists the dry weight as 93 kg: [Honda Collection Hall – RC143](https://apps.mobilityland.co.jp/hch/search/english/products/211).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 4,
+     "seconds": 18.232
+    },
+    "linkup": {
+     "answer": "The 1960 Honda RC143 has a dry weight of **205 pounds** (93 kg × 2.20462 = 204.6 lb, rounded). Honda’s Collection Hall lists its dry weight as 93 kg.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 4,
+     "seconds": 15.396
     }
    }
   },
@@ -2832,6 +3952,20 @@
      "searches": 1,
      "turns": 2,
      "seconds": 5.88
+    },
+    "you": {
+     "answer": "The firm was **Checkmate Strategies, LLC**. It was launched by Mike Lawler and Chris Russell in 2018 as a campaign consulting and public-affairs/political-communications firm. [Insider NJ](https://www.insidernj.com/press-release/russell-lawler-launch-new-campaign-consulting-public-affairs-firm/)",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 10.953
+    },
+    "linkup": {
+     "answer": "The firm was **Checkmate Strategies**. City & State New York reports that Mike Lawler co-founded the firm with Chris Russell in 2018 and was listed as a partner; his stated tenure ran through December 2022.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 11.161
     }
    }
   },
@@ -2867,6 +4001,20 @@
      "searches": 3,
      "turns": 4,
      "seconds": 13.055
+    },
+    "you": {
+     "answer": "The gallery was the **Titian Gallery**, also called the **Titian Room**. The Victoria County History records that the Titian Room burned down in 1861; the British Museum likewise refers to the “Titian Room at Blenheim” as destroyed by fire that year.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 5,
+     "seconds": 15.788
+    },
+    "linkup": {
+     "answer": "It was the **Titian Gallery**, also referred to as the **Titian Room**. The room was destroyed by fire at Blenheim Palace on 5 February 1861.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 13.716
     }
    }
   },
@@ -2902,6 +4050,20 @@
      "searches": 3,
      "turns": 4,
      "seconds": 13.558
+    },
+    "you": {
+     "answer": "The chief guest was **Justice K. G. Balakrishnan, then Chief Justice of India**. IGNOU’s 2006–07 Annual Report records that he delivered the convocation address at the 18th Convocation on 17 March 2007; a contemporaneous UNI report likewise identifies him as the chief guest. Sources: [IGNOU Annual Report 2006–07](https://www.ignou.ac.in/viewFile/pdd/annual-report/Annual-Report-2006-07-Part1.pdf) and [UNI report](https://www.oneindia.com/2007/03/10/eighteenth-ignou-convocation-on-march-17-1174142985.html).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 5,
+     "seconds": 34.743
+    },
+    "linkup": {
+     "answer": "The chief guest was **Justice K. G. Balakrishnan, then Chief Justice of India**. He presided over the convocation and delivered the address. (UNI report via Oneindia, March 10, 2007: https://www.oneindia.com/2007/03/10/eighteenth-ignou-convocation-on-march-17-1174142985.html)",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 26.738
     }
    }
   },
@@ -2937,6 +4099,20 @@
      "searches": 4,
      "turns": 3,
      "seconds": 11.882
+    },
+    "you": {
+     "answer": "Louis Moreau Gottschalk collapsed at the **Teatro Lyrico Fluminense** in Rio de Janeiro, Brazil, during a concert on November 24, 1869. [Source: Wikipedia](https://en.wikipedia.org/wiki/Louis_Moreau_Gottschalk); [corroborating biography](https://www.taminoautographs.com/blogs/autograph-blog/louis-moreau-gottschalk-the-first-great-american-composer).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 12.263
+    },
+    "linkup": {
+     "answer": "Louis Moreau Gottschalk collapsed at the **Teatro Lírico Fluminense** in Rio de Janeiro, Brazil.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 10.585
     }
    }
   },
@@ -2972,6 +4148,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 10.623
+    },
+    "you": {
+     "answer": "Frank Beamer won **three Big East Championships** at Virginia Tech: **1995, 1996, and 1999**.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 9.267
+    },
+    "linkup": {
+     "answer": "Frank Beamer won **three Big East Championships** at Virginia Tech (1995, 1996, and 1999).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.859
     }
    }
   },
@@ -3007,6 +4197,20 @@
      "searches": 2,
      "turns": 4,
      "seconds": 12.451
+    },
+    "you": {
+     "answer": "“Let’s Do It Again” was written by Kenneth Edmonds (Babyface) and Jonathan Robinson (Jon-John).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.4
+    },
+    "linkup": {
+     "answer": "“Let’s Do It Again” was written by Kenneth “Babyface” Edmonds and Jonathan “Jon-John” Robinson. (Some credits list their stage names simply as Babyface and Jon-John.)",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 11.665
     }
    }
   },
@@ -3042,6 +4246,20 @@
      "searches": 2,
      "turns": 4,
      "seconds": 11.517
+    },
+    "you": {
+     "answer": "Mizoram was the first state in India to operationalize an ABDM microsite, launched in Aizawl on 23 August 2023, under the National Health Authority’s 100 Microsites Project. Source: Press Information Bureau, Release ID 1951299 — https://www.pib.gov.in/PressReleasePage.aspx?PRID=1951299&reg=48&lang=2",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 13.798
+    },
+    "linkup": {
+     "answer": "Mizoram was the first state in India to operationalize an Ayushman Bharat Digital Mission (ABDM) microsite under the National Health Authority’s 100 Microsites Project. The microsite was launched in Aizawl on 23 August 2023. Official source: Press Information Bureau, “First ABDM Microsite under the 100 Microsites Project by NHA launched in Aizawl, Mizoram” — https://www.pib.gov.in/PressReleasePage.aspx?PRID=1951299&reg=48&lang=2",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 5,
+     "seconds": 14.513
     }
    }
   },
@@ -3077,6 +4295,20 @@
      "searches": 2,
      "turns": 5,
      "seconds": 15.704
+    },
+    "you": {
+     "answer": "The top religious body gave the green light in **2010**. The Council of Senior Ulema approved the codification in March 2010, as reported by *The National* on July 21, 2010.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 10.489
+    },
+    "linkup": {
+     "answer": "The year was **2010**—the Council of Senior Ulema approved the codification in March 2010.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 9.052
     }
    }
   },
@@ -3112,6 +4344,20 @@
      "searches": 4,
      "turns": 4,
      "seconds": 15.749
+    },
+    "you": {
+     "answer": "The first meeting was held at the old Gay Community Center at **1469 Church Street NW, Washington, D.C.** The Gay Men’s Chorus of Washington’s official history identifies this as the June 28, 1981 meeting location. This is corroborated by the Rainbow History Project, which identifies 1469 Church St. NW as the Gay Community Center building.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 18.675
+    },
+    "linkup": {
+     "answer": "The first meeting was held at the old Gay Community Center at **1469 Church Street NW, Washington, D.C.** The Gay Men’s Chorus of Washington’s official history identifies this as the June 28, 1981 meeting location. The Rainbow History Project independently identifies 1469 Church St. NW as the location of the Gay Community Center.\n\nSources: [GMCW history](https://www.gmcw.org/about/history/); [Rainbow History Project](https://archives.rainbowhistory.org/items/show/1896)",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 4,
+     "seconds": 16.687
     }
    }
   },
@@ -3147,6 +4393,20 @@
      "searches": 5,
      "turns": 8,
      "seconds": 30.064
+    },
+    "you": {
+     "answer": "Emperor Xizong of Jin became emperor on **10 February 1135** (the 26th day of the first month in the 13th year of the Tianhui era). The Chinese Text Project records this accession date as 1135/2/10, and notes that Emperor Taizong had died the previous day. Sources: [Chinese Text Project](https://ctext.org/datawiki.pl?if=en&res=980991), [Wikidata](https://www.wikidata.org/wiki/Q5071).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 11.432
+    },
+    "linkup": {
+     "answer": "Emperor Xizong of Jin became emperor on **10 February 1135** (the 26th day of the first lunar month in the 13th year of the Tianhui era). This is given as the start of his reign by the Chinese Text Project and reference listings for Jin Xizong.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 14.822
     }
    }
   },
@@ -3182,6 +4442,20 @@
      "searches": 7,
      "turns": 4,
      "seconds": 17.638
+    },
+    "you": {
+     "answer": "The person was **John Matoian**. Contemporary reporting confirms that he resigned as president of Fox Entertainment in September 1996 and then became president of HBO Pictures and HBO NYC (starting December 2, 1996). Sources: [UPI](https://www.upi.com/Archives/1996/09/06/Matoian-resigns-from-Fox/4177841982400/) and [Los Angeles Times](https://www.latimes.com/archives/la-xpm-1996-10-25-fi-57584-story.html).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 16.507
+    },
+    "linkup": {
+     "answer": "The person was **John Matoian**. He became president of Entertainment at Fox Broadcasting in September 1995, left Fox in 1996, and then became president of HBO (reported as president of HBO Pictures/HBO NYC).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 5,
+     "seconds": 14.229
     }
    }
   },
@@ -3217,6 +4491,20 @@
      "searches": 4,
      "turns": 4,
      "seconds": 21.005
+    },
+    "you": {
+     "answer": "The city was **Kimberley, South Africa**. It switched on electric street lighting on **2 September 1882**, becoming the first city in the Southern Hemisphere and—according to the cited historical account—the second worldwide after Philadelphia, Pennsylvania. Sources: [Kimberley City Info](https://www.kimberley.org.za/2-september-today-in-kimberleys-history/) and [South African History Timeline](https://sahistorytimeline.co.za/events/kimberley-electric-street-lighting-1882/).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 10.949
+    },
+    "linkup": {
+     "answer": "The city was **Kimberley, South Africa**. It switched on electric street lighting on **2 September 1882**, making it the first city in the Southern Hemisphere and, after Philadelphia, the second in the world to do so. Sources: [Kimberley City Info](https://www.kimberley.org.za/kimberley-city-firsts/) and [South African History Timeline](https://sahistorytimeline.co.za/events/kimberley-electric-street-lighting-1882/).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 4,
+     "seconds": 24.821
     }
    }
   },
@@ -3252,6 +4540,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 10.932
+    },
+    "you": {
+     "answer": "Joan B. Berkowitz was the first female president of the Electrochemical Society, taking office in 1979. The Society’s own publications identify her as its first female president.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 11.448
+    },
+    "linkup": {
+     "answer": "The American chemist was **Joan B. Berkowitz**. She was the first female president of the Electrochemical Society, serving from **1979 to 1980**. The Electrochemical Society’s biography identifies her as “ECS President | 1979–1980” and notes her chemistry training and research career.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 7,
+     "seconds": 19.331
     }
    }
   },
@@ -3287,6 +4589,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 11.261
+    },
+    "you": {
+     "answer": "Dr. Abu Baker Asvat was awarded the Order of Luthuli in Silver in **2021**. President Cyril Ramaphosa conferred it posthumously at the National Orders ceremony on 18 November 2021.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 8.38
+    },
+    "linkup": {
+     "answer": "Dr. Abu Baker Asvat was awarded the Order of Luthuli in Silver in **2021** by President Cyril Ramaphosa. The South African Presidency announced the award in November 2021.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 7.606
     }
    }
   },
@@ -3322,6 +4638,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 8.691
+    },
+    "you": {
+     "answer": "S. M. Sikri studied law at **Trinity College, University of Cambridge**. The Supreme Court Observer’s profile identifies his education as an LL.B. at Trinity College and says he pursued law there after initially going to London to study medicine: https://www.scobserver.in/judges/s-m-sikri/",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 12.62
+    },
+    "linkup": {
+     "answer": "S. M. Sikri studied law at Trinity College, Cambridge.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 10.035
     }
    }
   },
@@ -3357,6 +4687,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 10.286
+    },
+    "you": {
+     "answer": "The Guyanese government posthumously awarded Walter Rodney the **Order of Excellence of Guyana**, the country’s highest national honor (in 1993).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.131
+    },
+    "linkup": {
+     "answer": "The Guyanese government posthumously awarded Walter Rodney the **Order of Excellence of Guyana**, the country’s highest national honour (in 1993).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 9.831
     }
    }
   },
@@ -3392,6 +4736,20 @@
      "searches": 2,
      "turns": 5,
      "seconds": 17.368
+    },
+    "you": {
+     "answer": "György Lukács wrote it in **Népszava**, the Hungarian newspaper (in an article dated **April 15, 1919**). The contemporary issue is catalogued in the Arcanum archive: https://adtplus.arcanum.com/hu/view/Nepszava_1919_04/?pg=0&layout=s",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 14.157
+    },
+    "linkup": {
+     "answer": "György Lukács wrote it in the Hungarian newspaper **Népszava**, in an article dated **15 April 1919**.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 15.082
     }
    }
   },
@@ -3427,6 +4785,20 @@
      "searches": 2,
      "turns": 4,
      "seconds": 12.591
+    },
+    "you": {
+     "answer": "Sergio Fajardo Valderrama received his M.Sc. in Mathematics from the **Universidad de los Andes in Bogotá, Colombia**.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 9.397
+    },
+    "linkup": {
+     "answer": "Sergio Fajardo Valderrama received his M.Sc. in Mathematics from the **Universidad de los Andes (University of the Andes) in Bogotá, Colombia**.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 14.944
     }
    }
   },
@@ -3462,6 +4834,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 14.904
+    },
+    "you": {
+     "answer": "Andrew Cuomo signed the bill in **July 2018** (specifically, July 1, 2018). The *Times Herald-Record* reported that he signed it on July 1, and the bill advanced Palm Tree’s formation to January 2019: https://www.recordonline.com/story/news/2018/07/02/cuomo-signs-bill-to-start/11612777007/",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 11.01
+    },
+    "linkup": {
+     "answer": "Andrew Cuomo signed the bill in **July 2018** (specifically, July 1, 2018). The New York State Senate’s bill record lists the action date as July 1, 2018: https://www.nysenate.gov/legislation/bills/2017/S7861",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 12.77
     }
    }
   },
@@ -3497,6 +4883,20 @@
      "searches": 4,
      "turns": 3,
      "seconds": 12.728
+    },
+    "you": {
+     "answer": "Leonard Perry Jr. is originally from Dallas, Texas. The Weber State athletics biography describes him as a native of Dallas.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.448
+    },
+    "linkup": {
+     "answer": "Leonard Perry Jr. is originally from Dallas, Texas. Weber State’s official athletics biography identifies him as a native of Dallas.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 4,
+     "seconds": 11.869
     }
    }
   }

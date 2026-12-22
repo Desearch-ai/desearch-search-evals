@@ -1570,10 +1570,16 @@ details[open] > summary > .disclosure-icon {
 }
 .matrix th,
 .matrix td {
-  padding: 18px 24px;
+  padding: 18px 8px;
   text-align: left;
   border-bottom: 1px solid var(--color-border);
   min-width: 120px;
+}
+.matrix tr > :first-child {
+  padding-left: 24px;
+}
+.matrix tr > :last-child {
+  padding-right: 24px;
 }
 .matrix thead th {
   font-weight: 500;
@@ -1654,6 +1660,9 @@ details[open] > summary > .disclosure-icon {
   color: var(--color-text-muted);
 }
 
+.matrix thead .provider-identity {
+  gap: 8px;
+}
 .matrix thead .provider-transport {
   display: block;
   font-family: var(--font-mono);

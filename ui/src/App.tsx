@@ -65,7 +65,11 @@ function Results({ summary }: { summary: Summary }) {
   const [browsed, setBrowsed] = useState(browsable[0]?.id);
   const [chosen, setChosen] = useState(MEASURES[0].id);
   const measure = MEASURES.find((m) => m.id === chosen) ?? MEASURES[0];
-  const { rows, shared } = averages(benchmarks);
+  const pool = benchmarks.filter(
+    (b) => !measure.benchmarks || measure.benchmarks.includes(b.id),
+  );
+  const { rows, shared } = averages(pool);
+  const everyBenchmark = shared.length === pool.length;
 
   return (
     <div className="bench-content">
@@ -87,9 +91,11 @@ function Results({ summary }: { summary: Summary }) {
           rows={rows}
           measure={measure}
           scope={
-            shared.length === benchmarks.length
-              ? `Mean of all ${benchmarks.length} benchmarks.`
-              : `Mean of the ${shared.length} benchmarks every provider has run.`
+            everyBenchmark && measure.scope
+              ? measure.scope
+              : everyBenchmark
+                ? `Mean of all ${pool.length} benchmarks.`
+                : `Mean of the ${shared.length} benchmarks every provider has run.`
           }
         />
       </section>

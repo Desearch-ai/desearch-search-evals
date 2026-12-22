@@ -3,8 +3,10 @@ import logo from "../assets/desearch-logo.png";
 import exa from "../assets/logos/exa.png";
 import parallel from "../assets/logos/parallel.png";
 import tavily from "../assets/logos/tavily.png";
+import you from "../assets/logos/you.png";
+import linkup from "../assets/logos/linkup.png";
 
-const LOGOS: Record<string, string> = { exa, parallel, tavily };
+const LOGOS: Record<string, string> = { exa, parallel, tavily, you, linkup };
 
 export function ProviderIdentity({ id, note }: { id: string; note?: string }) {
   return (

@@ -32,6 +32,20 @@
      "searches": 6,
      "turns": 3,
      "seconds": 29.976
+    },
+    "you": {
+     "answer": "The country was **France**.\n\nThe last London club to win the UEFA Champions League as of August 1, 2024 was **Chelsea**, which defeated Manchester City 1–0 in the 2021 final. The later winners were Real Madrid (2022), Manchester City (2023), and Real Madrid (2024), so Chelsea remained the most recent London winner.\n\nAt the time of Chelsea’s 2021 victory, **France were the FIFA World Cup holders**, having won the 2018 World Cup. Sources: [UEFA’s 2021 final report](https://www.uefa.com/uefachampionsleague/news/0269-1265192e6b34-2bbf4a4f199c-1000--where-the-2021-champions-league-final-was-won-and-lost/) and [FIFA’s 2018 World Cup account](https://inside.fifa.com/tournaments/mens/worldcup/2018russia/news/formidable-france-secure-second-title).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 20.963
+    },
+    "linkup": {
+     "answer": "**France.** The most recent UEFA Champions League win by a London club was Chelsea’s 1–0 victory over Manchester City on **29 May 2021** ([UEFA report](https://www.uefa.com/uefachampionsleague/news/0269-12650cedca55-37515f69768e-1000--man-city-0-1-chelsea-havertz-gives-blues-second-champions/)). At that time, **France** were the reigning FIFA World Cup holders, having won the 2018 tournament; Argentina did not become holders until December 2022 ([FIFA](https://inside.fifa.com/news/flying-france-equipped-for-trophy-defence)).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 5,
+     "seconds": 30.313
     }
    }
   },
@@ -67,6 +81,20 @@
      "searches": 5,
      "turns": 3,
      "seconds": 18.245
+    },
+    "you": {
+     "answer": "The person was **Dmitri Mendeleev**.\n\nReasoning:\n1. Martin Heinrich Klaproth discovered both **zirconium and uranium in 1789** (the same year).\n2. Uranium has atomic number **92**; nine higher is **101**.\n3. Element 101 is **mendelevium**, which the Royal Society of Chemistry says is named for **Dmitri Mendeleev**.\n\nSources: [Britannica on Klaproth](https://www.britannica.com/biography/Martin-Heinrich-Klaproth) and the [Royal Society of Chemistry’s mendelevium entry](https://periodic-table.rsc.org/element/101/mendelevium).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 17.224
+    },
+    "linkup": {
+     "answer": "The person was **Dmitri Ivanovich Mendeleev**.\n\nReasoning:\n- Martin Heinrich Klaproth discovered zirconium in 1789; Britannica also records that he discovered uranium in the same year ([Britannica](https://www.britannica.com/biography/Martin-Heinrich-Klaproth)).\n- Uranium’s atomic number is 92 ([Royal Society of Chemistry](https://periodic-table.rsc.org/element/92/uranium)).\n- 92 + 9 = 101, identifying the element as **mendelevium**.\n- Mendelevium is atomic number 101 and was named in recognition of the Russian chemist Dmitri Mendeleev ([Royal Society of Chemistry](https://periodic-table.rsc.org/element/101/Mendelevium)).",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 3,
+     "seconds": 20.727
     }
    }
   },
@@ -102,6 +130,20 @@
      "searches": 7,
      "turns": 5,
      "seconds": 27.083
+    },
+    "you": {
+     "answer": "The 2003 Grand Prix went to *Bored in Brno* (*Nuda v Brně*). Its editor was Jiří Brožek—the Czech National Film Archive’s Filmový přehled lists him as the film’s editor—and Brožek was born in **Roudnice nad Labem, Czech Republic** (then Czechoslovakia). Sources: [Bratislava IFF award listing](https://en.wikipedia.org/wiki/Bratislava_International_Film_Festival), [Filmový přehled biography/filmography](https://www.fil movyprehled.cz/en/person/154/jiri-brozek) (URL: https://www.filmovyprehled.cz/en/person/154/jiri-brozek).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 6,
+     "seconds": 24.013
+    },
+    "linkup": {
+     "answer": "The 2003 Grand Prix winner was *Bored in Brno*, edited by Jiří Brožek. Jiří Brožek was born in **Roudnice nad Labem, Czech Republic**.\n\nSources: [Bratislava International Film Festival results](https://www.imdb.com/event/ev0000116/2003/1/), [film credits](https://www.filmcenter.gov.cz/en/films-people/3776-bored-in-brno), and [Brožek’s biography](https://www.filmovyprehled.cz/cs/person/154/jiri-brozek).",
+     "score": 1.0,
+     "searches": 7,
+     "turns": 6,
+     "seconds": 30.921
     }
    }
   },
@@ -137,6 +179,20 @@
      "searches": 12,
      "turns": 6,
      "seconds": 41.411
+    },
+    "you": {
+     "answer": "The 50th city was **Arlington, Texas** (2023 estimate: 398,431), according to the 2023 Census-based city ranking. Arlington was founded in **1876** (the Texas State Historical Association says it was founded as a market town that year). Frank Fox received UK Patent **1,344,259 on January 16, 1974**. Therefore:\n\n**1974 − 1876 = 98 years**\n\nSo, he received the patent **98 years after Arlington’s founding**. Sources: [2023 city-population table](http://web.archive.org/web/20240522174719/https://en.wikipedia.org/wiki/List_of_United_States_cities_by_population), [Texas State Historical Association](https://www.tshaonline.org/handbook/entries/arlington-tx), and [patent date reference](https://en.wikipedia.org/wiki/Rubik%27s_Cube).",
+     "score": 1.0,
+     "searches": 10,
+     "turns": 5,
+     "seconds": 44.18
+    },
+    "linkup": {
+     "answer": "The 50th most populous U.S. city based on 2023 estimate data was Arlington, Texas (population 401,203). Arlington was founded in 1876, and Frank Fox received UK Patent 1344259 on January 16, 1974. Therefore, 1974 − 1876 = **98 years** after the city’s founding.",
+     "score": 1.0,
+     "searches": 9,
+     "turns": 6,
+     "seconds": 58.57
     }
    }
   },
@@ -172,6 +228,20 @@
      "searches": 4,
      "turns": 3,
      "seconds": 18.195
+    },
+    "you": {
+     "answer": "Małgorzata Rożniecka won **Miss International 2001**. The murdered pageant winner was **Agnieszka Kotlarska**, who won **Miss International 1991** and was later stabbed by her stalker. Therefore, the difference in title years was **10 years (2001 − 1991)**.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 21.25
+    },
+    "linkup": {
+     "answer": "Małgorzata Rożniecka won Miss International in **2001**. The pageant winner murdered by her stalker was **Agnieszka Kotlarska**, who won Miss International in **1991**. The difference is **10 years** (2001 − 1991).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 13.404
     }
    }
   },
@@ -207,6 +277,20 @@
      "searches": 9,
      "turns": 6,
      "seconds": 46.654
+    },
+    "you": {
+     "answer": "The 2020 Census cities meeting the at-least-100,000 threshold were Oklahoma City (681,054), Tulsa (413,066), Norman (128,026), and Broken Arrow (113,540). The Oklahoma Department of Commerce’s census-based historical table gives their 1990 populations as:\n\n- Oklahoma City: 444,719\n- Tulsa: 367,302\n- Norman: 80,071\n- Broken Arrow: 58,043\n\nAdding them: **444,719 + 367,302 + 80,071 + 58,043 = 950,135**.\n\nTherefore, the total 1990 population was **950,135 residents**. Sources: [U.S. Census Bureau 2020 figures](https://www.census.gov/quickfacts/geo/chart/lawtoncityoklahoma/POP010220) and [Oklahoma Department of Commerce historical census table](https://digitalprairie.ok.gov/digital/api/collection/stgovpub/id/5843/download).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 4,
+     "seconds": 31.81
+    },
+    "linkup": {
+     "answer": "According to the 2020 Census, the Oklahoma cities with at least 100,000 residents were Oklahoma City (681,054), Tulsa (413,066), Norman (128,026), and Broken Arrow (113,540). Their 1990 Census populations were 444,719, 367,302, 80,071, and 58,043, respectively. Therefore: 444,719 + 367,302 + 80,071 + 58,043 = **950,135 residents**.",
+     "score": 1.0,
+     "searches": 11,
+     "turns": 6,
+     "seconds": 44.211
     }
    }
   },
@@ -242,6 +326,20 @@
      "searches": 7,
      "turns": 4,
      "seconds": 28.255
+    },
+    "you": {
+     "answer": "12 years. Mike Tyson was 23 (23 years, 226 days) when he lost to Buster Douglas on February 11, 1990; Tyson Fury was 35 (35 years, 9 months) when he lost to Oleksandr Usyk on May 18, 2024. Sources: [Mike Tyson record](https://en.wikipedia.org/wiki/Mike_Tyson) and [Fury–Usyk fight](https://en.wikipedia.org/wiki/Tyson_Fury_vs._Oleksandr_Usyk).",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 3,
+     "seconds": 17.411
+    },
+    "linkup": {
+     "answer": "12 years",
+     "score": 1.0,
+     "searches": 8,
+     "turns": 4,
+     "seconds": 33.423
     }
    }
   },
@@ -277,6 +375,20 @@
      "searches": 9,
      "turns": 12,
      "seconds": 50.036
+    },
+    "you": {
+     "answer": "Using the conventional war dates—World War I beginning on 28 July 1914 and World War II ending on 2 September 1945—the relevant Pruett-rule blue moons (the second full moon in a calendar month) fell on:\n\n- 31 January 1915\n- 31 March 1915\n- 30 September 1917\n- 30 July 1920\n- 30 April 1923\n- 31 October 1925\n- 31 August 1928\n- 31 May 1931\n- 31 March 1934\n- 30 September 1936\n- 31 July 1939\n- 30 April 1942\n- 31 October 1944\n\nThus, **8** of them occurred on the 31st of the month. (Dates follow the cited blue-moon table’s UTC convention.) Sources: [Blue moon dates and Pruett rule](https://en.wikipedia.org/wiki/Blue_moon#Blue_moon_dates); [WWI dates](https://www.britannica.com/event/World-War-I); [WWII end date](https://www.historyback.com/en/world/NorthAmerica/1001046330.html).",
+     "score": 0.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 24.745
+    },
+    "linkup": {
+     "answer": "**6.**\n\nI used the Pruett rule as the calendrical definition: a blue moon is the **second full moon in a calendar month**, rather than the seasonal (“third full moon in a season of four”) definition. The Pruett-rule blue moons in the interval from the start of WWI (1914) through the end of WWII (1945) were:\n\n- 1915: January 31, March 31\n- 1917: September 30\n- 1920: July 30\n- 1925: October 31\n- 1931: May 31\n- 1934: March 31\n- 1936: September 30\n- 1939: July 31\n- 1942: April 30\n\nThe dates on the 31st are January 31, 1915; March 31, 1915; October 31, 1925; May 31, 1931; March 31, 1934; and July 31, 1939—**six in total**.\n\nSources: [Blue moon reference table](https://www.wikiwand.com/en/Blue_moon) (Pruett-rule dates, listed in UTC); [definition and historical explanation](https://www.independent.co.uk/space/night-sky-stars-blue-moon-may-b2970940.html).",
+     "score": 0.0,
+     "searches": 9,
+     "turns": 6,
+     "seconds": 36.2
     }
    }
   },
@@ -312,6 +424,20 @@
      "searches": 4,
      "turns": 4,
      "seconds": 21.742
+    },
+    "you": {
+     "answer": "Virginia Woolf died on March 28, 1941. The U.S. president who also died on March 28 was Dwight D. Eisenhower (March 28, 1969), whose full name was **Dwight David Eisenhower**. Therefore, his middle name was **David**.\n\nSources: [UK National Archives on Woolf’s death date](https://www.nationalarchives.gov.uk/explore-the-collection/stories/virginia-woolf-death-duty-record/); [Miller Center biography of Eisenhower](https://millercenter.org/president/eisenhower).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 2,
+     "seconds": 10.784
+    },
+    "linkup": {
+     "answer": "Virginia Woolf died on March 28, 1941, according to the UK National Archives. The U.S. president who died on March 28 was Dwight D. Eisenhower, who died on March 28, 1969, according to the Eisenhower Presidential Library. His commonly used full name was **Dwight David Eisenhower**, so the middle name is **David**.\n\nSources:\n- UK National Archives: https://www.nationalarchives.gov.uk/explore-the-collection/stories/virginia-woolf-death-duty-record/\n- Eisenhower Presidential Library: https://www.eisenhowerlibrary.gov/eisenhowers/dwight-d-eisenhowers-final-post\n- White House: https://www.whitehouse.gov/presidential-actions/2026/10/presidential-message-on-the-birthday-of-president-dwight-d-eisenhower-c6b1/",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 4,
+     "seconds": 21.919
     }
    }
   },
@@ -347,6 +473,20 @@
      "searches": 5,
      "turns": 5,
      "seconds": 27.494
+    },
+    "you": {
+     "answer": "The name **Looney Tunes** was inspired by Disney’s **Silly Symphonies**. Its first cartoon was **_The Skeleton Dance_ (1929)**, which had a running time of **5 minutes 31 seconds** (often rounded to 6 minutes).",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 4,
+     "seconds": 22.849
+    },
+    "linkup": {
+     "answer": "The series was Disney’s **Silly Symphonies**, whose first cartoon was **The Skeleton Dance (1929)**. Its listed running time was **5 minutes 31 seconds** (often rounded to about six minutes). D23 identifies *The Skeleton Dance* as the first *Silly Symphony*, and the film’s listings give the 5:31 runtime.",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 5,
+     "seconds": 22.767
     }
    }
   },
@@ -382,6 +522,20 @@
      "searches": 4,
      "turns": 4,
      "seconds": 17.765
+    },
+    "you": {
+     "answer": "Yes. The person was Winnie Ewing, who served as SNP president from 1987 to 2005. She was born on 10 July 1929, while the Scottish National Party was founded in 1934—so she was alive and about four years old when it was founded. Sources: [BBC](https://www.bbc.com/news/uk-scotland-65988094), [Irish Times](https://www.irishtimes.com/obituaries/2023/07/15/winnie-ewing-obituary-trailblazer-on-scottish-independence/), and [Britannica](https://www.britannica.com/topic/Scottish-National-Party).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 2,
+     "seconds": 11.14
+    },
+    "linkup": {
+     "answer": "Yes. The person was Winnie Ewing, who served as SNP president from 1987 to 2005. She was born on 10 July 1929, while the SNP was founded on 7 April 1934, so she was alive—and four years old—when the party was founded. Ewing died in 2023.\n\nSources: [The Guardian obituary](https://www.theguardian.com/politics/2023/jun/22/winifred-ewing-obituary); [SNP founding history](https://www.politics.co.uk/history/scottish-national-party-founded-to-campaign-for-self-government/).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 12.255
     }
    }
   },
@@ -417,6 +571,20 @@
      "searches": 5,
      "turns": 4,
      "seconds": 22.197
+    },
+    "you": {
+     "answer": "The first American Godzilla movie is *Godzilla* (1998), whose score was composed by David Arnold. Arnold’s first feature-film score was *The Young Americans* (1993). Counting only letters in the title—“The” (3) + “Young” (5) + “Americans” (8)—gives **16 letters**.",
+     "score": 0.0,
+     "searches": 3,
+     "turns": 2,
+     "seconds": 11.379
+    },
+    "linkup": {
+     "answer": "The first American Godzilla movie is the 1998 film, whose score was composed by David Arnold. Arnold’s first feature-film score was *The Young Americans* (1993). Counting letters only—excluding spaces—“The Young Americans” has 3 + 5 + 8 = **16 letters**.",
+     "score": 0.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 21.941
     }
    }
   },
@@ -452,6 +620,20 @@
      "searches": 5,
      "turns": 4,
      "seconds": 17.512
+    },
+    "you": {
+     "answer": "Her husband is **Yoshihiro Togashi**, and the manga was **_Yu Yu Hakusho_** (also stylized _YuYu Hakusho_). The official Shogakukan past-winners list names Togashi alongside 『幽☆遊☆白書』 in the 39th Shogakukan Manga Award.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 4,
+     "seconds": 14.973
+    },
+    "linkup": {
+     "answer": "Her husband is manga artist **Yoshihiro Togashi**, and he won the Shogakukan Manga Award for authoring **_Yu Yu Hakusho_** (幽☆遊☆白書). Shogakukan’s official historical-awards list pairs Togashi’s name with that title (the 39th award, 1993).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 18.342
     }
    }
   },
@@ -487,6 +669,20 @@
      "searches": 7,
      "turns": 7,
      "seconds": 43.56
+    },
+    "you": {
+     "answer": "The **completion/consecration of the Cathedral of Santiago de Compostela** predates the provincial amalgamation. The cathedral—at the destination of the Camino de Santiago—was consecrated in **1211**, whereas Betanzos and part of Mondoñedo were incorporated into the Province of A Coruña during Spain’s **1833** territorial reorganization. Therefore, the earlier event was in **1211**.",
+     "score": 1.0,
+     "searches": 7,
+     "turns": 4,
+     "seconds": 22.298
+    },
+    "linkup": {
+     "answer": "The **completion (and definitive consecration) of Santiago de Compostela Cathedral** predates the amalgamation. The cathedral—described by Spain’s official tourism site as the endpoint of the pilgrimage—was completed/consecrated in **1211**. The amalgamation of the Province of Betanzos with part of Mondoñedo occurred in the **1833** territorial reorganization. Therefore, the earlier event was the cathedral’s completion, in **1211**.",
+     "score": 1.0,
+     "searches": 7,
+     "turns": 4,
+     "seconds": 30.419
     }
    }
   },
@@ -522,6 +718,20 @@
      "searches": 9,
      "turns": 6,
      "seconds": 38.795
+    },
+    "you": {
+     "answer": "Yes. *Lesticus purpurascens* was described by Stefano (Stefano Ludovico) Straneo in 1959; Straneo was an Italian entomologist, born in Turin, Italy. The species is placed in the subfamily *Pterostichinae*, whose taxonomic authority is Franco Andrea Bonelli (1810). Bonelli was also Italian, born in Cuneo and associated with the University of Turin. Therefore, both entomologists came from Italy.\n\nSources: [*Lesticus purpurascens* authority](https://en.wikipedia.org/wiki/Lesticus_purpurascens), [Pterostichinae authority](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=Scientific_Name&search_value=Pterostichinae&search_kingdom=every&search_span=containing&categories=All&search_credRating=All), [Straneo biography](https://sdei.senckenberg.de/biographies/index.php?befehl=_details&id=12734), [Bonelli biography](https://www.accademiadellescienze.it/accademia/soci/franco-andrea-bonelli).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 6,
+     "seconds": 30.421
+    },
+    "linkup": {
+     "answer": "Yes. The species is cited as *Lesticus purpurascens* **Straneo, 1959** (Catalogue of Life data reproduced by HandWiki: https://handwiki.org/wiki/Biology%3ALesticus_purpurascens). The author was Stefano Ludovico Straneo, an Italian entomologist born in Turin, Italy (Senckenberg’s biographical record: https://sdei.senckenberg.de/biographies/information.php?id=12734). \n\nThe species is placed in the subfamily **Pterostichinae**, whose taxonomic authority is **Bonelli, 1810** (ITIS: https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=931355). That authority refers to Franco Andrea Bonelli, an Italian entomologist born in Cuneo, Italy (Treccani: https://www.treccani.it/enciclopedia/franco-andrea-bonelli_(Dizionario-Biografico)/).\n\nTherefore, both entomologists came from **Italy**.",
+     "score": 1.0,
+     "searches": 11,
+     "turns": 7,
+     "seconds": 42.826
     }
    }
   },
@@ -557,6 +767,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 13.812
+    },
+    "you": {
+     "answer": "Captain Edward John Smith was awarded the **Transport Medal**, with the **“South Africa 1899–1902” clasp**, by King Edward VII in 1903 for transporting troops during the Second Boer War. (He also later received the Royal Naval Reserve’s long-service Reserve Decoration.)",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 12.352
+    },
+    "linkup": {
+     "answer": "Captain Edward John Smith was awarded the **Transport Medal**, with the **“South Africa” clasp**, by King Edward VII in 1903 for his service transporting troops during the Second Boer War.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 10.4
     }
    }
   },
@@ -592,6 +816,20 @@
      "searches": 8,
      "turns": 5,
      "seconds": 33.221
+    },
+    "you": {
+     "answer": "The answer is **2**: **Jack Purvis** and **Andrew Jack**.\n\n- **Jack Purvis** appeared in all three original-trilogy films: *A New Hope* (1977), *The Empire Strikes Back* (1980), and *Return of the Jedi* (1983).\n- **Andrew Jack** appeared in *The Force Awakens* (2015), *The Last Jedi* (2017), and provided the voice of Moloch in *Solo: A Star Wars Story* (2018).\n\nSources: https://en.wikipedia.org/wiki/Jack_Purvis_(actor) and https://en.wikipedia.org/wiki/Andrew_Jack_(dialect_coach)",
+     "score": 1.0,
+     "searches": 8,
+     "turns": 4,
+     "seconds": 26.671
+    },
+    "linkup": {
+     "answer": "**2 actors**: **Jack Purvis** and **Andrew Jack**.\n\n- **Jack Purvis** appeared in all three original-trilogy films: *A New Hope* (1977), *The Empire Strikes Back* (1980), and *Return of the Jedi* (1983). [IMDb biography](https://www.imdb.com/name/nm0701023/bio/)\n- **Andrew Jack** appeared in *The Force Awakens* (2015), *The Last Jedi* (2017), and *Solo: A Star Wars Story* (2018)—the last as the voice of Moloch. [NBC News](https://www.nbcnews.com/pop-culture/movies/star-wars-actor-andrew-jack-dies-coronavirus-76-britain-n1173966)\n\nThis counts credited acting/voice appearances as starring in a film, rather than behind-the-scenes work such as dialect coaching.",
+     "score": 1.0,
+     "searches": 8,
+     "turns": 5,
+     "seconds": 37.964
     }
    }
   },
@@ -627,6 +865,20 @@
      "searches": 6,
      "turns": 3,
      "seconds": 21.658
+    },
+    "you": {
+     "answer": "The independent state was **Vatican City**. La Casita-Garciasville’s total area is **11.3 km²**, while Vatican City’s area is **0.44 km²** (the state established by the 1929 Lateran Treaty). Therefore:\n\n**11.3 − 0.44 = 10.86 km²**\n\nSo, La Casita-Garciasville is **about 10.86 square kilometres bigger**. (Using the unrounded Census total of 11.341379 km² gives approximately 10.90 km².)",
+     "score": 0.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 16.497
+    },
+    "linkup": {
+     "answer": "The independent state was **Vatican City**, established/recognised by the 1929 Lateran Treaty. La Casita-Garciasville’s total area is **11.3 km²**, while Vatican City’s area is **0.44 km²**. Therefore:\n\n**11.3 − 0.44 = 10.86 km²**\n\nSo, La Casita-Garciasville is **about 10.86 square kilometres larger**.",
+     "score": 0.0,
+     "searches": 5,
+     "turns": 3,
+     "seconds": 22.571
     }
    }
   },
@@ -662,6 +914,20 @@
      "searches": 4,
      "turns": 4,
      "seconds": 22.033
+    },
+    "you": {
+     "answer": "The winning goal scorer was **Sidney Crosby**, who scored Canada’s overtime “Golden Goal” against the United States in the 2010 Vancouver Olympic men’s hockey final. His **birthplace was Halifax, Nova Scotia** (at Grace Maternity Hospital), and his **hometown is Cole Harbour, Nova Scotia**, where he grew up. Sources: [Team Canada](https://olympic.ca/team-canada/sidney-crosby/) identifies Cole Harbour as his hometown and credits him with the Golden Goal; [CBC](https://newsinteractives.cbc.ca/longform/the-golden-goal-an-oral-history/) confirms the goal; and [The Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en/article/sidney-crosby) describes him as born in Cole Harbour and raised there. Biographical sources distinguish the specific birthplace (Halifax) from his hometown/upbringing (Cole Harbour).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 15.897
+    },
+    "linkup": {
+     "answer": "The winning goal scorer was **Sidney Crosby**, who scored Canada’s overtime “golden goal” in the 2010 Vancouver men’s hockey final. His **birthplace was Halifax, Nova Scotia**, and his **hometown is Cole Harbour, Nova Scotia**. (Cole Harbour is the community near Halifax where he grew up.)\n\nSources: [Olympics.com](https://www.olympics.com/en/athletes/sidney-crosby) identifies Crosby as the scorer; [The Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en/article/sidney-crosby) documents his Cole Harbour roots; and biographical accounts identify Halifax as his place of birth.",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 6,
+     "seconds": 29.292
     }
    }
   },
@@ -697,6 +963,20 @@
      "searches": 4,
      "turns": 3,
      "seconds": 17.964
+    },
+    "you": {
+     "answer": "The lake is **Lake Kinneret (the Sea of Galilee)** in Israel. Haryana’s state bird is the **Black Francolin** (*Francolinus francolinus*), and the Lake Kinneret and Kinerot Key Biodiversity Area lists a Black Francolin population. Sources: [Haryana state bird](https://avibase.bsc-eoc.org/species.jsp?avibaseid=50658B225BD16740) and [Lake Kinneret KBA factsheet](https://www.keybiodiversityareas.org/en/site/factsheet/8172/assessment).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 15.695
+    },
+    "linkup": {
+     "answer": "The lake is **Lake Hula (Agamon Hula) in northern Israel**. Haryana’s state bird is the **Black Francolin (*Francolinus francolinus*)**, according to the Haryana Forest Department, and birding sources specifically record Black Francolins in the Hula wetland/lake area.\n\nSources: [Haryana Forest Department](https://haryanaforest.gov.in/haryana-states-emblems/); [Israel21c report on Hula Lake](https://archive.israel21c.org/the-bold-and-beautiful-rewilding-of-israels-wetlands/).",
+     "score": 0.0,
+     "searches": 5,
+     "turns": 4,
+     "seconds": 18.704
     }
    }
   },
@@ -732,6 +1012,20 @@
      "searches": 17,
      "turns": 12,
      "seconds": 94.968
+    },
+    "you": {
+     "answer": "Tennis was first played in **France** (the medieval game *jeu de paume*). Interpreting “complete a Grand Slam” as completing a **career Grand Slam in any senior discipline**—singles, men’s/women’s doubles, or mixed doubles—the qualifying French representatives as of August 3, 2024 are:\n\n- **Jean Borotra** — mixed-doubles career Grand Slam; born **1898**. His titles covered the Australian Championships (1928), French Championships (1927), Wimbledon (1925), and U.S. Championships (1926). [Wikipedia’s mixed-doubles list](https://en.wikipedia.org/wiki/List_of_Grand_Slam_mixed_doubles_champions)\n- **Nicolas Mahut** — men’s-doubles career Grand Slam; born **1982**. [Biography](https://en.wikipedia.org/wiki/Nicholas_Mahut)\n- **Pierre-Hugues Herbert** — men’s-doubles career Grand Slam; born **1991**. [Biography](https://en.wikipedia.org/wiki/Pierre-Hugues_Herbert)\n\nCalculation: **1898 + 1982 + 1991 = 5,871**.\n\n**Answer: 5,871.**",
+     "score": 0.0,
+     "searches": 10,
+     "turns": 4,
+     "seconds": 39.724
+    },
+    "linkup": {
+     "answer": "The country is **France**: the ITF says the strongest evidence is that tennis originated there in the 11th or 12th century as *jeu de paume*.\n\nI interpret “complete a Grand Slam” as completing a **career Grand Slam in one discipline** (winning all four majors), including doubles. The qualifying French representatives as of 2024-08-03 are:\n\n- **Jean Borotra** — mixed-doubles career Grand Slam; born **1898**. His mixed-doubles major wins covered Australia (1928), France (1927/1934), Wimbledon (1925), and the U.S. (1926).\n- **Nicolas Mahut** — men’s-doubles career Grand Slam with Pierre-Hugues Herbert; born **1982**.\n- **Pierre-Hugues Herbert** — men’s-doubles career Grand Slam with Nicolas Mahut; born **1991**.\n\nCalculation: **1898 + 1982 + 1991 = 5,971**.\n\n**Answer: 5,971.**",
+     "score": 0.0,
+     "searches": 17,
+     "turns": 17,
+     "seconds": 89.441
     }
    }
   },
@@ -767,6 +1061,20 @@
      "searches": 2,
      "turns": 2,
      "seconds": 9.157
+    },
+    "you": {
+     "answer": "Pablo Picasso died in 1973, and the Pink Floyd album released that year was **_The Dark Side of the Moon_**. The official Pink Floyd site dates its release to March 1973, while Encyclopaedia Britannica gives Picasso’s death date as April 8, 1973.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 9.721
+    },
+    "linkup": {
+     "answer": "Pablo Picasso died in 1973, the same year Pink Floyd released **_The Dark Side of the Moon_**.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 2,
+     "seconds": 9.402
     }
    }
   },
@@ -802,6 +1110,20 @@
      "searches": 3,
      "turns": 4,
      "seconds": 18.805
+    },
+    "you": {
+     "answer": "The author is **J. K. Rowling**, who writes crime fiction under the pseudonym **Robert Galbraith**. As of **August 1, 2024**, she had published these seven books in the *Cormoran Strike* series, in order:\n\n1. *The Cuckoo’s Calling* (2013)\n2. *The Silkworm* (2014)\n3. *Career of Evil* (2015)\n4. *Lethal White* (2018)\n5. *Troubled Blood* (2020)\n6. *The Ink Black Heart* (2022)\n7. *The Running Grave* (2023)\n\nThis is based on Rowling’s official site, which identifies Robert Galbraith as her pseudonym and lists the series; *The Hallmarked Man* is not included because it was published later, in 2025. Sources: [J. K. Rowling’s writing page](https://www.jkrowling.com/writing/) and [the official 2023 announcement for *The Running Grave*](https://www.jkrowling.com/new-robert-galbraith-book-the-running-grave/).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 17.743
+    },
+    "linkup": {
+     "answer": "The author is **J.K. Rowling**, who wrote under the pseudonym **Robert Galbraith**. As of **August 1, 2024**, she had published **seven** books under that alias—the *Cormoran Strike* crime novels:\n\n1. *The Cuckoo’s Calling* (2013)\n2. *The Silkworm* (2014)\n3. *Career of Evil* (2015)\n4. *Lethal White* (2018)\n5. *Troubled Blood* (2020)\n6. *The Ink Black Heart* (2022)\n7. *The Running Grave* (2023)\n\nThis is confirmed by the [official Robert Galbraith media kit](https://robert-galbraith.com/media-kit/), which identifies Galbraith as Rowling’s pseudonym and lists the novels. The official site also described *The Running Grave* as the **seventh** book when it was released in 2023 ([release announcement](https://robert-galbraith.com/the-running-grave-released-today/)).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 20.61
     }
    }
   },
@@ -837,6 +1159,20 @@
      "searches": 6,
      "turns": 4,
      "seconds": 21.369
+    },
+    "you": {
+     "answer": "The commonly reported fastest fish is the Indo-Pacific sailfish, recorded at about 110 km/h (Australian Museum: https://australian.museum/learn/animals/fishes/what-is-the-fastest-fish/). Converting: 110 km/h ÷ 3.6 = 30.56 m/s.\n\nAt the Tokyo 2020 Olympics, Caeleb Dressel won the men’s 50 m freestyle in 21.07 seconds, an Olympic record (ESPN: https://www.espn.com/olympics/summer/2020/results/_/discipline/39/event/145). His average speed was 50 ÷ 21.07 = 2.37 m/s.\n\nTherefore, the difference was 30.56 − 2.37 = approximately **28.18 m/s**. The sailfish figure is a traditional short-burst estimate and is disputed by some modern studies.",
+     "score": 0.0,
+     "searches": 5,
+     "turns": 4,
+     "seconds": 25.59
+    },
+    "linkup": {
+     "answer": "Using the commonly cited **black marlin** maximum speed of **129 km/h** (BBC Science Focus), convert to meters per second: 129 ÷ 3.6 = **35.83 m/s**.\n\nIn the Tokyo 2020 men’s 50 m freestyle, Caeleb Dressel set the Olympic record with **21.07 s** (Olympics.com), giving an average speed of 50 ÷ 21.07 = **2.37 m/s**.\n\n**Difference: 35.83 − 2.37 = approximately 33.46 m/s.**\n\nNote: the black-marlin figure is a reported/estimated peak speed and is debated; it is not directly comparable to a swimmer’s race average. Sources: [BBC Science Focus](https://www.sciencefocus.com/nature/fastest-animals) and [Olympics.com](https://www.olympics.com/en/news/caeleb-dressel-smashes-olympic-record-to-win-50m-freestyle).",
+     "score": 0.0,
+     "searches": 6,
+     "turns": 3,
+     "seconds": 23.659
     }
    }
   },
@@ -872,6 +1208,20 @@
      "searches": 3,
      "turns": 4,
      "seconds": 19.507
+    },
+    "you": {
+     "answer": "As of 1 July 2024, the relevant Games were **Beijing 2008**: Michael Phelps won **eight gold medals**, the record for an athlete at a single Olympic Games (IOC: https://www.olympics.com/en/news/michael-phelps-olympic-medals-record-how-many-gold-swimmer-world-record). The IOC’s Beijing 2008 page says **204 National Olympic Committees** competed (https://www.olympics.com/en/olympic-games/beijing-2008).\n\n204 in Roman numerals is **CCIV**.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 23.913
+    },
+    "linkup": {
+     "answer": "Michael Phelps’s eight gold medals at Beijing 2008 were the most won by an athlete at a single Olympic Games (as of 1 July 2024). The IOC records that **204 National Olympic Committees** competed at Beijing 2008. Therefore, in Roman numerals, the answer is **CCIV** (204). Sources: [Olympics.com on Phelps’s record](https://www.olympics.com/en/news/phelps-eight-gold-haul-ten-years-on-could-it-happen-again) and [IOC/ Olympics.com Beijing 2008 participation](https://www.olympics.com/en/olympic-games/beijing-2008).",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 5,
+     "seconds": 33.378
     }
    }
   },
@@ -907,6 +1257,20 @@
      "searches": 6,
      "turns": 4,
      "seconds": 18.828
+    },
+    "you": {
+     "answer": "The publication was the **Winnipeg Free Press**: its review contains the quoted wording (“She does not shrink from depicting rape, torture or murder”). The newspaper’s own history says its first edition appeared in **1872**, so the answer is **1872**. (The 2007 date appears to refer to *Purge*’s original stage play; the novel was published in 2008.)",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 5,
+     "seconds": 22.916
+    },
+    "linkup": {
+     "answer": "The publication was the **Winnipeg Free Press**, which was founded in **1872**. Its review containing the description is dated April 24, 2010, and the newspaper’s own history says its first edition appeared in 1872.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 5,
+     "seconds": 22.926
     }
    }
   },
@@ -942,6 +1306,20 @@
      "searches": 6,
      "turns": 3,
      "seconds": 18.128
+    },
+    "you": {
+     "answer": "The shared forename is **Tertius**. Virginia Woolf’s description refers to George Eliot’s *Middlemarch*, whose main character includes **Tertius Lydgate** (as noted by the New York Review of Books). The former Burkina Faso prime minister was **Tertius Zongo**, who later served on the board of Canadian mining company SEMAFO (later acquired by Endeavour Mining).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 17.75
+    },
+    "linkup": {
+     "answer": "They share the forename **Tertius**. Virginia Woolf’s description refers to George Eliot’s *Middlemarch*, whose main characters include **Tertius Lydgate**. The former Burkina Faso prime minister was **Tertius Zongo**, who was appointed to the board of Canadian mining company SEMAFO in 2012. Sources: [Woolf’s essay](https://digital.library.upenn.edu/women/woolf/VW-Eliot.html), [Britannica on Tertius Lydgate](https://www.britannica.com/topic/Tertius-Lydgate), and [SEMAFO’s board announcement](https://www.globenewswire.com/news-release/2012/05/14/1473409/0/en/SEMAFO-Announces-New-Appointment-to-Board-of-Directors.html).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 3,
+     "seconds": 21.627
     }
    }
   },
@@ -977,6 +1355,20 @@
      "searches": 7,
      "turns": 4,
      "seconds": 22.713
+    },
+    "you": {
+     "answer": "The song is **“The Albatross,”** and its male co-producer is **Aaron Dessner** (co-produced with Taylor Swift), as listed in the Apple Music credits: https://music.apple.com/us/song/the-albatross/1742058261. Aaron Dessner was born on **April 23, 1976**: https://www.wikidata.org/wiki/Q4661964.",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 4,
+     "seconds": 18.418
+    },
+    "linkup": {
+     "answer": "The song is Taylor Swift’s “The Albatross.” Apple Music credits **Aaron Dessner** as its producer, and a biographical listing from Consequence gives Dessner’s birth date as **April 23, 1976**. Therefore, his birthday is **April 23** (born in 1976).\n\nSources: [Apple Music song credits](https://music.apple.com/us/song/the-albatross/1742058261) · [Consequence Aaron Dessner biography](https://consequence.net/artist/aaron-dessner/)",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 3,
+     "seconds": 21.266
     }
    }
   },
@@ -1012,6 +1404,20 @@
      "searches": 6,
      "turns": 2,
      "seconds": 19.365
+    },
+    "you": {
+     "answer": "Edmund would be oldest.\n\nRelevant dates and inferred birthdays:\n- Battle of Hastings: 14 October 1066. Edmund therefore was born on 14 October 1056. King Henry I died on 1 December 1135, so Edmund was 79.\n- Guy Fawkes’s execution: 31 January 1606. Edward therefore was born on 31 January 1594. The Battle of Naseby was on 14 June 1645, so Edward was 51.\n- London 2012 Olympics opening ceremony: 27 July 2012. Eddie therefore was born on 27 July 1998. Liz Truss announced her resignation as Conservative Party leader on 20 October 2022, so Eddie was 24.\n\nThus the order is Edmund (79), Edward (51), then Eddie (24); Edmund was oldest.",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 3,
+     "seconds": 21.707
+    },
+    "linkup": {
+     "answer": "**Edmund would be oldest.**\n\nRelevant dates are:\n\n- The Battle of Hastings was on **14 October 1066**【https://www.battlefieldstrust.com/resource-centre/battleview.asp?BattleFieldId=17】. Edmund therefore was born on 14 October 1056. Henry I died on **1 December 1135**【https://www.worldhistory.org/Henry_I_of_England/】, so Edmund was **79**.\n- Guy Fawkes was executed on **31 January 1606**【https://www.tudorsociety.com/31-january-the-great-devil-of-all/】. Edward was therefore born on 31 January 1594. The Battle of Naseby occurred on **14 June 1645**【https://historicengland.org.uk/listing/the-list/list-entry/1000023】, making Edward **51**.\n- The London 2012 Olympic opening ceremony was on **27 July 2012**【https://www.royal.uk/opening-olympic-and-paralympic-games-2012】. Eddie was therefore born on 27 July 1998. Liz Truss announced her resignation on **20 October 2022**【https://efe.com/latest-news/2022-10-20/uks-pm-truss-resign-afters-government-plunges-into-chaos/】, making Eddie **24**.\n\nThus, on the specified days: **Edmund (79) > Edward (51) > Eddie (24)**.",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 2,
+     "seconds": 23.724
     }
    }
   },
@@ -1047,6 +1453,20 @@
      "searches": 3,
      "turns": 4,
      "seconds": 19.363
+    },
+    "you": {
+     "answer": "The album was **_Music from Big Pink_** by **The Band**. The United Nations records that the Nuclear Non-Proliferation Treaty was opened for signature on **1 July 1968**, while AllMusic lists _Music from Big Pink_’s release date as **July 1, 1968**. Thus, they share the same date.\n\nSources: [United Nations](https://legal.un.org/avl/ha/tnpt/tnpt.html) · [AllMusic](https://www.allmusic.com/album/music-from-big-pink-mw0000189052)",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 17.184
+    },
+    "linkup": {
+     "answer": "The album was **_Music from Big Pink_ by The Band**. The UN states that the Nuclear Non-Proliferation Treaty opened for signature on **July 1, 1968**, and NPR identifies _Music from Big Pink_ as released on that same date.",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 4,
+     "seconds": 24.538
     }
    }
   },
@@ -1082,6 +1502,20 @@
      "searches": 6,
      "turns": 4,
      "seconds": 23.578
+    },
+    "you": {
+     "answer": "The actress is **Kristen Bell**, who is married to **Dax Shepard**. Shepard provided the voice of **Ruben**, a security guard, in the 2021 animated film *PAW Patrol: The Movie*.\n\nSources: [Kristen Bell](https://en.wikipedia.org/wiki/Kristen_Bell) (Eleanor Shellstrop and spouse Dax Shepard); [*PAW Patrol: The Movie*](https://en.wikipedia.org/wiki/Paw_Patrol:_The_Movie) (Shepard as Ruben).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 12.748
+    },
+    "linkup": {
+     "answer": "The actress is Kristen Bell, and her husband is Dax Shepard. In the 2021 animated film *PAW Patrol: The Movie*, Shepard provided the voice of **Ruben**, one of Mayor Humdinger’s security guards.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 2,
+     "seconds": 11.482
     }
    }
   },
@@ -1117,6 +1551,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 16.588
+    },
+    "you": {
+     "answer": "The **Gupta Empire**. The conventional fall date of the Western Roman Empire is **476 CE**; 24 years later is **500 CE**, by which time the Huns (especially the Alchon/White Huns) had overrun much of the Gupta Empire’s northwestern territory. Sources: [Western Roman Empire](https://en.wikipedia.org/wiki/Western_Roman_Empire) and [Gupta Empire](https://en.wikipedia.org/wiki/Gupta_Empire).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 13.279
+    },
+    "linkup": {
+     "answer": "The **Gupta Empire**. The conventional fall date of the Western Roman Empire is **476 CE**; 24 years later is **500 CE**, when the White Huns (Hunas/Hephthalites) had overrun much of the Gupta Empire. [Britannica](https://www.britannica.com/question/Why-did-the-Gupta-empire-collapse) notes the Gupta decline from repeated Huna invasions, while [Britannica’s Gupta account](https://kids.britannica.com/kids/article/Gupta-dynasty/391020) says that by 500 the White Huns ruled nearly the entire empire.",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 3,
+     "seconds": 20.894
     }
    }
   },
@@ -1152,6 +1600,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 12.024
+    },
+    "you": {
+     "answer": "The athlete was **Jim Hines**, who became the first man to run the 100 metres under 10 seconds at the 1968 Mexico City Olympics. He was drafted by the **Miami Dolphins** in the sixth round (146th overall) of the 1968 NFL Draft.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 7.939
+    },
+    "linkup": {
+     "answer": "The athlete was **Jim Hines**, who ran 9.95 seconds to win the 100 metres at the 1968 Mexico City Olympics. He was drafted by the **Miami Dolphins** in the sixth round (146th overall) of the 1968 NFL Draft. Sources: [Olympics.com](https://www.olympics.com/en/news/record-breaker-hines-goes-sub-10-to-take-100m-gold) and [Pro-Football-Reference](https://www.pro-football-reference.com/players/H/HineJi00.htm).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 19.094
     }
    }
   },
@@ -1187,6 +1649,20 @@
      "searches": 13,
      "turns": 8,
      "seconds": 51.929
+    },
+    "you": {
+     "answer": "The first was *Pterostylis aestiva* D.L.Jones, published in *Muelleria* in 1972. Its flowering plant (the flower-bearing stem) grows to **10–35 cm tall**. The flower itself is only about **2–3 cm long**. Sources: [Flora of Australia/ALA](https://profiles.ala.org.au/opus/foa/profile/Pterostylis%20aestiva) and [VicFlora](https://vicflora.rbg.vic.gov.au/flora/taxon/77a0aef4-4d28-44d9-a987-3c222ae7ca33).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 6,
+     "seconds": 46.648
+    },
+    "linkup": {
+     "answer": "David L. Jones’s first orchid was the **bristly helmet-orchid, *Corybas hispidus***, which he described and published in *The Victorian Naturalist* in 1973. Its flower is **about 3 cm long (when flattened out)**; it is virtually sessile, meaning it sits almost directly on the plant rather than atop a tall flower stalk. The flower’s dorsal sepal is about 3 cm long, while the labellum is about 2 cm long. Sources: [Australian National Herbarium biography](https://canbr.gov.au/biography/jones-david-lloyd.html) and [VicFlora species account](https://vicflora.rbg.vic.gov.au/flora/taxon/a4901156-4d1d-43f2-aa71-6495a99f3990).",
+     "score": 1.0,
+     "searches": 8,
+     "turns": 6,
+     "seconds": 43.934
     }
    }
   },
@@ -1222,6 +1698,20 @@
      "searches": 8,
      "turns": 6,
      "seconds": 33.24
+    },
+    "you": {
+     "answer": "The ace is David McCampbell: he was born in Bessemer, Alabama, and is identified as the highest-scoring American ace to survive World War II (34 victories). The college in Bessemer is Lawson State Community College, which has a Bessemer campus. Its fall-2020 “Full and Part Time Students” demographic table lists **Black/African American — 80%** as the largest demographic.",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 4,
+     "seconds": 20.764
+    },
+    "linkup": {
+     "answer": "The college is **Lawson State Community College** in Bessemer, Alabama. The ace is **David McCampbell**, identified as the highest-scoring American WWII ace to survive the war; he was born in Bessemer. In fall 2020, the college’s largest full- and part-time student demographic was **Black/African American — 80%** (the underlying Data USA figure is 79.6%, rounded to 80%).\n\nSources: [McCampbell’s biography](https://encyclopediaofalabama.org/article/david-mccampbell/), [Lawson State details and 2020 demographic table](https://en.wikipedia.org/wiki/Lawson_State_Community_College), and [Data USA’s 2020 archived profile](https://web.archive.org/web/20230208234757/https%3A//datausa.io/profile/university/lawson-state-community-college).",
+     "score": 1.0,
+     "searches": 11,
+     "turns": 6,
+     "seconds": 45.716
     }
    }
   },
@@ -1257,6 +1747,20 @@
      "searches": 5,
      "turns": 5,
      "seconds": 22.774
+    },
+    "you": {
+     "answer": "*Moana* was released in 2016 (Disney lists its release date as November 23, 2016). The 2016 World Series was won by the Chicago Cubs over the Cleveland Indians, so the losing team was Cleveland. MLB’s 2016 coaching-staff report identifies **Ty Van Burkleo** as one of Cleveland’s hitting coaches (with Matt Quatraro serving as the assistant hitting coach). Therefore, the answer is **Ty Van Burkleo**.\n\nSources: [Disney’s *Moana* page](https://movies.disney.com/moana), [MLB’s 2016 postseason recap](https://www.mlb.com/postseason/history/2016), and [MLB’s Indians coaching-staff report](https://www.mlb.com/news/indians-keeping-coaching-staff-intact-for-2016/c-156000260).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 15.469
+    },
+    "linkup": {
+     "answer": "*Moana* was released in 2016 (Disney lists its release date as November 23, 2016). The 2016 World Series was won by the Chicago Cubs over the Cleveland Indians, so the losing team was Cleveland. Cleveland’s hitting coach was **Ty Van Burkleo**; Matt Quatraro was listed as the assistant hitting coach.  \n\nSources: [Disney’s *Moana* page](https://movies.disney.com/moana), [MLB’s 2016 World Series report](https://www.mlb.com/news/chicago-cubs-win-2016-world-series-c207938228), and [MLB’s Indians coaching-staff report](https://www.mlb.com/news/indians-keeping-coaching-staff-intact-for-2016/c-156000260).",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 3,
+     "seconds": 20.107
     }
    }
   },
@@ -1292,6 +1796,20 @@
      "searches": 1,
      "turns": 2,
      "seconds": 8.52
+    },
+    "you": {
+     "answer": "Adolf Hitler was born on April 20, 1889. Exactly 110 years later, on April 20, 1999, the Columbine High School mass shooting occurred in Littleton, Colorado. તેથી, the answer is the **Columbine High School massacre**.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 7.832
+    },
+    "linkup": {
+     "answer": "Adolf Hitler was born on April 20, 1889. Exactly 110 years later, on April 20, 1999, the Columbine High School massacre occurred in Colorado, USA.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 7.028
     }
    }
   },
@@ -1327,6 +1845,20 @@
      "searches": 6,
      "turns": 6,
      "seconds": 28.576
+    },
+    "you": {
+     "answer": "**Red.** Danon The Kid’s debut was at Hanshin Racecourse (the Japan Racing article says he won his only other race on debut at Hanshin in June). Hanshin Racecourse is in **Takarazuka**, and the Takarazuka city flag is described as white with a **red city emblem** in the centre. Excluding white, the colour is therefore **red**.\n\nSources: [Japan Racing](https://japanracing.jp/_news2020/201222.html); [Hanshin Racecourse](https://en.wikipedia.org/wiki/Hanshin_Racecourse); [Flags of the World—Takarazuka](https://www.crwflags.com/fotw/flags/jp-28-tz.html).",
+     "score": 1.0,
+     "searches": 7,
+     "turns": 4,
+     "seconds": 24.236
+    },
+    "linkup": {
+     "answer": "The racecourse was Hanshin Racecourse, where Danon The Kid debuted; it is in Takarazuka. Takarazuka’s flag has a white field with a **red** city emblem, so excluding white, the colour is **red**. Sources: [Danon The Kid](https://en.wikipedia.org/wiki/Danon_The_Kid), [Hanshin Racecourse address](https://visithanshin.jp/en/spot/619/), and [Takarazuka flag description](https://www.crwflags.com/fotw/flags/jp-28-tz.html).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 25.419
     }
    }
   },
@@ -1362,6 +1894,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 10.123
+    },
+    "you": {
+     "answer": "The parody is **“The Saga Begins,”** and it first appeared on Weird Al’s 1999 studio album **_Running with Scissors_**. The official Weird Al site lists the song among the album’s tracks and identifies it as a parody of Don McLean’s “American Pie.”\n\nSources: [Running with Scissors](https://www.weirdal.com/catalog/running-with-scissors/) · [Parodies & Polkas](https://www.weirdal.com/archives/miscellaneous/parodies-polka/)",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 12.447
+    },
+    "linkup": {
+     "answer": "Weird Al’s parody of “American Pie,” “The Saga Begins,” first appeared on his 1999 album *Running with Scissors*.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 10.635
     }
    }
   },
@@ -1397,6 +1943,20 @@
      "searches": 10,
      "turns": 7,
      "seconds": 33.124
+    },
+    "you": {
+     "answer": "The alumnus was **Paul Gordon Lauren**. The university was **Washington State University** (then Washington State College): a contemporary account places Still at Washington State College in 1933 and identifies the school’s present name as WSU ([Spokesman-Review](https://www.spokesman.com/stories/2009/apr/19/still-life/)). WSU’s own archive identifies Lauren as a WSU alumnus and says that his book *The Evolution of International Human Rights: Visions Seen* was nominated for a Pulitzer Prize ([WSU archive](https://archive.news.wsu.edu/news/1999/04/19/paul-gordon-lauren-to-give-wsu-bhatia-lecture/)).",
+     "score": 0.0,
+     "searches": 7,
+     "turns": 10,
+     "seconds": 48.852
+    },
+    "linkup": {
+     "answer": "The alumnus was **Paul Gordon Lauren** (Washington State University, class of 1968). His book *The Evolution of International Human Rights: Visions Seen* was nominated for a Pulitzer Prize. WSU’s own 1999 announcement explicitly describes Lauren as a “Pulitzer Prize nominee and Washington State University alumnus.”\n\nA clarification on the premise: Clyfford Still actually graduated from **Spokane University** in 1933, but he later earned his MFA at Washington State College (now Washington State University) in 1935. Thus, the university connection yielding the Pulitzer-nominated alumnus is Washington State University.",
+     "score": 0.0,
+     "searches": 11,
+     "turns": 11,
+     "seconds": 58.691
     }
    }
   },
@@ -1432,6 +1992,20 @@
      "searches": 5,
      "turns": 3,
      "seconds": 17.577
+    },
+    "you": {
+     "answer": "Yuri Shefler was **43 years old** when *Serene* was delivered in August 2011. Shefler was born on September 10, 1967, so he had not yet turned 44. Sources: [Superyacht Times reference](https://www.wikiwand.com/en/Serene_(yacht)/) (delivery reported August 5, 2011) and [Yuri Shefler biography](https://www.famousbirthdays.com/people/yuri-shefler.html) (September 10, 1967 birth date).",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 3,
+     "seconds": 16.651
+    },
+    "linkup": {
+     "answer": "Yuri Shefler was **43 years old** when *Serene* was delivered. Fincantieri’s announcement dates the delivery to **6 August 2011**, and Shefler was born on **10 September 1967**—so he had not yet reached his 44th birthday.\n\nSources: [Fincantieri delivery announcement](https://www.fincantieri.com/en/newsroom/press-releases/2011/fincantieri-delivers-the-serene-134-metre-motor-yacht-br-the-largest-yacht-ever-built-in-italy-and-one-of-the-ten-largest-in-the-world); [biographical details](https://www.israel.com/israelis/yuri-shefler).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 5,
+     "seconds": 24.881
     }
    }
   },
@@ -1467,6 +2041,20 @@
      "searches": 11,
      "turns": 16,
      "seconds": 63.307
+    },
+    "you": {
+     "answer": "The general was **Joseph W. (“Vinegar Joe”) Stilwell**. Operation Torch was initially assigned to him, but he was reassigned and **Lieutenant General Dwight D. Eisenhower** took command.\n\nStilwell’s recorded military awards and decorations included:\n\n- **Distinguished Service Cross**\n- **Army Distinguished Service Medal**, with an Oak Leaf Cluster (two awards)\n- **Legion of Merit**\n- **Bronze Star Medal** (posthumous)\n- **Combat Infantryman Badge**\n- **Philippine Campaign Medal**\n- **Mexican Border Service Medal**\n- **China Service Medal**\n- **World War I Victory Medal**, with St. Mihiel and Defensive Sector clasps\n- **American Defense Service Medal**\n- **American Campaign Medal**\n- **Asiatic-Pacific Campaign Medal**, with campaign stars\n- **World War II Victory Medal**\n- **Army of Occupation Medal** (listed in records with an Asia clasp; some archival lists identify it as the Army of Occupation of Germany Medal)\n- **Chevalier of the French Légion d’honneur**\n- **Panama’s La Solidaridad Medal**\n- **Belgium’s Order of Leopold with Palm** and **Croix de Guerre with Palm** (posthumous)\n- British **Mentioned in Despatches**\n- **Air Medal** (posthumous)\n\nThe Chinese **Order of the Blue Sky and White Sun** is sometimes included in biographical lists, but accounts differ; it was reportedly offered to Stilwell and refused, so it should not normally be counted among awards he received.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 6,
+     "seconds": 42.035
+    },
+    "linkup": {
+     "answer": "The general was **Joseph W. (“Vinegar Joe”) Stilwell**. He had initially been selected to plan and command the North African invasion, but was reassigned to China; Eisenhower subsequently received command of Operation Torch. (The U.S. Army’s historical account confirms that the early Torch plan was reviewed by Stilwell: [Army history](https://web.archive.org/web/20100515100444/www.history.army.mil/books/70-7_07.htm).)\n\nStilwell’s principal military decorations were:\n\n- **Distinguished Service Cross**\n- **Army Distinguished Service Medal**, with one bronze Oak Leaf Cluster (two awards)\n- **Legion of Merit**, Commander degree\n- **Bronze Star Medal**\n- **Combat Infantryman Badge**—an exceptional, honorary award made to him near the end of his life\n\nHis broader awards-and-decorations record also included the **Philippine Campaign Medal, Mexican Border Service Medal, World War I Victory Medal, American Defense Service Medal, American Campaign Medal, Asiatic-Pacific Campaign Medal with three bronze campaign stars, World War II Victory Medal, Army of Occupation Medal with Asia clasp (posthumous), French Légion d’honneur (Chevalier),** and Panama’s **Medal of Solidarity**. The Republic of China’s **Order of Blue Sky and White Sun** was reportedly offered to him but refused, so it should not be counted among awards he received. (See the consolidated [Stilwell awards listing](https://en.wikipedia.org/wiki/Joseph_Stilwell#Awards_and_decorations).)",
+     "score": 1.0,
+     "searches": 8,
+     "turns": 9,
+     "seconds": 43.397
     }
    }
   },
@@ -1502,6 +2090,20 @@
      "searches": 7,
      "turns": 7,
      "seconds": 35.443
+    },
+    "you": {
+     "answer": "**“Monster Mash” — Bobby “Boris” Pickett and the Crypt-Kickers.**\n\nThe Cuban Missile Crisis is conventionally dated **October 16–28, 1962** (13 days). Billboard’s Hot 100 shows “Monster Mash” at **No. 1 on the October 20 and October 27 charts**, covering the larger share of that period—roughly October 20–28, or nine days. Billboard’s October 20 chart lists it at No. 1 with one week at the top, and the October 27 chart lists it at No. 1 with two weeks at the top. Sources: [National Archives](https://www.archives.gov/news/topics/cuban-missile-crisis), [Billboard—Oct. 20, 1962](https://www.billboard.com/charts/hot-100/1962-10-20/), and [Billboard—Oct. 27, 1962](https://www.billboard.com/charts/hot-100/1962-10-27/).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 27.336
+    },
+    "linkup": {
+     "answer": "**“Monster Mash” by Bobby “Boris” Pickett and the Crypt-Kickers.** The Cuban Missile Crisis is conventionally dated October 16–28, 1962 (13 days). Billboard’s Hot 100 shows “Monster Mash” at No. 1 for the chart period dated October 20–27, and Billboard reports that it held No. 1 for two weeks in October. Thus, it occupied the top spot for the greatest share of the crisis period (with “Sherry” preceding it). Sources: [Billboard](https://www.billboard.com/music/rock/monster-mash-bobby-boris-pickett-halloween-history-8015114/) and the [JFK Library](https://www.jfklibrary.org/about-us/news-and-press/press-releases/kennedy-library-releases-new-report-on-cuban-missile-crisis-study-documents-impact-of-crisis-on-amer).",
+     "score": 1.0,
+     "searches": 9,
+     "turns": 4,
+     "seconds": 36.185
     }
    }
   },
@@ -1537,6 +2139,20 @@
      "searches": 6,
      "turns": 6,
      "seconds": 29.158
+    },
+    "you": {
+     "answer": "Wisconsin Highway 34 runs through **Wood, Portage, and Marathon counties**. The 2020 Census populations were approximately **74,207 (Wood)**, **70,377 (Portage)**, and **138,013 (Marathon)**, making **Marathon County** the most populous. Marathon County’s seat is **Wausau**.\n\nSources: [Wisconsin Highway 34 route information](https://en.wikipedia.org/wiki/Wisconsin_Highway_34); [U.S. Census QuickFacts—Marathon County](https://www.census.gov/quickfacts/fact/table/marathoncountywisconsin,WI,US/PST045216); [U.S. Census QuickFacts—Wood County](https://www.census.gov/quickfacts/table/PST045215/55141,00); [U.S. Census QuickFacts—Portage County](https://www.census.gov/quickfacts/portagecountywisconsin).",
+     "score": 1.0,
+     "searches": 10,
+     "turns": 4,
+     "seconds": 23.367
+    },
+    "linkup": {
+     "answer": "Wisconsin Highway 34 runs through **Wood, Portage, and Marathon counties**. The 2020 Census populations were approximately **74,207 (Wood)**, **70,377 (Portage)**, and **138,013 (Marathon)**, making **Marathon County** the most populous. Marathon County’s seat is **Wausau**.\n\nSources: [Wisconsin Highway 34 route information](https://en.wikipedia.org/wiki/Wisconsin_Highway_34); [U.S. Census Bureau QuickFacts—Marathon County](https://www.census.gov/quickfacts/fact/table/wausaucitywisconsin,marathoncountywisconsin,WI,US/HSD410220); [U.S. Census Bureau QuickFacts—Portage County](https://www.census.gov/quickfacts/fact/table/portagecountywisconsin,WI,US/PST045222); [U.S. Census Bureau QuickFacts—Wood County](https://www.census.gov/quickfacts/table/PST045215/55141,00); [Wisconsin Counties Association—Marathon County](https://www.wicounties.org/counties/marathon-county/).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 4,
+     "seconds": 25.612
     }
    }
   },
@@ -1572,6 +2188,20 @@
      "searches": 10,
      "turns": 5,
      "seconds": 33.146
+    },
+    "you": {
+     "answer": "The book is Franz Kafka’s *The Metamorphosis*, first published in **1915**—the work described as “one of the seminal works of fiction of the 20th century.” Kafka’s writing was a major inspiration for *Resident Evil: Revelations 2*’s plot. Capcom’s release information lists the Japanese full retail-disc release for PS3 as **March 19, 2015**.\n\nTherefore, the difference was **100 years** (2015 − 1915).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 4,
+     "seconds": 30.499
+    },
+    "linkup": {
+     "answer": "**100 years.**\n\n- The book is Franz Kafka’s *The Metamorphosis*, described as “one of the seminal works of fiction of the 20th century,” and first published in **1915** ([Bookbot](https://bookbot.com/g/400078/m/4725414?fallbackStrategy=mother)).\n- Kafka was a major inspiration for the plot of *Resident Evil: Revelations 2*.\n- The Japanese retail/disc version for PS3 was released in **2015** (specifically March 19, 2015, according to Japanese release listings such as [Famitsu](https://www.famitsu.com/article/202502/33938)).\n\nThus, **2015 − 1915 = 100 years**.",
+     "score": 1.0,
+     "searches": 7,
+     "turns": 4,
+     "seconds": 31.083
     }
    }
   },
@@ -1607,6 +2237,20 @@
      "searches": 6,
      "turns": 5,
      "seconds": 24.284
+    },
+    "you": {
+     "answer": "**1 film:** *Harry Potter and the Prisoner of Azkaban* (released in **2004**).\n\nThe eight films were released in 2001, 2002, 2004, 2005, 2007, 2009, 2010, and 2011. U.S. presidential elections occurred in 2004 and 2008 during that span, so only the 2004 release overlaps. Sources: [Harry Potter film release list](https://en.wikipedia.org/wiki/Harry_Potter_(film_series)) and [U.S. presidential election years](https://www.presidency.ucsb.edu/statistics/elections).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 16.732
+    },
+    "linkup": {
+     "answer": "1 film. The qualifying movie is *Harry Potter and the Prisoner of Azkaban* (released in 2004). The eight films were released in 2001, 2002, 2004, 2005, 2007, 2009, 2010, and 2011. U.S. presidential elections occurred in 2004 and 2008 during that span; no Harry Potter film was released in 2008. Sources: Warner Bros. dates *Prisoner of Azkaban* to June 4, 2004 (https://www.warnerbros.com/movies/harry-potter-and-prisoner-azkaban); the Federal Election Commission identifies November 2, 2004 as the presidential general-election date (https://www.fec.gov/resources/cms-content/documents/2004pres.pdf); Britannica lists the eight film years, including *Azkaban* (2004) (https://www.britannica.com/topic/Harry-Potter).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 4,
+     "seconds": 23.837
     }
    }
   },
@@ -1642,6 +2286,20 @@
      "searches": 2,
      "turns": 4,
      "seconds": 18.224
+    },
+    "you": {
+     "answer": "The album is Corinne Bailey Rae’s self-titled 2006 debut, released 10 years before *The Heart Speaks in Whispers* (2016). Its 2nd track is **“Enchantment.”**",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 2,
+     "seconds": 8.751
+    },
+    "linkup": {
+     "answer": "The album is Corinne Bailey Rae’s self-titled 2006 debut, and its 2nd track is **“Enchantment.”** The Heart Speaks in Whispers was released in 2016, while the 2006 album’s track listing places “Enchantment” at #2. Sources: [The Heart Speaks in Whispers](https://en.wikipedia.org/wiki/The_Heart_Speaks_in_Whispers) and [2006 album track listing](https://www.aceshowbiz.com/music/album/00023260.html).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 13.203
     }
    }
   },
@@ -1677,6 +2335,20 @@
      "searches": 7,
      "turns": 3,
      "seconds": 24.624
+    },
+    "you": {
+     "answer": "Using the original release dates:\n\n- Nancy Kerrigan was assaulted on January 6, 1994. The closest album is **_Dreamspace_ by Stratovarius**, released February 9, 1994—34 days later.\n- Tonya Harding accepted her plea deal and pleaded guilty on March 16, 1994. The closest is again **_Dreamspace_**, released February 9, 1994—35 days earlier.\n\nRelevant album dates: _Dreamspace_ (February 9), _Inside Out_ (July 26), _Awake_ (October 4), and _Promised Land_ (October 18), all in 1994. Thus the answer to both comparisons is **_Dreamspace_ by Stratovarius**. If “Harding’s plea deal” instead refers to Jeff Gillooly’s February 1 plea deal, _Dreamspace_ is still closest—just 8 days later.",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 4,
+     "seconds": 20.734
+    },
+    "linkup": {
+     "answer": "**Dreamspace by Stratovarius** was closest to both dates.\n\n- **Nancy Kerrigan’s assault:** January 6, 1994. *Dreamspace* was released February 9, 1994—**34 days later**.\n- **Tonya Harding’s plea deal:** March 16, 1994. *Dreamspace* was released **35 days earlier**.\n\nFor comparison, the other albums were released much later: *Inside Out* (July 26), *Awake* (October 4), and *Promised Land* (October 18), all in 1994. Sources: [Britannica on the assault](https://www.britannica.com/event/Attack-on-Nancy-Kerrigan), [OregonLive on Harding’s plea](https://www.oregonlive.com/tonya-harding/1994/03/tonya_hardings_plea_guilty_ska.html), and [Stratovarius’s *Dreamspace* release information](https://www.metalkingdom.net/album/stratovarius-dreamspace-640).\n\n(If “Harding’s plea deal” were intended to mean her ex-husband Jeff Gillooly’s February 1 deal, *Dreamspace* is still the closest—8 days later.)",
+     "score": 1.0,
+     "searches": 11,
+     "turns": 4,
+     "seconds": 37.626
     }
    }
   },
@@ -1712,6 +2384,20 @@
      "searches": 6,
      "turns": 3,
      "seconds": 16.839
+    },
+    "you": {
+     "answer": "James Cameron’s *Titanic* (1997) was longer: **3 hours 14 minutes** (194 minutes) versus about **2 hours 40 minutes** (160 minutes) for the actual sinking, from the iceberg collision at about 11:40 p.m. to the ship’s disappearance at about 2:20 a.m.  \n\n**Difference: 34 minutes.**\n\nSources: [IMDb runtime](https://www.imdb.com/title/tt0120338/technical/) and [Britannica’s sinking timeline](https://www.britannica.com/topic/How-long-after-hitting-the-iceberg-did-the-Titanic-sink).",
+     "score": 0.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 25.735
+    },
+    "linkup": {
+     "answer": "James Cameron’s *Titanic* (1997) was longer.\n\n- Film runtime: **3 hours 14 minutes (194 minutes)**.\n- Actual sinking: about **2 hours 40 minutes (160 minutes)**, from the iceberg collision at approximately 11:40 p.m. to the ship’s disappearance at 2:20 a.m.\n\n**Difference: 194 − 160 = 34 minutes.**\n\nSo, using the standard theatrical runtime, the film was **34 minutes longer** than the sinking itself. Sources: [IMDb’s technical listing](https://www.imdb.com/title/tt0120338/technical/) and the [Smithsonian’s National Museum of American History](https://americanhistory.si.edu/collections/object-groups/titanic-group/introduction?edan_fq%5B%5D=object_type%3A%22Photographs%22).",
+     "score": 0.0,
+     "searches": 5,
+     "turns": 3,
+     "seconds": 17.47
     }
    }
   },
@@ -1747,6 +2433,20 @@
      "searches": 3,
      "turns": 2,
      "seconds": 12.246
+    },
+    "you": {
+     "answer": "The screenplay was **_Brokeback Mountain_**. The clue points to Larry McMurtry: *Lonesome Dove* won the 1986 Pulitzer Prize for Fiction, and 20 years later McMurtry and Diana Ossana won the Oscar for Best Adapted Screenplay for *Brokeback Mountain* at the 2006 Academy Awards. [Academy Awards](https://www.oscars.org/oscars/ceremonies/2006) · [Britannica](https://www.britannica.com/biography/Larry-McMurtry)",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 15.131
+    },
+    "linkup": {
+     "answer": "The screenplay was **_Brokeback Mountain_**. Larry McMurtry co-wrote it with Diana Ossana, and they won the 2006 Oscar for Best Adapted Screenplay. This fits the clue because McMurtry’s *Lonesome Dove* won the 1986 Pulitzer Prize for Fiction—20 years earlier. Sources: [Los Angeles Times](https://www.latimes.com/obituaries/story/2021-03-26/larry-mcmurtry-author-of-lonesome-dove-and-the-last-picture-show-dies), [Focus Features](https://www.focusfeatures.com/article/focus-features-20th-anniversary_brokeback-mountain).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 2,
+     "seconds": 8.276
     }
    }
   },
@@ -1782,6 +2482,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 14.925
+    },
+    "you": {
+     "answer": "John Lennon was born at Liverpool Maternity Hospital on Oxford Street. Its postcode is **L7 7BN** (as confirmed by the hospital listing and SAVE Britain’s Heritage). The numerical digits are **7 + 7 = 14**, so the answer is **14**.",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 3,
+     "seconds": 16.724
+    },
+    "linkup": {
+     "answer": "John Lennon was born at Oxford Street (Liverpool) Maternity Hospital. Its postcode is **L7 7BN**, so adding the digits gives **7 + 7 = 14**. (Sources: [The Beatles Bible](https://www.beatlesbible.com/1940/10/09/john-lennon-born/) identifies the hospital; [Liverpool Echo](https://www.liverpoolecho.co.uk/news/nostalgia/two-unassuming-houses-liverpool-reminders-28357297) gives the birthplace postcode.)",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 14.654
     }
    }
   },
@@ -1817,6 +2531,20 @@
      "searches": 8,
      "turns": 4,
      "seconds": 35.851
+    },
+    "you": {
+     "answer": "Construction began on **March 17, 1930**. The firm was **Shreve, Lamb & Harmon**, whose founders/partners were:\n\n- **Richmond H. Shreve** (born June 25, 1877): **52 years old**\n- **Arthur L. Harmon** (born July 13, 1878): **51 years old**\n- **William F. Lamb** (born November 21, 1883): **46 years old**\n\nSo, the founders were **52, 51, and 46**, respectively. These ages are calculated as of the construction start date, before each founder’s 1930 birthday. The Empire State Building’s official history gives the start date, while sources including NC State Libraries and New York Architecture Images identify the firm and its partners/birth dates: [ESB history](https://www.esbnyc.com/about/history), [NC State Libraries](https://ncarchitects.lib.ncsu.edu/people/P000414), and [New York Architecture Images](https://images.nyc-architecture.com/ARCH/ARCH-ShreveLamb.htm). (Strictly speaking, Shreve and Lamb formed the predecessor firm, Shreve & Lamb, in 1924; Harmon joined in 1929, creating the firm commonly credited with the building.)",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 3,
+     "seconds": 19.867
+    },
+    "linkup": {
+     "answer": "The firm was **Shreve, Lamb & Harmon**, founded by **Richmond H. Shreve, William F. Lamb, and Arthur Loomis Harmon**. The Empire State Building’s construction began on **March 17, 1930** (per the building’s official history). Based on their birth dates, they were:\n\n- **Richmond H. Shreve** (born June 25, 1877): **52**\n- **William F. Lamb** (born November 21, 1883): **46**\n- **Arthur L. Harmon** (born July 13, 1878): **51**\n\nSo, the founders were **52, 46, and 51 years old**, respectively. Sources: [Empire State Building official history](https://www.esbnyc.com/about/history), [CultureNow’s firm history](https://culturenow.org/people/fbdd87b4-808e-4272-a8f6-dfe09d78e031), [Lamb biography](https://en.wikipedia.org/wiki/William_F._Lamb), [Harmon biography](https://en.wikipedia.org/wiki/Arthur_Loomis_Harmon), and [Shreve biography](https://en.wikipedia.org/wiki/Richmond_Shreve).",
+     "score": 1.0,
+     "searches": 11,
+     "turns": 4,
+     "seconds": 34.251
     }
    }
   },
@@ -1852,6 +2580,20 @@
      "searches": 4,
      "turns": 3,
      "seconds": 15.52
+    },
+    "you": {
+     "answer": "The Glastonbury Festival was launched in **1970** (the first event was held in September). The British Prime Minister at the time was **Edward Heath**. The official Glastonbury history identifies 1970 as its starting year, and GOV.UK lists Heath as Prime Minister from 1970 to 1974.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 15.354
+    },
+    "linkup": {
+     "answer": "Edward Heath. The first Glastonbury Festival (then the Pilton Pop, Folk & Blues Festival) was held on 19 September 1970, by which time Heath had been British Prime Minister since 19 June 1970.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 2,
+     "seconds": 10.856
     }
    }
   },
@@ -1887,6 +2629,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 17.223
+    },
+    "you": {
+     "answer": "**Park Byeong-Ju (Byung Joo Park)** had the highest rank. He placed **62nd** in the men’s 15 km at the **2002 Salt Lake City Olympics**. For comparison, South Korea’s best result in 2006 was Choi Im-Heon’s **78th** place, so Park’s 62nd was the highest among the South Korean skiers from 2002–2006. Sources: [Olympedia 2002 results](https://www.olympedia.org/countries/KOR/editions/47) and [Olympedia 2006 results](https://www.olympedia.org/countries/KOR/editions/49).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 15.902
+    },
+    "linkup": {
+     "answer": "**Park Byeong-Ju** had the highest (best) rank among South Korean skiers in the Olympic men’s 15 km during 2002–2006. He placed **62nd at the 2002 Salt Lake City Olympics**. For comparison, the best South Korean result in 2006 was Choi Im-Heon’s **78th place**. [Olympedia’s Republic of Korea results](http://www.olympedia.org/event_names/184/countries/KOR) lists these placements.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 17.295
     }
    }
   },
@@ -1922,6 +2678,20 @@
      "searches": 12,
      "turns": 7,
      "seconds": 44.905
+    },
+    "you": {
+     "answer": "Hiyō was in the IJN’s **2nd Carrier Division**, which was commanded at the time of her sinking (20 June 1944) by **Rear Admiral Takaji (Takatsugu) Jōjima**—not a vice admiral. The overall Japanese 1st Mobile Fleet commander was **Vice Admiral Jisaburō Ozawa**. The U.S. Naval History and Heritage Command identifies Jōjima as commander of Force B, which included Carrier Division 2 and Hiyō.",
+     "score": 0.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 18.304
+    },
+    "linkup": {
+     "answer": "At the time Hiyō was sunk (20 June 1944), her **Second Carrier Division** was commanded by **Rear Admiral Takatsugu Jōjima** (often rendered *Takaji Joshima*), not a vice admiral. The overall First Mobile Fleet was commanded by **Vice Admiral Jisaburō Ozawa**. If the question means the vice admiral who had earlier commanded Hiyō’s division, that was **Kakuji Kakuta**, but he had left the post before the sinking.\n\nSources: [U.S. Naval History—Battle of the Philippine Sea](https://www.history.navy.mil/browse-by-topic/wars-conflicts-and-operations/world-war-ii/1944/battle-philippine-sea/turkey-shoot.html); [CombinedFleet—Hiyō](https://www.combinedfleet.com/hiyo.htm).",
+     "score": 1.0,
+     "searches": 7,
+     "turns": 4,
+     "seconds": 33.175
     }
    }
   },
@@ -1957,6 +2727,20 @@
      "searches": 23,
      "turns": 12,
      "seconds": 72.399
+    },
+    "you": {
+     "answer": "The song was **“Two Black Crows Parts 1 & 2 (The Early Bird Catches the Worm)”** by Moran and Mack. Fred J. Rath was elected mayor of Utica in **1927** (the election was held in November 1927), and the 1927 recordings table identifies this as the second-ranked entry, with the Columbia 935 recording documented in DAHR. Sources: [Political Graveyard](https://politicalgraveyard.com/geo/NY/ofc/utica.html), [1927 in music](https://en.wikipedia.org/wiki/1927_in_music), and [DAHR’s Columbia 935-D record](https://adp.library.ucsb.edu/index.php/objects/detail/194696/Columbia_935-D).",
+     "score": 0.0,
+     "searches": 11,
+     "turns": 6,
+     "seconds": 43.8
+    },
+    "linkup": {
+     "answer": "Fred J. Rath was elected mayor of Utica in **1927** (November 8). In the 1927 list of popular recordings incorporating sales reported by the Discography of American Historical Recordings, the second entry is Moran and Mack’s **“Two Black Crows, Parts 1 & 2 (The Early Bird Catches the Worm)”**—cataloged by DAHR as **“Two black crows”** (Columbia 935-D).",
+     "score": 0.0,
+     "searches": 14,
+     "turns": 7,
+     "seconds": 48.22
     }
    }
   },
@@ -1992,6 +2776,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 13.941
+    },
+    "you": {
+     "answer": "The year was **2009**: the Magic’s second NBA Finals appearance was against the Lakers. The flu strain that became a worldwide pandemic that year was **novel influenza A(H1N1), commonly called the 2009 H1N1 or “swine flu” strain**. WHO raised its pandemic alert to Phase 6 on June 11, 2009. Sources: [2009 NBA Finals](https://en.wikipedia.org/wiki/2009_NBA_Finals) and [WHO’s H1N1 overview](https://www.who.int/emergencies/situations/influenza-a-(h1n1)-outbreak).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 10.514
+    },
+    "linkup": {
+     "answer": "The year was **2009**: the Orlando Magic made their second NBA Finals appearance and lost to the Los Angeles Lakers. That same year, **influenza A(H1N1)—the “swine flu”—** spread globally and was declared a pandemic by the WHO on June 11, 2009. Sources: [2009 Finals report](https://www.gainesville.com/story/news/local/2009/06/15/poof-magic-eliminated-by-lakers-in-nba-finals/31710058007/) and [PAHO/WHO](https://www.paho.org/en/news/10-8-2010-who-declares-h1n1-pandemic-over-urges-continued-influenza-vigilance).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 2,
+     "seconds": 9.944
     }
    }
   },
@@ -2027,6 +2825,20 @@
      "searches": 2,
      "turns": 2,
      "seconds": 8.556
+    },
+    "you": {
+     "answer": "The two actors were **Neve Campbell** and **Skeet Ulrich**. Both *The Craft* and *Scream* were released in **1996**—Campbell played Bonnie in *The Craft* and Sidney in *Scream*, while Ulrich played Chris Hooker and Billy Loomis, respectively.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 2,
+     "seconds": 10.601
+    },
+    "linkup": {
+     "answer": "The two actors were **Neve Campbell** and **Skeet Ulrich**. Both appeared in *The Craft* (1996)—Campbell as Bonnie and Ulrich as Chris—and *Scream* (1996)—Campbell as Sidney and Ulrich as Billy.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 12.441
     }
    }
   },
@@ -2062,6 +2874,20 @@
      "searches": 4,
      "turns": 4,
      "seconds": 21.224
+    },
+    "you": {
+     "answer": "The first concert was headlined by the **Manic Street Preachers**. Their first single was **“Suicide Alley”** (as confirmed by the BBC and the band’s history), which contains **12 letters**—7 in “Suicide” and 5 in “Alley,” excluding the space.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 12.665
+    },
+    "linkup": {
+     "answer": "The first concert was the 1999 New Year’s Eve “Manic Millenium” concert by the Manic Street Preachers. Their first single was “Suicide Alley.” Counting letters only (excluding the space), “Suicide” has 7 letters and “Alley” has 5, for a total of **12 letters**.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 22.069
     }
    }
   },
@@ -2097,6 +2923,20 @@
      "searches": 4,
      "turns": 3,
      "seconds": 14.27
+    },
+    "you": {
+     "answer": "The dessert is the **banana split**. Fred Rogers was born in Latrobe, Pennsylvania, and the banana split is credited to David Strickler, who created it in Latrobe in 1904. Sources: [Pennsylvania Book](https://pabook.libraries.psu.edu/literary-cultural-heritage-map-pa/bios/rogers__fred_mcfeely) and [Pennsylvania Historical Marker summary](https://www.hmdb.org/m.asp?m=68062).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 11.481
+    },
+    "linkup": {
+     "answer": "The **banana split**. Fred Rogers was born in Latrobe, Pennsylvania, which is also recognized as the birthplace of the banana split (created there in 1904 by David Strickler). Sources: [Fred Rogers Center](https://www.fredrogerscenter.org/author/fred-rogers-center/) and [Pennsylvania’s banana-split designation](https://www.businesswire.com/news/home/20130724005556/en/Pennsylvania-Official-Great-American-Banana-Split-Celebration).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 15.844
     }
    }
   },
@@ -2132,6 +2972,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 10.81
+    },
+    "you": {
+     "answer": "Michigan was admitted to the Union on January 26, 1837. The British monarch at that time was **King William IV**, who reigned from 1830 to 1837. Sources: [Michigan Legislature](https://www.legislature.mi.gov/documents/publications/MichiganManual/2009-2010/09-10_MM_I_pp_20_Admitting.pdf) and [Historic Royal Palaces](https://www.hrp.org.uk/hampton-court-palace/history-and-stories/william-iv/).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 9.542
+    },
+    "linkup": {
+     "answer": "Michigan was admitted to the Union on January 26, 1837. The British monarch at that time was **King William IV**, who reigned from 1830 until June 20, 1837, when he was succeeded by Queen Victoria.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 11.313
     }
    }
   },
@@ -2167,6 +3021,20 @@
      "searches": 6,
      "turns": 3,
      "seconds": 17.53
+    },
+    "you": {
+     "answer": "**Sailor Moon** was published earliest. Its manga began serialization on **December 28, 1991**, compared with **Wedding Peach** in **March 1994** and **Tokyo Mew Mew** in **September 2000**.\n\nSources: [Sailor Moon](https://en.wikipedia.org/wiki/Sailor_Moon), [Wedding Peach](https://en.wikipedia.org/wiki/Wedding_Peach), [Tokyo Mew Mew](https://en.wikipedia.org/wiki/Tokyo_Mew_Mew).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 2,
+     "seconds": 11.319
+    },
+    "linkup": {
+     "answer": "**Sailor Moon** was published earliest. Its manga began serialization on December 28, 1991, compared with **Wedding Peach** in March 1994 and **Tokyo Mew Mew** in September 2000.\n\nSources: [Sailor Moon](https://en.wikipedia.org/wiki/Sailor_Moon), [Wedding Peach](https://en.wikipedia.org/wiki/Wedding_Peach), [Tokyo Mew Mew](https://en.wikipedia.org/wiki/Tokyo_Mew_Mew).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 2,
+     "seconds": 10.837
     }
    }
   },
@@ -2202,6 +3070,20 @@
      "searches": 4,
      "turns": 4,
      "seconds": 31.265
+    },
+    "you": {
+     "answer": "**A) FGM-148 Javelin** entered service last.\n\n- **FIM-92 Stinger:** entered U.S. Army service/achieved initial operational capability in **1981** (U.S. Army historical records).\n- **9K38 Igla (SA-18):** accepted into Soviet Army service in **1983**. This should not be confused with the earlier, simplified **9K310 Igla-1**, which entered service in 1981.\n- **FGM-148 Javelin:** entered U.S. Army service in **1996** (first fielded to the 3rd Battalion, 75th Ranger Regiment).\n\nTherefore, the latest service entry is **A, the Javelin**. Sources: [U.S. Army—Javelin](https://www.army.mil/article/3189/javelin), [U.S. Army—Stinger history](https://history.redstone.army.mil/miss-javelin.html), and [CIA reference on the 9K38 Igla](https://www.cia.gov/library/abbottabad-compound/54/54DEC20CEEE73EE785AD5FC04331AEF8_IGLA.pdf).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 3,
+     "seconds": 17.522
+    },
+    "linkup": {
+     "answer": "**A) FGM-148 Javelin** entered service last.\n\nApproximate service-entry dates:\n- **9K38 Igla:** 1983 (the earlier Igla-1 entered service in 1981)\n- **FIM-92 Stinger:** 1981\n- **FGM-148 Javelin:** 1996\n\nTherefore, the Javelin was the latest of the three to enter service with its respective military. Sources: [CSIS Missile Threat on Javelin](https://missilethreat.csis.org/missile/fgm-148-javelin/), [Igla reference](https://everything.explained.today/9K38_Igla/), and [Army Recognition on Stinger](https://www.armyrecognition.com/military-products/army/air-defense-systems/man-portable-air-defense-systems/stinger-fim-92-united-states-uk).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 17.906
     }
    }
   },
@@ -2237,6 +3119,20 @@
      "searches": 5,
      "turns": 3,
      "seconds": 14.541
+    },
+    "you": {
+     "answer": "The state is **Alaska**, admitted to the Union on **January 3, 1959**. Its capital is **Juneau**. In the **2000 Census**—the last census of the 20th century—Juneau City and Borough had **30,711 people**, or approximately **30,700 residents**.\n\nSources: [National Archives on Alaska’s admission](https://www.archives.gov/federal-register/codification/proclamations/03269.html), [Alaska state site identifying Juneau as the capital](https://alaska.gov/kids/learn/capitol.htm), and [U.S. Census Bureau 2000 demographic profile](https://www2.census.gov/census_2000/datasets/demographic_profile/Alaska/2kh02.pdf).",
+     "score": 0.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 14.825
+    },
+    "linkup": {
+     "answer": "The state is **Alaska**, admitted to the Union on **January 3, 1959** (National Archives: https://www.archives.gov/federal-register/codification/proclamations/03269.html). Its capital is **Juneau**. The last U.S. census of the 20th century was the **2000 Census**, which recorded **30,711 people** in Juneau City and Borough—approximately **30,700 residents** (U.S. Census Bureau: https://www2.census.gov/library/publications/2001/compendia/ccdb00/tabD1.pdf).",
+     "score": 0.0,
+     "searches": 6,
+     "turns": 3,
+     "seconds": 21.673
     }
    }
   },
@@ -2272,6 +3168,20 @@
      "searches": 4,
      "turns": 5,
      "seconds": 23.812
+    },
+    "you": {
+     "answer": "The ship was named for **Edmund (Fitz) Fitzgerald**, then chairman of Northwestern Mutual—not his son, Edmund B. Fitzgerald. The Wisconsin Marine Historical Society says Fitzgerald was born in **1895**, that the ship sank on **November 10, 1975**, and that he died in **1986 at age 90** ([source](https://wmhs.org/edmund-fitzgerald-a-man-who-left-his-hallmark-on-the-great-lakes/)).\n\nTherefore, he was **alive and 80 years old when the ship sank** (1975 − 1895 = 80, as requested using years only).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 17.29
+    },
+    "linkup": {
+     "answer": "The man was **Edmund Fitzgerald**, the Northwestern Mutual executive after whom the ship was named. He was born in **1895** (March 1), and the SS *Edmund Fitzgerald* sank in **1975** (November 10). Therefore, he was **about 80 years old** at the time of the sinking—indeed, he was still alive then. He died in **1986**, 11 years afterward.\n\nSources: [Who2 biography](https://www.who2.com/bio/edmund-fitzgerald/) (birth/death dates and namesake identification); [Los Angeles Times obituary](https://www.latimes.com/archives/la-xpm-1986-01-12-me-27250-story.html) (identifies the ship as named for him and confirms the 1975 sinking).",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 5,
+     "seconds": 25.523
     }
    }
   },
@@ -2307,6 +3217,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 14.601
+    },
+    "you": {
+     "answer": "The teacher–student chain was:\n\n**Socrates → Plato → Aristotle → Alexander the Great**\n\n- **Socrates** (c. 470–399 BCE) taught **Plato**.\n- **Plato** (c. 428/427–348/347 BCE) taught **Aristotle**; Aristotle studied at Plato’s Academy for about 20 years.\n- **Aristotle** (384–322 BCE) became tutor to the young **Alexander the Great** around 343 BCE.\n- **Alexander the Great** (356–323 BCE) did not teach any of the other three; he was the final student in this sequence.\n\nThus, in chronological order, they are **Socrates, Plato, Aristotle, Alexander**. Sources: [Encyclopaedia Britannica on Aristotle’s teachers and students](https://www.britannica.com/question/Who-were-Aristotles-teachers-and-students), [Britannica on Plato](https://www.britannica.com/biography/Plato), and the [Stanford Encyclopedia of Philosophy on Aristotle](https://plato.stanford.edu/entries/aristotle/).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 2,
+     "seconds": 12.473
+    },
+    "linkup": {
+     "answer": "The teaching chain was:\n\n**Socrates → Plato → Aristotle → Alexander the Great**\n\n- **Socrates taught Plato** (Plato was his most famous pupil).\n- **Plato taught Aristotle**, who studied at Plato’s Academy for about 20 years.\n- **Aristotle tutored Alexander the Great**, beginning around 343–342 BCE, when Alexander was about 13.\n\nThus, their chronological order (by birth) was:\n\n1. **Socrates** — c. 470–399 BCE\n2. **Plato** — c. 428/427–348/347 BCE\n3. **Aristotle** — 384–322 BCE\n4. **Alexander the Great** — 356–323 BCE\n\nThe key qualification is that Socrates and Plato were philosophers rather than “teachers” in a modern institutional sense; the sequence refers to their well-known mentor–pupil relationships. Sources: [Britannica on Aristotle’s teachers and students](https://www.britannica.com/question/Who-were-Aristotles-teachers-and-students) and [Britannica on Aristotle](https://www.britannica.com/biography/Aristotle).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 14.988
     }
    }
   },
@@ -2342,6 +3266,20 @@
      "searches": 6,
      "turns": 7,
      "seconds": 30.288
+    },
+    "you": {
+     "answer": "Robert Vesco was living in **Havana, Cuba**. The BCCI chronology places its formal liquidation in fall 1991; contemporary reporting places Vesco in Cuba by the end of 1982 and specifically identifies Havana as his residence (NBC: https://www.nbcnews.com/id/wbna24471922; UPI: https://www.upi.com/Archives/1985/08/04/Cuba-says-Vesco-living-in-Havana/1187491976000/).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 8,
+     "seconds": 30.392
+    },
+    "linkup": {
+     "answer": "Robert Vesco was living in **Havana, Cuba**. BCCI’s shutdown/liquidation process began in 1991 (with formal winding-up orders following in 1992), and contemporary reporting places Vesco in Havana/Cuba at that time. Sources: [BCCI liquidation timeline](https://bccibank-insights.com/key-events/1991-onwards-liquidation-beyond-headlines), [UPI report on Vesco living in Havana](https://www.upi.com/Archives/1985/08/04/Cuba-says-Vesco-living-in-Havana/1187491976000/), and the [PBS Frontline transcript](https://www.pbs.org/wgbh/frontline/wgbh/pages/frontline/shows/drugs/archive/cubaandcocaine.html), which states in its February 1991 broadcast that Vesco was still living in Cuba.",
+     "score": 1.0,
+     "searches": 7,
+     "turns": 4,
+     "seconds": 27.558
     }
    }
   },
@@ -2377,6 +3315,20 @@
      "searches": 6,
      "turns": 3,
      "seconds": 17.948
+    },
+    "you": {
+     "answer": "HMS Holland 1 was launched in 1901, the year Queen Victoria died. Victoria’s predecessor was King William IV, who ruled from 26 June 1830 until 20 June 1837—just under seven years (about 6 years and 11 months). Sources: [Royal Navy Museums](https://www.royalnavymuseums.org.uk/visit-us/submarine-museum/hms-holland-1), [The Royal Family](https://www.royal.uk/william-iv), and [The Gazette](https://www.thegazette.co.uk/all-notices/content/103883).",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 3,
+     "seconds": 21.714
+    },
+    "linkup": {
+     "answer": "HMS Holland 1 was launched in 1901, the year Queen Victoria died. Victoria’s predecessor was King William IV, who ruled from 26 June 1830 to 20 June 1837—approximately 6 years, 11 months and 25 days (nearly seven years). Sources: https://en.wikipedia.org/wiki/HMS_Holland_1 and https://www.royal.uk/william-iv",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 4,
+     "seconds": 32.61
     }
    }
   },
@@ -2412,6 +3364,20 @@
      "searches": 4,
      "turns": 3,
      "seconds": 12.936
+    },
+    "you": {
+     "answer": "The character is **Aerith Gainsborough** (called **Aeris** in the original English localization) from *Final Fantasy VII*. She is the flower seller from Midgar’s slums who joins Cloud, Barret—the leader of AVALANCHE—and Tifa, the owner of Seventh Heaven bar. Sephiroth kills her, and the developers deliberately designed her death to leave players with a sudden, realistic sense of emptiness. Sources: [Square Enix’s FFVII character descriptions](https://na.finalfantasy.com/en/titles/finalfantasy7/), [Aerith’s character history](https://finalfantasy.fandom.com/wiki/Aerith_Gainsborough), and the [developer interview excerpt](https://www.ff7citadel.com/press/int_edge.shtml).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 12.705
+    },
+    "linkup": {
+     "answer": "The character is **Aerith Gainsborough** (also spelled **Aeris** in some versions) from *Final Fantasy VII*.\n\nShe grows and sells flowers to help support her family, becomes acquainted with **Barret Wallace**, the leader of the eco-terrorist group AVALANCHE, and travels with **Tifa Lockhart**, owner of the Seventh Heaven bar in the Sector 7 slums. Aerith’s death at Sephiroth’s hands was deliberately designed to leave players with a profound feeling of emptiness; director Yoshinori Kitase specifically described that as the intended emotional effect.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 15.283
     }
    }
   },
@@ -2447,6 +3413,20 @@
      "searches": 3,
      "turns": 2,
      "seconds": 10.347
+    },
+    "you": {
+     "answer": "The mall is **Glendale Galleria**. Walt Disney Imagineering is headquartered in Glendale, California, and the Glendale Galleria opened in 1976 with approximately 1.6 million square feet of retail space. Sources: [Walt Disney Imagineering](https://www.wikiwand.com/en/Walt_Disney_Imagineering) and [Los Angeles Times](https://www.latimes.com/socal/glendale-news-press/news/tn-gnp-me-galleria-parking-20180130-story.html).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 2,
+     "seconds": 12.927
+    },
+    "linkup": {
+     "answer": "The mall is **Glendale Galleria** in Glendale, California. Walt Disney Imagineering is headquartered in Glendale, and the Glendale Galleria opened in 1976 with approximately 1.6 million square feet of retail space.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 12.974
     }
    }
   },
@@ -2482,6 +3462,20 @@
      "searches": 9,
      "turns": 6,
      "seconds": 31.77
+    },
+    "you": {
+     "answer": "The school is **Kathleen High School in Lakeland, Florida**—the alma mater of **Ray Lewis**.\n\nHow the clues fit:\n- The Pro Football Hall of Fame lists Lewis in the **Class of 2018** and identifies him as a first-round pick of the **expansion Baltimore Ravens** in 1996.\n- Lewis was selected to **13 Pro Bowls** (some Hall of Fame listings count 12 actual appearances because of a withdrawal, but contemporary career accounts generally say 13 selections).\n- The Ravens’ official history identifies **1996 as the franchise’s inaugural season**, and Lewis played his rookie season for Baltimore.\n- The Ledger specifically identifies Lewis as a **Kathleen High School graduate** and reports his 13 Pro Bowl selections.\n\nSources: [Pro Football Hall of Fame — Ray Lewis](https://www.profootballhof.com/players/ray-lewis), [Baltimore Ravens — Team History](https://www.baltimoreravens.com/team/history/baltimore-football), [The Ledger — Ray Lewis](https://www.theledger.com/story/opinion/editorials/2018/08/04/editorial-today-nfl-immortalizes-one-of-lakelands-own-ray-lewis/6522019007/).",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 3,
+     "seconds": 19.51
+    },
+    "linkup": {
+     "answer": "The school is **Kathleen High School (now Kathleen Senior High School) in Lakeland, Florida**—the alma mater of **Ray Lewis**.\n\nWhy he fits the clues:\n- The Pro Football Hall of Fame’s official announcement lists Lewis among the **Class of 2018**.\n- The Baltimore Ravens’ official history identifies Lewis as a **13-time Pro Bowler** and their second-ever draft pick in **1996**.\n- That same history describes 1996 as the Ravens’ **inaugural season**, so Lewis began his professional career with a team playing its first NFL season.\n- The Ledger identifies him as a **Kathleen High School graduate**, and reports his 13 Pro Bowl selections.\n\nSources: [Pro Football Hall of Fame](https://www.profootballhof.com/news/selection-saturday-results-in-pro-football-hall-of-fame-s-class-of-2018), [Baltimore Ravens team history](https://www.baltimoreravens.com/team/history/mobile-museum/rebirth-of-football), [The Ledger](https://www.theledger.com/story/opinion/editorials/2018/08/04/editorial-today-nfl-immortalizes-one-of-lakelands-own-ray-lewis/6522019007/).",
+     "score": 1.0,
+     "searches": 9,
+     "turns": 5,
+     "seconds": 37.04
     }
    }
   },
@@ -2517,6 +3511,20 @@
      "searches": 8,
      "turns": 6,
      "seconds": 37.059
+    },
+    "you": {
+     "answer": "Shogi is the Japanese form of chess, so the relevant country is **Japan**; xiangqi (Chinese chess) is played in and associated with **China**. Britannica describes shogi as Japanese chess and Chinese chess (xiangqi) as a game played in China.  \n\nUsing 2024 World Bank surface-area figures—**China: 9,562,910 km²** and **Japan: 377,975 km²**—the ratio is:\n\n**9,562,910 ÷ 377,975 ≈ 25.30**\n\nRounded to the nearest whole number, **Japan could fit inside China about 25 times**.",
+     "score": 1.0,
+     "searches": 8,
+     "turns": 4,
+     "seconds": 21.027
+    },
+    "linkup": {
+     "answer": "Shogi is the Japanese form of chess (so the country is **Japan**), while xiangqi is Chinese chess (so the country is **China**), as described by Britannica ([shogi](https://www.britannica.com/topic/shogi); [Chinese chess/xiangqi](https://www.britannica.com/sports/Chinese-chess)).\n\nUsing 2024 World Bank surface-area figures—China: **9,562,910 km²** and Japan: **377,975 km²** ([World Bank surface area data](https://data.worldbank.org/indicator/AG.SRF.TOTL.K2))—the calculation is:\n\n**9,562,910 ÷ 377,975 ≈ 25.30**, which rounds to **25 times**.\n\nTherefore, Japan could fit inside China approximately **25 times**.",
+     "score": 1.0,
+     "searches": 8,
+     "turns": 6,
+     "seconds": 35.454
     }
    }
   },
@@ -2552,6 +3560,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 11.258
+    },
+    "you": {
+     "answer": "The winner was Alexander Kostritsyn (known online as “joiso”). He won 2010 PokerStars WCOOP Event #9, the $1,000 No-Limit Hold’em Two-Day event, which had **1,612 player entries**. Sources: [PokerNews on the 2008 Aussie Millions winner](https://www.pokernews.com/tours/aussie-millions/) and [PokerNews’ WCOOP results](https://www.pokernews.com/news/2010/09/wcoop-day-4-alexander-joiso-kostritsyn-earns-wcoop-bracelet-8957.htm).",
+     "score": 0.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 16.282
+    },
+    "linkup": {
+     "answer": "The winner was **Alexander “joiso” Kostritsyn**. He won 2010 WCOOP Event 9, the $1,000 No-Limit Hold’em Two-Day event, which had **1,612 player entries**. ([PokerNews](https://www.pokernews.com/news/2010/09/wcoop-day-4-alexander-joiso-kostritsyn-earns-wcoop-bracelet-8957.htm))",
+     "score": 0.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 15.981
     }
    }
   },
@@ -2587,6 +3609,20 @@
      "searches": 11,
      "turns": 7,
      "seconds": 37.889
+    },
+    "you": {
+     "answer": "The studio is **Bones**, and its first widely cited collaboration with Sunrise was **_Cowboy Bebop: The Movie (Knockin’ on Heaven’s Door)_ (2001)**. The screenwriter was **Keiko Nobumoto**. (Hajime Yatate was credited for the original story.)",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 3,
+     "seconds": 20.517
+    },
+    "linkup": {
+     "answer": "The screenwriter was **Keiko Nobumoto**. The film was *Cowboy Bebop: Knockin’ on Heaven’s Door* (also known as *Cowboy Bebop: The Movie*), an early Sunrise–BONES collaboration. The BFI credits list Sunrise and BONES as production companies and Nobumoto as screenwriter: https://bfidatadigipres.github.io/anime/2022/04/14/cowboy-bebop/",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 15.381
     }
    }
   },
@@ -2622,6 +3658,20 @@
      "searches": 2,
      "turns": 4,
      "seconds": 15.411
+    },
+    "you": {
+     "answer": "The shared career was **wrestling (professional wrestling)**.\n\nThe 96-year-old father was **Ramjit Raghav**, described by *India Today* as a former wrestler who fathered his second son at 96. The man who killed Nancy and Daniel was **Chris Benoit**, a professional wrestler. Thus, both had careers in wrestling—though Raghav’s “world’s oldest father” status was a widely reported claim rather than an officially verified record.\n\nSources:\n- [India Today on Ramjit Raghav](https://www.indiatoday.in/india/north/story/india-haryana-ramajit-raghav-becomes-world-oldest-dad-at-96-118878-2012-10-16)\n- [Chris Benoit biography](https://en.wikipedia.org/wiki/Chris_Benoit)\n- [Chris Benoit double-murder and suicide](https://en.wikipedia.org/wiki/Chris_Benoit_double-murder_and_suicide)",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 4,
+     "seconds": 19.439
+    },
+    "linkup": {
+     "answer": "The shared career was **professional wrestling**. The 96-year-old father was **Ramjit (Ramajit) Raghav**: India Today identifies him as a former wrestler who later became a farmer, while The Independent reports that he fathered a child at 96. The man who killed Nancy and Daniel was **Chris Benoit**, identified by CBS News as a professional wrestler.  \n\nSources: [India Today on Raghav](https://www.indiatoday.in/india/north/story/india-haryana-ramajit-raghav-becomes-world-oldest-dad-at-96-118878-2012-10-16), [The Independent on Raghav](https://www.independent.co.uk/news/world/asia/nonagenarian-former-wrestler-ramajit-raghav-breaks-his-own-record-after-becoming-father-again-aged-96-8216515.html), and [CBS News on Benoit](https://www.cbsnews.com/news/cops-pro-wrestler-killed-family-self/).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 3,
+     "seconds": 18.906
     }
    }
   },
@@ -2657,6 +3707,20 @@
      "searches": 8,
      "turns": 5,
      "seconds": 33.159
+    },
+    "you": {
+     "answer": "Led Zeppelin’s *The Song Remains the Same* was recorded at Madison Square Garden, whose concert capacity is about 20,000. AC/DC’s first live album, *If You Want Blood You’ve Got It*, was recorded at Glasgow’s Apollo, which had a capacity of 3,500.\n\n**20,000 − 3,500 = 16,500**\n\nSo, Madison Square Garden’s concert capacity was **about 16,500 people larger**.",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 3,
+     "seconds": 15.803
+    },
+    "linkup": {
+     "answer": "Led Zeppelin recorded *The Song Remains the Same* at Madison Square Garden—the band’s official site says the MSG gigs were recorded for the film and soundtrack. Madison Square Garden’s listed concert capacity is **20,000**. AC/DC’s first live album, *If You Want Blood You’ve Got It*, used recordings from Glasgow’s Apollo Theatre, whose official capacity was **3,500** (Glasgow Live).\n\nCalculation: **20,000 − 3,500 = 16,500**.\n\nSo, the Led Zeppelin venue had a concert capacity **16,500 people larger**.",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 5,
+     "seconds": 32.175
     }
    }
   },
@@ -2692,6 +3756,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 11.929
+    },
+    "you": {
+     "answer": "Connor McDavid was born in 1997. The 1997 Stanley Cup was won by the Detroit Red Wings, whose team captain was **Steve Yzerman**. Sources: [NHLPA — Connor McDavid’s birthdate](https://www.nhlpa.com/player/425/connor-mcdavid/); [Hockey-Reference — 1996–97 Red Wings roster (lists the team as Stanley Cup champions and Yzerman as captain)](https://www.hockey-reference.com/teams/DET/1997.html).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 10.228
+    },
+    "linkup": {
+     "answer": "Connor McDavid was born in 1997. The 1997 Stanley Cup was won by the Detroit Red Wings, whose team captain was **Steve Yzerman**. (The NHL’s records identify Yzerman as captain of the 1997–98 champion as well, and NHL.com confirms he accepted the Cup after Detroit’s 1997 victory.)",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 6.936
     }
    }
   },
@@ -2727,6 +3805,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 13.013
+    },
+    "you": {
+     "answer": "The musical was *Wicked*, which premiered on Broadway in 2003 and starred Idina Menzel, the later voice of Elsa in Disney’s *Frozen*. It was composed by **Stephen Schwartz** (who wrote both the music and lyrics). Sources: [Britannica](https://www.britannica.com/biography/Idina-Menzel) and [Playbill](https://playbill.com/production/wicked-broadway-gershwin-theatre-2003).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 2,
+     "seconds": 15.519
+    },
+    "linkup": {
+     "answer": "The musical was **_Wicked_**, which premiered on Broadway in 2003 and starred Idina Menzel (later the voice of Elsa in Disney’s *Frozen*). It was composed by **Stephen Schwartz** (who also wrote the lyrics); Winnie Holzman wrote the book. [NBCUniversal](https://www.nbcuniversal.com/article/everything-you-need-know-about-wicked-ahead-universal-pictures-film) identifies Schwartz as the composer and Menzel as an original star, and confirms the 2003 Broadway premiere.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 12.786
     }
    }
   },
@@ -2762,6 +3854,20 @@
      "searches": 6,
      "turns": 5,
      "seconds": 45.765
+    },
+    "you": {
+     "answer": "The president from the **Kentucky Women Writers Conference**—**Eli Capilouto**, president of the University of Kentucky—has a degree from Harvard University. UK’s official biography says he earned a doctorate in Health Policy and Management from Harvard. The conference’s history identifies it with the University of Kentucky.\n\nBy contrast, the Miami Book Fair is associated with Miami Dade College, whose 2024 president was **Madeline Pumariega**; her listed degrees are from Miami Dade College, St. Thomas University, Florida Atlantic University, and Barry University—not Harvard.\n\nSources: [UK president biography](https://www.uky.edu/president/about/president-eli-capilouto), [Kentucky Women Writers Conference history](https://womenwriters.as.uky.edu/our-history), [Miami Book Fair history](https://miamibookfair.com/about/), and [MDC profile of Pumariega](https://news.mdc.edu/wp-content/uploads/2022/04/executive-profile.pdf).",
+     "score": 1.0,
+     "searches": 8,
+     "turns": 3,
+     "seconds": 19.577
+    },
+    "linkup": {
+     "answer": "The president from the **Kentucky Women Writers Conference**—**Eli Capilouto, president of the University of Kentucky**—has a Harvard degree. The University of Kentucky describes the conference as a program housed in its College of Arts and Sciences, and its official presidential biography says Capilouto holds a **Doctorate in Health Policy and Management from Harvard University**. \n\nBy comparison, the 2024 Miami Book Fair was organized by **Miami Dade College**, whose president was **Madeline Pumariega**; MDC’s biography identifies her as an MDC alumna but does not list a Harvard degree.\n\nSources: [2024 Miami Book Fair description](https://news.miami.edu/stories/2024/11/miami-book-fair-2024.html), [Kentucky Women Writers Conference/UK](https://gws.as.uky.edu/registration-open-kentucky-women-writers-conference), [UK president’s biography](https://pres.uky.edu/about-president), [MDC president’s biography](https://www.mdc.edu/president/madeline-pumariega/).",
+     "score": 1.0,
+     "searches": 8,
+     "turns": 4,
+     "seconds": 33.007
     }
    }
   },
@@ -2797,6 +3903,20 @@
      "searches": 6,
      "turns": 10,
      "seconds": 32.316
+    },
+    "you": {
+     "answer": "They attended the University of Illinois 63 years apart. Minyong “Dragon” Kim, the Kim Jong Un impersonator interviewed by USA TODAY, enrolled in 2009; Hugh Hefner, founder of Playboy, enrolled in 1946. 2009 − 1946 = 63 years. Sources: [USA TODAY on Kim](https://www.usatoday.com/story/news/nation-now/2015/10/07/kim-jong-un-impersonator-big-hit-university-illinois-campus/73514100/) and [The News-Gazette on Hefner](https://www.news-gazette.com/news/local/university-illinois/heres-the-naked-truth/article_a6684e49-32e6-5d16-8d71-6fb030bdced0.html).",
+     "score": 0.0,
+     "searches": 7,
+     "turns": 4,
+     "seconds": 34.196
+    },
+    "linkup": {
+     "answer": "The answer is **66 years**. USA Today identified the impersonator as **Minyong “Dragon” Kim**, an Illinois student who was due to graduate in **2015**. The University of Illinois identifies Playboy founder **Hugh Hefner** as a **1949** graduate. Thus: **2015 − 1949 = 66 years**.\n\nSources: [USA Today](https://www.usatoday.com/story/news/nation-now/2015/10/07/kim-jong-un-impersonator-big-hit-university-illinois-campus/73514100/) and [University of Illinois](https://storied.illinois.edu/writers-and-their-tools/).",
+     "score": 0.0,
+     "searches": 6,
+     "turns": 9,
+     "seconds": 39.014
     }
    }
   },
@@ -2832,6 +3952,20 @@
      "searches": 6,
      "turns": 10,
      "seconds": 32.939
+    },
+    "you": {
+     "answer": "The player was **Michel Kratochvil**. The ATP Tour identifies his career-best Grand Slam result as the fourth round at Wimbledon in 2002, and contemporary coverage confirms he was the Swiss player defeated by Tim Henman in that round.",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 4,
+     "seconds": 15.798
+    },
+    "linkup": {
+     "answer": "The player was **Michel Kratochvil** (full name **Michel Frank Kratochvil**). He was the Swiss player who reached Wimbledon’s fourth round in 2002, where he lost to Tim Henman. [The Guardian](https://www.theguardian.com/sport/2002/jun/30/wimbledon2002.wimbledon8) describes his run to the fourth round, and the [ATP Tour profile](https://www.atptour.com/en/players/michel-kratochvil/k319/bio) confirms his Swiss tennis background.",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 4,
+     "seconds": 20.311
     }
    }
   },
@@ -2867,6 +4001,20 @@
      "searches": 11,
      "turns": 5,
      "seconds": 31.535
+    },
+    "you": {
+     "answer": "The song one position above “Cut It” (No. 91) on Billboard’s 2016 year-end Hot 100 was Usher featuring Young Thug’s “No Limit” (No. 90). Its music video was initially hosted exclusively by **TIDAL**. [Billboard’s chart listing](https://www.billboard.com/charts/year-end/2016/hot-100-songs/) places the songs at Nos. 90–91, while [Complex reported](https://www.complex.com/music/a/jessie-morris/usher-young-thug-gucci-mane-ty-dolla-sign-new-video-no-limit) that the video was a TIDAL-only exclusive.",
+     "score": 1.0,
+     "searches": 7,
+     "turns": 3,
+     "seconds": 17.177
+    },
+    "linkup": {
+     "answer": "The song one position above “Cut It” (#91) on Billboard’s 2016 year-end Hot 100 was Usher featuring Young Thug’s “No Limit” (#90). Its music video was initially hosted exclusively by **Tidal** (later released on YouTube and Vevo). Sources: [2016 year-end chart](https://reference.org/facts/billboard_year-end_hot_100_singles_of_2016/K7wevzdp) and [Complex’s report on the Tidal-exclusive video](https://www.complex.com/music/a/jessie-morris/usher-young-thug-gucci-mane-ty-dolla-sign-new-video-no-limit).",
+     "score": 1.0,
+     "searches": 7,
+     "turns": 3,
+     "seconds": 25.129
     }
    }
   },
@@ -2902,6 +4050,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 16.832
+    },
+    "you": {
+     "answer": "In the **2015 World Championships women’s javelin final** in Beijing, **Lü (Lyu) Huihui of China** placed 2nd with **66.13 m**, and **Sunette Viljoen of South Africa** placed 3rd with **65.79 m**. Katharina Molitor won with **67.69 m** (World Athletics: https://worldathletics.org/competition/calendar-results/results/7078726?eventId=10229533).\n\n- Gold–silver difference: **67.69 − 66.13 = 1.56 m**\n- Silver–bronze difference: **66.13 − 65.79 = 0.34 m**",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 13.076
+    },
+    "linkup": {
+     "answer": "In the women’s javelin final at the 2015 World Championships in Beijing, **Lü Huihui (China)** placed 2nd with **66.13 m**, and **Sunette Viljoen (South Africa)** placed 3rd with **65.79 m**, behind Katharina Molitor’s gold-medal throw of **67.69 m**.\n\n- Gold–silver difference: **67.69 − 66.13 = 1.56 m**\n- Silver–bronze difference: **66.13 − 65.79 = 0.34 m**\n\nSources: [World Athletics report](https://worldathletics.org/news/report/beijing-2015-women-javelin-final); [Der Spiegel results report](https://www.spiegel.de/sport/sonst/leichtathletik-wm-molitor-gewinnt-gold-im-speerwurf-a-1050578.html).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 14.109
     }
    }
   },
@@ -2937,6 +4099,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 12.168
+    },
+    "you": {
+     "answer": "Didier Drogba scored **10 league goals** in his debut Chelsea season (2004–05), compared with Lampard’s 5. Therefore, he scored **5 more league goals**. ([Drogba’s season statistics](https://en.wikipedia.org/wiki/2004%E2%80%9305_Chelsea_F.C._season); [Lampard’s statistics](https://en.wikipedia.org/wiki/Frank_Lampard))",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 14.154
+    },
+    "linkup": {
+     "answer": "Didier Drogba scored **10 league goals** in his debut Chelsea season (2004/05), compared with Lampard’s 5. Therefore, he scored **5 more league goals**. ([Drogba stats](https://www.statmuse.com/fc/ask/didier-drogba-premier-league-goals); [Lampard stats](https://www.statmuse.com/fc/ask/lampard-chelsea-premier-league-goals))",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 16.27
     }
    }
   },
@@ -2972,6 +4148,20 @@
      "searches": 8,
      "turns": 11,
      "seconds": 43.151
+    },
+    "you": {
+     "answer": "**Nine Grammys.** Tom Hanks received his first Oscar on March 21, 1994, at the 66th Academy Awards, for *Philadelphia* (official Oscars record: https://www.oscars.org/oscars/ceremonies/1994). Alan Menken had won four Grammys at the March 1, 1994 ceremony for *Aladdin*, bringing his career total to nine, as reported contemporaneously by the *Los Angeles Times*: https://www.latimes.com/archives/la-xpm-1994-03-02-mn-28971-story.html.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 4,
+     "seconds": 22.696
+    },
+    "linkup": {
+     "answer": "Alan Menken had won **9 Grammys** when Tom Hanks received his first Oscar. Hanks won Best Actor at the 66th Academy Awards on March 21, 1994, for *Philadelphia*. Earlier that month, Menken won four Grammys at the 36th Grammy Awards, bringing his career total to nine, according to the contemporaneous *Los Angeles Times* report: https://www.latimes.com/archives/la-xpm-1994-03-02-mn-28971-story.html",
+     "score": 1.0,
+     "searches": 10,
+     "turns": 5,
+     "seconds": 41.1
     }
    }
   },
@@ -3007,6 +4197,20 @@
      "searches": 4,
      "turns": 4,
      "seconds": 22.978
+    },
+    "you": {
+     "answer": "The UN designated **2000** as the International Year for the Culture of Peace ([UN resolution/background](https://www.un.org/en/ga/62/plenary/peaceculture/bkg.shtml)). Nineteen years later was **2019**. INSEE reports the population of the city/commune of Paris in 2019 as **2,165,423** ([INSEE](https://www.insee.fr/en/statistiques/serie/001760155)), while the U.S. Census Bureau reports Brown County, Kansas’s 2020 census population as **9,508** ([Census QuickFacts](https://www.census.gov/quickfacts/fact/table/browncountykansas/POP010220)).\n\nCalculation: 2,165,423 ÷ 9,508 = 227.75, which rounds to **228 times larger**.",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 5,
+     "seconds": 21.023
+    },
+    "linkup": {
+     "answer": "The UN identifies **2000** as the International Year for a Culture of Peace. Nineteen years later was **2019**. INSEE reports Paris’s 2019 population as **2,165,423**, while the U.S. Census Bureau reports Brown County, Kansas’s 2020 census population as **9,508**.\n\nCalculation: 2,165,423 ÷ 9,508 = **227.75**, which rounds to **228**.\n\n**Answer: Paris’s population was approximately 228 times as large.**",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 6,
+     "seconds": 28.067
     }
    }
   },
@@ -3042,6 +4246,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 11.208
+    },
+    "you": {
+     "answer": "The book is likely *Babar the King* (part of the *Babar* series). Its original French author, Jean de Brunhoff, died at **37**—of tuberculosis in 1937. (His son Laurent, who later continued the series, died at 98.) Sources: [BookTrust](https://www.booktrust.org.uk/book-recommendations/bookfinder/the-story-of-babar/) and [The Guardian](https://www.theguardian.com/us-news/2024/mar/24/laurent-de-brunhoff-author-of-babar-childrens-books-dies-at-98).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 21.352
+    },
+    "linkup": {
+     "answer": "The author was **Jean de Brunhoff**, creator of the *Babar* books, including *Babar the King*. He died aged **37** (on October 16, 1937). [HarperCollins](https://harpercollins.co.uk/blogs/features/from-the-archive-jean-de-brunhoff)",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 3,
+     "seconds": 10.409
     }
    }
   },
@@ -3077,6 +4295,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 10.547
+    },
+    "you": {
+     "answer": "The city was Toronto, which hosted the 2010 G20 Summit. The Great Fire of Toronto destroyed more than 100 buildings in **1904** (on April 19–20). Sources: [G20 Toronto Summit](https://www.g20.utoronto.ca/summits/2010toronto.html) and [Toronto Public Library’s account of the fire](https://blogs.tpl.ca/local-history-genealogy/2018/04/remembering-the-great-fire-of-toronto-1904-april-19-snapshots-in-history/).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 14.94
+    },
+    "linkup": {
+     "answer": "The city was Toronto, which hosted the 2010 G20 Summit. Toronto’s Great Fire destroyed more than 100 buildings in **1904** (April 19–20). Sources: [Government of Canada](https://www.canada.ca/en/news/archive/2010/02/government-canada-brings-g20-summit-to-toronto.html) and [The Weather Network’s account of the fire](https://www.theweathernetwork.com/en/news/weather/severe/this-day-in-weather-history-april-19-1904-the-great-fire-of-1904-toronto).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 4,
+     "seconds": 17.1
     }
    }
   },
@@ -3112,6 +4344,20 @@
      "searches": 3,
      "turns": 3,
      "seconds": 10.053
+    },
+    "you": {
+     "answer": "The **Boston Celtics**. Ronald Reagan was president from January 20, 1981, through January 20, 1989 (Miller Center: https://millercenter.org/president/reagan). During that period, Boston scored **148 points** against the Los Angeles Lakers in Game 1 of the 1985 NBA Finals, winning 148–114—the highest team total in an NBA Finals game (NBA: https://www.nba.com/game/0048400401).",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 3,
+     "seconds": 15.205
+    },
+    "linkup": {
+     "answer": "The **Boston Celtics** scored the most: **148 points** in a **148–114 win over the Los Angeles Lakers in Game 1 of the 1985 NBA Finals** (May 27, 1985). This occurred during Ronald Reagan’s presidency (January 20, 1981–January 20, 1989). Sources: [NBA game summary](https://www.nba.com/game/0048400401) and [American Presidency Project](https://www.presidency.ucsb.edu/people/president/ronald-reagan?page=21).",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 3,
+     "seconds": 21.647
     }
    }
   },
@@ -3147,6 +4393,20 @@
      "searches": 1,
      "turns": 2,
      "seconds": 9.351
+    },
+    "you": {
+     "answer": "Goku’s iconic transformation is **Super Saiyan**. He first achieves it in the original *Dragon Ball Z* anime in **Episode 95**, titled **“Transformed at Last!! The Legendary Super Saiyan, Son Goku,”** during his battle with Frieza. (In *Dragon Ball Z Kai*, the same moment is numbered **Episode 47**.) Source: [Kanzenshuu’s episode 95 guide](https://www.kanzenshuu.com/wiki/Dragon_Ball_Z_Episode_95).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 15.682
+    },
+    "linkup": {
+     "answer": "Goku’s iconic transformation is **Super Saiyan** (the original/first form). It first appears in **Dragon Ball Z, episode 95**, titled **“Transformed at Last!! The Legendary Super Saiyan, Son Goku,”** during his battle with Frieza on Namek. Sources: [CBR](https://www.cbr.com/best-episodes-where-goku-goes-super-saiyan/) and [Fiction Horizon](https://fictionhorizon.com/what-episode-does-goku-turn-super-saiyan-including-video/).",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 8.027
     }
    }
   },
@@ -3182,6 +4442,20 @@
      "searches": 10,
      "turns": 5,
      "seconds": 32.648
+    },
+    "you": {
+     "answer": "The leap year was **1580**.\n\n- Shoghi Effendi was born in **1897** (1 March 1897), and he attended **Balliol College, Oxford**.\n- Balliol College was founded in **1263**.\n- The midpoint is **(1263 + 1897) ÷ 2 = 1580**.\n- **1580 was a leap year** in the Julian calendar.\n\nSources: [Bahá’í Encyclopedia Project](https://www.bahai-encyclopedia-project.org/index.php?option=com_content&view=article&id=129%3Ashoghi-effendi&catid=61%3Astubs), [Balliol College](https://www.balliol.ox.ac.uk/about-balliol), [1580 calendar entry](https://en.wikipedia.org/wiki/1580).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 3,
+     "seconds": 26.742
+    },
+    "linkup": {
+     "answer": "The leap year was **1580**.\n\n- Shoghi Effendi was born in **1897** (Britannica: https://www.britannica.com/biography/Shoghi-Effendi-Rabbani).\n- The college he attended at Oxford was **Balliol College**, which was founded in **1263** (Balliol College: https://www.balliol.ox.ac.uk/about-balliol).\n- The midpoint is:\n  \\[\n  (1263 + 1897) / 2 = 1580\n  \\]\n- **1580 was a leap year** (divisible by 4 and not a century year).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 4,
+     "seconds": 25.92
     }
    }
   },
@@ -3217,6 +4491,20 @@
      "searches": 6,
      "turns": 3,
      "seconds": 25.382
+    },
+    "you": {
+     "answer": "The element is **lead (Pb)**.\n\nReasoning: a tool used for walking a dog is a **leash**, whose synonym is **lead** (especially in British English). **Lead** is also the name of periodic-table element 82, symbol **Pb**. The wordplay relies on the two pronunciations: dog-walking *lead* is usually pronounced “leed,” while the element is pronounced “led.”\n\nSources: [Cambridge Dictionary—leash](https://dictionary.cambridge.org/dictionary/english/leash) (lists “lead” as the UK term/synonym for a dog leash); [Los Alamos National Laboratory—Lead](https://www.lanl.gov/science-engineering/periodic-table/element/lead) (identifies lead as element 82, Pb).",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 17.644
+    },
+    "linkup": {
+     "answer": "**Lead (Pb)** — atomic number **82**. A dog-walking *leash* can be called a *lead* (pronounced “leed”), while the element *lead* is pronounced “led.” Strictly, these are homographs/heteronyms rather than exact homonyms, but this is the wordplay intended.",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 23.08
     }
    }
   },
@@ -3252,6 +4540,20 @@
      "searches": 6,
      "turns": 4,
      "seconds": 23.002
+    },
+    "you": {
+     "answer": "The person is **Jerry Garcia**: Roald Dahl’s first published work, “A Piece of Cake” (published as “Shot Down Over Libya”), appeared on **August 1, 1942**, and Garcia was born on **August 1, 1942**. Garcia was ranked **#13** in Rolling Stone’s 2003 list; in that same list, **Duane Allman** was ranked **#2**. Therefore, the answer is **Duane Allman**.\n\nSources: [Roald Dahl biography](https://en.wikipedia.org/wiki/Roald_Dahl), [Jerry Garcia biography](https://en.wikipedia.org/wiki/Jerry_Garcia), and [Rolling Stone’s archived list](https://web.archive.org/web/20080216161812/https:/www.rollingstone.com/news/story/5937559/the_100_greatest_guitarists_of_all_time/).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 3,
+     "seconds": 17.664
+    },
+    "linkup": {
+     "answer": "The answer is **Duane Allman**.\n\nReasoning:\n- Roald Dahl’s first published work, “Shot Down Over Libya” (later associated with “A Piece of Cake”), appeared on **August 1, 1942**.[Roald Dahl Fans](https://www.roalddahlfans.com/about-dahl/timelines/)\n- **Jerry Garcia**, the guitarist and singer, was born on **August 1, 1942**. Britannica confirms that Rolling Stone ranked Garcia **13th** in its **2003** “100 Greatest Guitarists of All Time” list.[Britannica](https://www.britannica.com/biography/Jerry-Garcia)\n- In that same 2003 list, **Duane Allman was ranked number 2**, as shown in Rolling Stone’s archived list.[Rolling Stone archive](https://web.archive.org/web/20080216161812/https:/www.rollingstone.com/news/story/5937559/the_100_greatest_guitarists_of_all_time/)",
+     "score": 1.0,
+     "searches": 7,
+     "turns": 4,
+     "seconds": 23.497
     }
    }
   },
@@ -3287,6 +4589,20 @@
      "searches": 4,
      "turns": 3,
      "seconds": 12.671
+    },
+    "you": {
+     "answer": "The mountain is **Unnecessary Mountain** (also called **Mount Unnecessary**). It was named because the route to The Lions once required an “unnecessary” ascent over it, but the route was later altered to avoid the summit. [Wikipedia](https://en.wikipedia.org/wiki/Unnecessary_Mountain)",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 10.877
+    },
+    "linkup": {
+     "answer": "The mountain is **Unnecessary Mountain** (also called **Mount Unnecessary**). The official BC Geographical Names record confirms the name and explains that the former route involved a “sharp and unwelcome descent” that was unnecessary before continuing toward West Lion. Source: [BC Geographical Names – Unnecessary Mountain](https://apps.gov.bc.ca/pub/bcgnws/names/39652.html).",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 8,
+     "seconds": 25.532
     }
    }
   },
@@ -3322,6 +4638,20 @@
      "searches": 1,
      "turns": 3,
      "seconds": 10.006
+    },
+    "you": {
+     "answer": "The Falklands War broke out in **1982**, and the **1982 FIFA World Cup was won by Italy**, who defeated West Germany 3–1 in the final.",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 2,
+     "seconds": 14.527
+    },
+    "linkup": {
+     "answer": "The Falklands War broke out in 1982, and Italy won the 1982 FIFA World Cup, defeating West Germany 3–1 in the final.",
+     "score": 1.0,
+     "searches": 1,
+     "turns": 2,
+     "seconds": 7.487
     }
    }
   },
@@ -3357,6 +4687,20 @@
      "searches": 6,
      "turns": 5,
      "seconds": 27.64
+    },
+    "you": {
+     "answer": "There were two Olympic Games in 1988:\n\n- **Calgary, Canada — 1988 Winter Olympics:** The opening ceremony was held at **McMahon Stadium**. The Canadian Encyclopedia confirms both the venue and that Calgary hosted the Winter Games; the IOC’s Calgary page also identifies McMahon Stadium as the ceremony venue. ([Canadian Encyclopedia](https://www.thecanadianencyclopedia.ca/en/article/canada-at-the-1988-olympic-winter-games), [IOC Olympics](https://www.olympics.com/en/olympic-games/calgary-1988))\n- **Seoul, South Korea — 1988 Summer Olympics:** The opening ceremony was held at **Seoul Olympic Stadium (Jamsil Olympic Stadium)**. The IOC states that the stadium hosted the 1988 opening and closing ceremonies. ([IOC Olympic Stadium](https://olympics.com/ioc/legacy/seoul-1988/olympic-stadium))",
+     "score": 1.0,
+     "searches": 4,
+     "turns": 3,
+     "seconds": 23.255
+    },
+    "linkup": {
+     "answer": "In 1988, the Olympics were held in two cities:\n\n- **Seoul, South Korea — 1988 Summer Olympics:** The opening ceremony was held at **Seoul Olympic Stadium** (also known as Jamsil Olympic Stadium) on September 17. [Olympedia identifies the stadium as the venue for the opening ceremony](http://www.olympedia.org/venues/635), and lists Seoul as the host city for the 1988 Summer Games ([overview](http://www.olympedia.org/editions/22)).\n- **Calgary, Canada — 1988 Winter Olympics:** The opening ceremony was held at **McMahon Stadium** on February 13. [Olympedia lists McMahon Stadium as the ceremony venue](http://www.olympedia.org/venues/19) and Calgary as the host city ([overview](http://www.olympedia.org/editions/43)).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 4,
+     "seconds": 22.85
     }
    }
   },
@@ -3392,6 +4736,20 @@
      "searches": 7,
      "turns": 4,
      "seconds": 23.646
+    },
+    "you": {
+     "answer": "The actor is **Peter Fonda**. He appears in *Nadja* as Dr. Van Helsing, and a Golden Palm Star on the Palm Springs Walk of Stars was dedicated to him in 2000. Sources: [*Nadja* cast](https://en.wikipedia.org/wiki/Nadja_(film)); [Peter Fonda biography](https://en.m.wikipedia.org/wiki/Peter_Fonda).",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 4,
+     "seconds": 19.59
+    },
+    "linkup": {
+     "answer": "The actor is **Peter Fonda**. He appears in *Nadja* as Van Helsing, and his Golden Palm Star on the Palm Springs Walk of Stars was dedicated in 2000. Sources: [Nadja cast listing](https://www.wikiwand.com/en/Nadja_(film)) and [IMDb’s Peter Fonda honors](https://www.imdb.com/name/nm0001228/trivia/).",
+     "score": 1.0,
+     "searches": 5,
+     "turns": 3,
+     "seconds": 18.196
     }
    }
   },
@@ -3427,6 +4785,20 @@
      "searches": 2,
      "turns": 3,
      "seconds": 19.288
+    },
+    "you": {
+     "answer": "The two writers were **James Joyce** and **Virginia Woolf**. Both were born in **1882** and died in **1941**—a pairing explicitly noted by *Interesting Literature*, which also identifies them as modernist writers ([source](https://interestingliterature.com/2014/02/five-fascinating-facts-about-james-joyce/)).\n\nTheir dates were:\n- **Joyce:** 2 February 1882 – 13 January 1941 ([Britannica](https://www.britannica.com/biography/James-Joyce))\n- **Woolf:** 25 January 1882 – 28 March 1941 ([Britannica](https://www.britannica.com/biography/Virginia-Woolf))\n\n**Virginia Woolf lived longer, by 82 days.** Using the recorded dates, Joyce’s lifespan was 21,530 days and Woolf’s was 21,612 days, a difference of 82 days. This is date-based; exact times of birth and death are not being considered.",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 25.151
+    },
+    "linkup": {
+     "answer": "The two writers were **James Joyce** and **Virginia Woolf**. Both were born in **1882** and died in **1941**, and both are recognized as major modernist writers.\n\n- **James Joyce:** 2 February 1882 – 13 January 1941\n- **Virginia Woolf:** 25 January 1882 – 28 March 1941\n\n**Virginia Woolf lived longer, by 82 days**: she was born 8 days earlier and died 74 days later than Joyce.\n\nSources: [Britannica on James Joyce](https://www.britannica.com/biography/James-Joyce) and [Britannica on Virginia Woolf](https://www.britannica.com/biography/Virginia-Woolf).",
+     "score": 1.0,
+     "searches": 6,
+     "turns": 4,
+     "seconds": 27.014
     }
    }
   },
@@ -3462,6 +4834,20 @@
      "searches": 5,
      "turns": 4,
      "seconds": 23.663
+    },
+    "you": {
+     "answer": "The seventh state to ratify the Constitution was **Maryland**. The senator is **Ben Cardin**, who entered the U.S. Senate in 2007; he served in the Maryland House of Delegates for **20 years (1967–1987)**. His uncle, **Maurice Cardin**, served there for **16 years (1950/51–1966)**. Therefore, the difference was **4 years**.",
+     "score": 0.0,
+     "searches": 8,
+     "turns": 4,
+     "seconds": 24.464
+    },
+    "linkup": {
+     "answer": "Maryland was the seventh state to ratify the Constitution (April 28, 1788). The senator elected in 2007 was Ben Cardin. The Maryland State Archives lists Cardin as a House of Delegates member from 1967–1986 (20 calendar years), while its former-delegates record lists his uncle Maurice Cardin as serving from 1951–1966 (16 calendar years). Therefore, the difference was **4 years** (20 − 16). Sources: Maryland ratification/state information: https://2023mdmanual.msa.maryland.gov/msa/mdmanual/01glance/html/govern.html ; Ben Cardin biography: https://msa.maryland.gov/msa/mdmanual/39fed/05ussen/former/html/msa01986.html ; Maurice Cardin record: https://www.msa.maryland.gov/megafile/msa/speccol/sc5200/sc5296/pdf/forca-cu.pdf",
+     "score": 0.0,
+     "searches": 13,
+     "turns": 5,
+     "seconds": 44.081
     }
    }
   },
@@ -3497,6 +4883,20 @@
      "searches": 3,
      "turns": 2,
      "seconds": 12.439
+    },
+    "you": {
+     "answer": "Charlemagne died in 814, so eleven years later was 825. The Catholic Pope then was **Pope Eugene II**, whose pontificate ran from 824 to 827. Sources: [Charlemagne](https://en.wikipedia.org/wiki/Charlemagne) and the [Holy See’s biography of Eugene II](https://www.vatican.va/content/vatican/en/holy-father/eugenio-ii.html).",
+     "score": 1.0,
+     "searches": 2,
+     "turns": 3,
+     "seconds": 8.875
+    },
+    "linkup": {
+     "answer": "Charlemagne died in 814, so eleven years later was 825. The Catholic Pope at that time was **Pope Eugene II**, who served from 824 to 827. (Sources: [Britannica on Charlemagne](https://www.britannica.com/biography/Charlemagne); [Oxford Reference on Eugene II](https://www.oxfordreference.com/display/10.1093/oi/authority.20110803095800303).)",
+     "score": 1.0,
+     "searches": 3,
+     "turns": 3,
+     "seconds": 13.118
     }
    }
   }

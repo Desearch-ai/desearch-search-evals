@@ -5,7 +5,9 @@
   "desearch": 0.003,
   "exa": 0.007,
   "parallel": 0.005,
-  "tavily": 0.008
+  "tavily": 0.008,
+  "you": 0.005,
+  "linkup": 0.005
  },
  "benchmarks": [
   {
@@ -60,6 +62,30 @@
      "task_s": 23.87183333333333,
      "level": false,
      "note": "Basic search"
+    },
+    {
+     "provider": "you",
+     "score": 0.9083333333333333,
+     "margin": 0.02308919500385247,
+     "searches": 3.058333333333333,
+     "tokens": 95039.415,
+     "search_s": 1.0153046321525885,
+     "cost": 0.015291666666666665,
+     "task_s": 17.174711666666667,
+     "level": true,
+     "note": "Highlights"
+    },
+    {
+     "provider": "linkup",
+     "score": 0.8966666666666666,
+     "margin": 0.0243565727687012,
+     "searches": 3.75,
+     "tokens": 72868.255,
+     "search_s": 1.7422537777777778,
+     "cost": 0.01875,
+     "task_s": 22.72844333333333,
+     "level": true,
+     "note": "Standard search"
     }
    ]
   },
@@ -115,6 +141,30 @@
      "task_s": 60.915083333333335,
      "level": false,
      "note": "Basic search"
+    },
+    {
+     "provider": "you",
+     "score": 0.8115461678932258,
+     "margin": 0.020151572306132202,
+     "searches": 11.467777777777778,
+     "tokens": 359316.28,
+     "search_s": 0.8697911821705427,
+     "cost": 0.05733888888888889,
+     "task_s": 45.347094444444444,
+     "level": false,
+     "note": "Highlights"
+    },
+    {
+     "provider": "linkup",
+     "score": 0.7895216133514259,
+     "margin": 0.02118158077523297,
+     "searches": 16.837777777777777,
+     "tokens": 398804.9422222222,
+     "search_s": 1.6499835027055563,
+     "cost": 0.08418888888888888,
+     "task_s": 72.60624666666668,
+     "level": false,
+     "note": "Standard search"
     }
    ]
   },
@@ -170,6 +220,30 @@
      "task_s": 110.19918,
      "level": false,
      "note": "Basic search"
+    },
+    {
+     "provider": "you",
+     "score": 0.68,
+     "margin": 0.0646502962096849,
+     "searches": 20.845,
+     "tokens": 815979.365,
+     "search_s": 0.9315123530822739,
+     "cost": 0.104225,
+     "task_s": 64.97547,
+     "level": false,
+     "note": "Highlights"
+    },
+    {
+     "provider": "linkup",
+     "score": 0.685,
+     "margin": 0.06437861601494707,
+     "searches": 26.015,
+     "tokens": 651303.745,
+     "search_s": 1.6544378243321163,
+     "cost": 0.130075,
+     "task_s": 92.27805000000001,
+     "level": false,
+     "note": "Standard search"
     }
    ]
   },
@@ -225,6 +299,30 @@
      "task_s": 24.58743,
      "level": true,
      "note": "Basic search"
+    },
+    {
+     "provider": "you",
+     "score": 0.87,
+     "margin": 0.06591547314553693,
+     "searches": 4.26,
+     "tokens": 80134.83,
+     "search_s": 0.9404460093896714,
+     "cost": 0.0213,
+     "task_s": 19.523139999999998,
+     "level": false,
+     "note": "Highlights"
+    },
+    {
+     "provider": "linkup",
+     "score": 0.87,
+     "margin": 0.06591547314553693,
+     "searches": 5.35,
+     "tokens": 55536.42,
+     "search_s": 1.715151401869159,
+     "cost": 0.02675,
+     "task_s": 24.61348,
+     "level": true,
+     "note": "Standard search"
     }
    ]
   },
@@ -280,6 +378,30 @@
      "task_s": 35.50147,
      "level": false,
      "note": "Basic search"
+    },
+    {
+     "provider": "you",
+     "score": 0.64,
+     "margin": 0.09408,
+     "searches": 5.47,
+     "tokens": 139513.61,
+     "search_s": 0.9365795246800731,
+     "cost": 0.02735,
+     "task_s": 27.38712,
+     "level": false,
+     "note": "Highlights"
+    },
+    {
+     "provider": "linkup",
+     "score": 0.62,
+     "margin": 0.09513574302017092,
+     "searches": 6.63,
+     "tokens": 109027.8,
+     "search_s": 1.7463740573152338,
+     "cost": 0.03315,
+     "task_s": 35.388769999999994,
+     "level": false,
+     "note": "Standard search"
     }
    ]
   },
@@ -335,6 +457,30 @@
      "task_s": 13.82502,
      "level": true,
      "note": "Basic search"
+    },
+    {
+     "provider": "you",
+     "score": 1.0,
+     "margin": 0.0,
+     "searches": 1.76,
+     "tokens": 29969.49,
+     "search_s": 0.9284318181818182,
+     "cost": 0.0088,
+     "task_s": 12.11307,
+     "level": true,
+     "note": "Highlights"
+    },
+    {
+     "provider": "linkup",
+     "score": 0.99,
+     "margin": 0.019501753767289753,
+     "searches": 2.17,
+     "tokens": 14896.93,
+     "search_s": 1.7048755760368666,
+     "cost": 0.01085,
+     "task_s": 13.2761,
+     "level": true,
+     "note": "Standard search"
     }
    ]
   }

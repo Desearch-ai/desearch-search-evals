@@ -162,6 +162,28 @@ def test_a_failed_search_is_told_to_the_model_and_counted():
             "https://api.tavily.com/search",
             0.016,
         ),
+        (
+            "you",
+            {
+                "results": {
+                    "web": [
+                        {
+                            "url": "https://a.example",
+                            "title": "A",
+                            "contents": {"highlights": ["t"]},
+                        }
+                    ]
+                }
+            },
+            "https://ydc-index.io/v1/search",
+            0.005,
+        ),
+        (
+            "linkup",
+            {"results": [{"url": "https://a.example", "name": "A", "content": "t"}]},
+            "https://api.linkup.so/v1/search",
+            0.005,
+        ),
     ],
 )
 def test_each_provider_sends_and_reads_its_own_format(
