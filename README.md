@@ -5,13 +5,13 @@ Find out which web search API makes an AI agent most accurate.
 The same research agent answers the same questions with each provider's search. Only the search
 changes, so the provider with the highest score gave the agent the best results.
 
-**Providers:** Desearch, Exa, Parallel, Tavily
+**Providers:** Desearch, Exa, Parallel, Tavily, You.com, Linkup
 
 **Benchmarks:** BrowseComp, DeepSearchQA, AA-Omniscience, FRAMES
 
 ## Our results
 
-The [results page](https://22.desearch.ai) compares Desearch, Exa, Parallel and Tavily. Its source and
+The [results page](https://22.desearch.ai) compares Desearch, Exa, Parallel, Tavily, You.com and Linkup. Its source and
 data are in [`ui/`](ui/README.md). It also shows SealQA and SimpleQA Verified, run with the same agent;
 the command below does not include those two yet. Desearch was called on its own index directly, so a
 run through its public API can score differently.
@@ -52,7 +52,7 @@ Answers are saved as they finish. If you stop, run the same command to continue.
 
 | Option | |
 | --- | --- |
-| `--providers exa parallel` | Only these providers: `desearch`, `exa`, `parallel`, `tavily` |
+| `--providers exa parallel` | Only these providers: `desearch`, `exa`, `parallel`, `tavily`, `you`, `linkup` |
 | `--benchmarks frames dsqa` | Only these benchmarks: `browsecomp`, `dsqa`, `aa_omniscience`, `frames` |
 | `--limit 100` | Questions per benchmark, 10 by default |
 | `--all` | Every question |

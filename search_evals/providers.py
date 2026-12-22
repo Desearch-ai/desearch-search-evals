@@ -247,4 +247,74 @@ class Tavily(Provider):
         )
 
 
-PROVIDERS = {p.name: p for p in (Desearch, Exa, Parallel, Tavily)}
+class You(Provider):
+    name = "you"
+    key_env = "YOU_API_KEY"
+    url = "https://ydc-index.io/v1/search"
+    list_price = 0.005
+    description = (
+        "Search the web. Returns up to 10 results with title, url, date and highlights."
+    )
+
+    async def search(self, params: Query) -> Found:
+        data, ms = await self.post(
+            {
+                "query": params.query,
+                "count": MAX_RESULTS,
+                "safesearch": "moderate",
+                "extraction": {"extraction_mode": "highlights"},
+            }
+        )
+        results = [
+            {k: v for k, v in row.items() if v not in ("", None, [], {})}
+            for row in (data.get("results") or {}).get("web") or []
+        ]
+        return Found(results=results, ms=ms, cost=self.list_price)
+
+    @staticmethod
+    def fields(result: dict) -> tuple[str, str, str]:
+        text = [
+            *((result.get("contents") or {}).get("highlights") or []),
+            result.get("description"),
+        ]
+        return (
+            result.get("url") or "",
+            result.get("title") or "",
+            " ".join(filter(None, text)),
+        )
+
+
+class Linkup(Provider):
+    name = "linkup"
+    key_env = "LINKUP_API_KEY"
+    key_header = "Authorization"
+    key_prefix = "Bearer "
+    url = "https://api.linkup.so/v1/search"
+    list_price = 0.005
+    description = "Search the web. Returns up to 10 results with name, url and content."
+
+    async def search(self, params: Query) -> Found:
+        data, ms = await self.post(
+            {
+                "q": params.query,
+                "depth": "standard",
+                "outputType": "searchResults",
+                "maxResults": MAX_RESULTS,
+            }
+        )
+        results = [
+            {k: v for k, v in row.items() if v not in ("", None, [], {})}
+            for row in data.get("results") or []
+        ]
+        return Found(results=results, ms=ms, cost=self.list_price)
+
+    @staticmethod
+    def fields(result: dict) -> tuple[str, str, str]:
+        return (
+            result.get("url") or "",
+            result.get("name") or "",
+            result.get("content") or "",
+        )
+
+
+PROVIDERS = {p.name: p for p in (Desearch, Exa, Parallel, Tavily, You, Linkup)}
