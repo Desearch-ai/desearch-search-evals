@@ -33,6 +33,7 @@ def row(provider: str, records: list[dict], asked: int) -> dict:
     scores = [r["score"] for r in graded]
     searches = sum(r["searches"] for r in graded)
     errors = sum(r["search_errors"] for r in graded)
+    timed = [r["search_ms"] for r in graded if r["search_ms"] is not None]
     return {
         "provider": provider,
         "score": mean(scores),
@@ -42,9 +43,7 @@ def row(provider: str, records: list[dict], asked: int) -> dict:
         "searches": mean(r["searches"] for r in graded),
         "failed_searches": errors,
         "tokens": mean(r["tokens_in"] for r in graded),
-        "search_s": sum(r["search_ms"] for r in graded)
-        / 1000
-        / max(1, searches - errors),
+        "search_s": sum(timed) / 1000 / max(1, searches - errors) if timed else None,
         "cost": mean(r["search_cost_usd"] for r in graded),
     }
 
@@ -55,6 +54,10 @@ def ranked(rows: list[dict], key: str = "score") -> list[dict]:
 
 def percent(value: float | None) -> str:
     return "-" if value is None else f"{100 * value:.1f}"
+
+
+def seconds(value: float | None) -> str:
+    return "-" if value is None else f"{value:.2f}s"
 
 
 def build(out: Path, providers: list[str], questions: dict[str, list[str]]) -> str:
@@ -104,6 +107,6 @@ def build(out: Path, providers: list[str], questions: dict[str, list[str]]) -> s
             lines.append(
                 f"| {r['provider']} | {percent(r['score'])} | ±{100 * r['margin']:.0f} "
                 f"| {graded} | {r['searches']:.1f} | {r['failed_searches']} "
-                f"| {r['tokens']:,.0f} | {r['search_s']:.2f}s | ${r['cost']:.4f} |"
+                f"| {r['tokens']:,.0f} | {seconds(r['search_s'])} | ${r['cost']:.4f} |"
             )
     return "\n".join(lines) + "\n"

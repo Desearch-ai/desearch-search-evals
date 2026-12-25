@@ -5,7 +5,8 @@ Find out which web search API makes an AI agent most accurate.
 The same research agent answers the same questions with each provider's search. Only the search
 changes, so the provider with the highest score gave the agent the best results.
 
-**Providers:** Desearch, Exa, Parallel, Tavily, You.com, Linkup
+**Providers:** Desearch, Exa, Parallel, Tavily, You.com, Linkup, TinyFish, DeepSeek, Brave, and OpenAI's
+web search tool
 
 **Benchmarks:** BrowseComp, DeepSearchQA, AA-Omniscience, FRAMES
 
@@ -14,8 +15,8 @@ changes, so the provider with the highest score gave the agent the best results.
 The [results page](https://22.desearch.ai) compares Desearch, Exa, Parallel, Tavily, You.com, Linkup, TinyFish,
 DeepSeek, Brave and OpenAI's web search tool. Its source and data are in [`ui/`](ui/README.md). It also
 shows SealQA and SimpleQA Verified, run with the same agent; the command below does not include those
-two benchmarks or the last four providers yet. Desearch was called on its own index directly, so a
-run through its public API can score differently.
+two benchmarks yet. Desearch was called on its own index directly, so a run through its public API
+can score differently.
 
 ## Run it
 
@@ -34,7 +35,8 @@ uv run search-evals
 ```
 
 This asks 10 questions per benchmark with every provider that has a key, then prints the
-leaderboard and saves it to `results/leaderboard.md`:
+leaderboard and saves it to `results/leaderboard.md`. OpenAI's web search tool uses your OpenAI key,
+so it always runs unless you choose providers with `--providers`:
 
 ```text
 | | Provider | Average | BrowseComp | DeepSearchQA | AA-Omniscience | FRAMES |
@@ -53,7 +55,7 @@ Answers are saved as they finish. If you stop, run the same command to continue.
 
 | Option | |
 | --- | --- |
-| `--providers exa parallel` | Only these providers: `desearch`, `exa`, `parallel`, `tavily`, `you`, `linkup` |
+| `--providers exa parallel` | Only these providers: `desearch`, `exa`, `parallel`, `tavily`, `you`, `linkup`, `tinyfish`, `deepseek`, `brave`, `openai` |
 | `--benchmarks frames dsqa` | Only these benchmarks: `browsecomp`, `dsqa`, `aa_omniscience`, `frames` |
 | `--limit 100` | Questions per benchmark, 10 by default |
 | `--all` | Every question |
@@ -76,6 +78,9 @@ Typical use per question:
 
 The command prints a token estimate when it starts.
 
+OpenAI's web search tool is billed to your OpenAI key: $0.01 per search call, plus the pages it reads
+as input tokens. It makes fewer searches than the agent, about 1 to 8 per question.
+
 ## Reading the leaderboard
 
 - **Score** is the percent of correct answers. For DeepSearchQA it is F1, because an answer can be a
@@ -92,6 +97,12 @@ The command prints a token estimate when it starts.
   [`settings.py`](search_evals/settings.py).
 - **Provider settings:** each API is called the way its provider recommends for agents, with 10
   results. The exact requests are in [`providers.py`](search_evals/providers.py).
+- **OpenAI web search:** OpenAI has no search API that returns results, so it is tested as a whole.
+  The same model searches, reads and answers in one call with OpenAI's web search tool. The agent,
+  the page reader, the turn limit and the leak filter do not apply, and its search time is not
+  measured.
+- **TinyFish free plan:** it allows 30 searches a minute, so run it alone with `--concurrency 1`,
+  or use a paid plan.
 - **Grading:** `gpt-5.6-luna` with each benchmark's own published grading prompt.
 - **Questions:** downloaded from the benchmark authors at a fixed version. Everyone gets the same
   ones for the same `--limit`.

@@ -80,7 +80,7 @@ def choose_providers(asked: list[str] | None) -> list[str]:
         keys = ", ".join(PROVIDERS[name].key_env for name in missing)
         raise ValueError(f"missing in .env: {keys}")
     chosen = list(asked or (name for name in PROVIDERS if name not in missing))
-    if not chosen:
+    if chosen == ["openai"] and not asked:
         raise ValueError("no provider key found; copy .env.example to .env and add one")
     for name in missing:
         print(f"Skipping {name}: {PROVIDERS[name].key_env} is not set")
