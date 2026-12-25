@@ -24,6 +24,7 @@ export interface Summary {
   model: string;
   turns: number;
   prices?: Record<string, number>;
+  footnote?: string;
   benchmarks: Benchmark[];
 }
 

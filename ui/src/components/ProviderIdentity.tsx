@@ -5,8 +5,22 @@ import parallel from "../assets/logos/parallel.png";
 import tavily from "../assets/logos/tavily.png";
 import you from "../assets/logos/you.png";
 import linkup from "../assets/logos/linkup.png";
+import tinyfish from "../assets/logos/tinyfish.png";
+import deepseek from "../assets/logos/deepseek.png";
+import brave from "../assets/logos/brave.png";
+import openai from "../assets/logos/openai.png";
 
-const LOGOS: Record<string, string> = { exa, parallel, tavily, you, linkup };
+const LOGOS: Record<string, string> = {
+  exa,
+  parallel,
+  tavily,
+  you,
+  linkup,
+  tinyfish,
+  deepseek,
+  brave,
+  openai,
+};
 
 export function ProviderIdentity({ id, note }: { id: string; note?: string }) {
   return (

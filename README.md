@@ -11,9 +11,10 @@ changes, so the provider with the highest score gave the agent the best results.
 
 ## Our results
 
-The [results page](https://22.desearch.ai) compares Desearch, Exa, Parallel, Tavily, You.com and Linkup. Its source and
-data are in [`ui/`](ui/README.md). It also shows SealQA and SimpleQA Verified, run with the same agent;
-the command below does not include those two yet. Desearch was called on its own index directly, so a
+The [results page](https://22.desearch.ai) compares Desearch, Exa, Parallel, Tavily, You.com, Linkup, TinyFish,
+DeepSeek, Brave and OpenAI's web search tool. Its source and data are in [`ui/`](ui/README.md). It also
+shows SealQA and SimpleQA Verified, run with the same agent; the command below does not include those
+two benchmarks or the last four providers yet. Desearch was called on its own index directly, so a
 run through its public API can score differently.
 
 ## Run it

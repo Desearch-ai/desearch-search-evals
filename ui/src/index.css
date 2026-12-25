@@ -1570,75 +1570,95 @@ details[open] > summary > .disclosure-icon {
 }
 .matrix th,
 .matrix td {
-  padding: 18px 8px;
-  text-align: left;
+  min-width: 92px;
+  padding: 16px 10px;
   border-bottom: 1px solid var(--color-border);
-  min-width: 120px;
+  text-align: left;
 }
 .matrix tr > :first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  min-width: 200px;
   padding-left: 24px;
+  background: white;
 }
 .matrix tr > :last-child {
   padding-right: 24px;
 }
+.matrix tbody tr:last-child > * {
+  border-bottom: 0;
+}
 .matrix thead th {
+  vertical-align: bottom;
+  font-size: 13px;
   font-weight: 500;
   color: var(--color-text-muted);
 }
-.matrix tbody:last-child tr:last-child > * {
-  border-bottom: 0;
-}
-.matrix tbody tr {
-  cursor: pointer;
-}
-.matrix tbody tr:hover,
-.matrix tr.is-selected {
-  background: color-mix(in srgb, var(--color-brand) 5%, transparent);
-}
-.matrix tr.is-selected th {
-  box-shadow: inset 3px 0 0 var(--color-brand);
-}
-.matrix th button {
+.matrix thead button {
   display: block;
+  width: 100%;
   padding: 0;
   border: 0;
   background: none;
   color: inherit;
-  font: 600 15px/1.4 var(--font-sans);
+  font: inherit;
   text-align: left;
   cursor: pointer;
 }
-.matrix th small {
-  font-size: 12.5px;
-  font-weight: 400;
-  color: var(--color-text-muted);
+.matrix-name {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font: 600 14px/1.35 var(--font-sans);
 }
-.matrix td strong {
-  font-size: 17px;
+.matrix thead button:hover .matrix-name,
+.matrix th[aria-sort] .matrix-name {
+  color: var(--color-text);
+}
+.matrix thead small {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: 400;
+}
+.matrix tbody th {
   font-weight: 500;
 }
-.matrix td.is-best strong {
-  font-weight: 750;
+.matrix .provider-identity {
+  gap: 10px;
 }
-.matrix-track {
+.matrix .provider-transport {
   display: block;
-  height: 4px;
-  margin-top: 6px;
-  border-radius: 2px;
-  background: var(--color-border);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--color-text-muted);
+  white-space: nowrap;
 }
-.matrix-track > span {
-  display: block;
-  height: 100%;
-  border-radius: 2px;
-  background: #98a2b3;
+.matrix td strong {
+  font-size: 16px;
+  font-weight: 450;
+  color: #566070;
 }
-.matrix td.is-desearch .matrix-track > span {
-  background: var(--color-brand);
+.matrix td.is-best strong,
+.matrix td.is-mean strong {
+  font-weight: 700;
+  color: var(--color-text);
+}
+.matrix tr.is-desearch > * {
+  background: color-mix(in srgb, var(--color-brand) 6%, white);
 }
 .matrix-empty {
   font-size: 13px;
   color: var(--color-text-muted);
+}
+.matrix-note {
+  border-top: 1px solid var(--color-border);
+}
+.matrix-note + .matrix-note {
+  padding-top: 0;
+  border-top: 0;
 }
 .detail-header {
   margin: 36px 0 14px;
@@ -1652,34 +1672,7 @@ details[open] > summary > .disclosure-icon {
   margin: 4px 0 0;
   color: var(--color-text-muted);
 }
-.matrix-key {
-  margin: 0;
-  padding: 12px 24px;
-  border-top: 1px solid var(--color-border);
-  font-size: 12.5px;
-  color: var(--color-text-muted);
-}
 
-.matrix thead .provider-identity {
-  gap: 8px;
-}
-.matrix thead .provider-transport {
-  display: block;
-  font-family: var(--font-mono);
-  font-size: 11px;
-  white-space: nowrap;
-}
-
-.matrix tbody tr {
-  cursor: default;
-}
-.matrix tbody tr:hover {
-  background: none;
-}
-.matrix-name {
-  display: block;
-  font: 600 15px/1.4 var(--font-sans);
-}
 .pills {
   display: flex;
   flex-wrap: wrap;
@@ -1761,7 +1754,8 @@ details[open] > summary > .disclosure-icon {
 .overall strong.is-best {
   font-weight: 750;
 }
-.overall-scope {
+.overall-scope,
+.matrix-note {
   margin: 0;
   padding: 12px 24px;
   font-size: 12.5px;
@@ -1780,7 +1774,25 @@ details[open] > summary > .disclosure-icon {
     font-size: 14px;
   }
   .overall-head,
-  .overall-scope {
+  .overall-scope,
+  .matrix-note {
     padding-inline: 16px;
+  }
+  .matrix th,
+  .matrix td {
+    min-width: 78px;
+    padding: 12px 8px;
+  }
+  .matrix tr > :first-child {
+    min-width: 112px;
+    max-width: 112px;
+    padding-left: 16px;
+    box-shadow: inset -1px 0 0 var(--color-border);
+  }
+  .matrix .provider-transport {
+    white-space: normal;
+  }
+  .matrix td strong {
+    font-size: 15px;
   }
 }

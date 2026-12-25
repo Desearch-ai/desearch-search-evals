@@ -8,21 +8,16 @@ export interface Measure {
   value: (scores: Scores) => number | null;
   show: (value: number) => string;
   lowerIsBetter: boolean;
-  benchmarks?: string[];
-  scope?: string;
 }
 
 export const MEASURES: Measure[] = [
   {
-    id: "index",
-    label: "Index",
-    note: "Mean of the DeepSearchQA, BrowseComp and AA-Omniscience scores",
+    id: "mean",
+    label: "Average",
+    note: "Mean of every benchmark's score",
     value: (s) => s.score * 100,
     show: (v) => formatValue(v, "number"),
     lowerIsBetter: false,
-    benchmarks: ["dsqa", "browsecomp", "aa_omniscience"],
-    scope:
-      "Calculated like the Artificial Analysis Search Index, from the runs on this page.",
   },
   {
     id: "cost",

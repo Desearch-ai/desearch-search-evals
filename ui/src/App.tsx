@@ -7,6 +7,7 @@ import { HeaderLinks } from "./components/HeaderLinks";
 import { QuestionBrowser } from "./components/QuestionBrowser";
 import { averages } from "./average";
 import { MEASURES } from "./measures";
+import { providerName } from "./providers";
 import { Pills } from "./components/Pills";
 import { OverallChart } from "./components/OverallChart";
 import { ScoreMatrix } from "./components/ScoreMatrix";
@@ -65,16 +66,27 @@ function Results({ summary }: { summary: Summary }) {
   const [browsed, setBrowsed] = useState(browsable[0]?.id);
   const [chosen, setChosen] = useState(MEASURES[0].id);
   const measure = MEASURES.find((m) => m.id === chosen) ?? MEASURES[0];
-  const pool = benchmarks.filter(
-    (b) => !measure.benchmarks || measure.benchmarks.includes(b.id),
-  );
-  const { rows, shared } = averages(pool);
-  const everyBenchmark = shared.length === pool.length;
+  const { rows, shared, missing } = averages(benchmarks);
+  const base =
+    shared.length === benchmarks.length
+      ? `Mean of all ${benchmarks.length} benchmarks.`
+      : `Mean of the ${shared.length} benchmarks every provider has run.`;
+  const leftOut = missing.length
+    ? ` Left out until every benchmark is run: ${missing.map(providerName).join(", ")}.`
+    : "";
+  const measured = rows.filter((row) => measure.value(row) != null);
+  const unmeasured = rows
+    .filter((row) => measure.value(row) == null)
+    .map((row) => providerName(row.provider));
+  const notMeasured = unmeasured.length
+    ? ` Not measured for: ${unmeasured.join(", ")}.`
+    : "";
 
   return (
     <div className="bench-content">
       <section className="panel" aria-label="Score by benchmark">
         <ScoreMatrix benchmarks={benchmarks} prices={summary.prices ?? {}} />
+        {summary.footnote && <p className="matrix-note">{summary.footnote}</p>}
       </section>
 
       <section aria-labelledby="overall-title">
@@ -88,15 +100,9 @@ function Results({ summary }: { summary: Summary }) {
           onChange={setChosen}
         />
         <OverallChart
-          rows={rows}
+          rows={measured}
           measure={measure}
-          scope={
-            everyBenchmark && measure.scope
-              ? measure.scope
-              : everyBenchmark
-                ? `Mean of all ${pool.length} benchmarks.`
-                : `Mean of the ${shared.length} benchmarks every provider has run.`
-          }
+          scope={base + leftOut + notMeasured}
         />
       </section>
 
