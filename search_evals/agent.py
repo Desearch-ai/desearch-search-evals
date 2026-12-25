@@ -23,7 +23,7 @@ from stirrup.utils.logging import AgentLoggerBase
 from search_evals.datasets import Task
 from search_evals.graders import BC_QUERY_TEMPLATE
 from search_evals.leaks import leaked
-from search_evals.providers import AccountError, Provider
+from search_evals.providers import AccountError, OpenAIWebSearch, Provider
 from search_evals.settings import (
     EFFORT,
     FETCH_MAX_CHARS,
@@ -43,6 +43,16 @@ Question: {question}"""
 FULL_ANSWER = """Today is {today}. Complete the task below. You can search the web with web_search and read a page from the search results with web_fetch.
 
 When you have enough information, call finish with your complete final answer.
+
+{question}"""
+ONE_CALL_SHORT = """Today is {today}. Answer the question below. You can search the web.
+
+Give your final answer: short, specific, and without hedging between several answers.
+
+Question: {question}"""
+ONE_CALL_FULL = """Today is {today}. Complete the task below. You can search the web.
+
+Give your complete final answer.
 
 {question}"""
 
@@ -83,13 +93,17 @@ class FinishParams(BaseModel):
     answer: Annotated[str, Field(description="Your final answer to the question")]
 
 
-def prompt(benchmark: str, task: Task, today: str) -> str:
+def prompt(benchmark: str, task: Task, today: str, one_call: bool = False) -> str:
+    """The question as the agent gets it, or as a model that searches by itself gets it."""
+    short, full = (
+        (ONE_CALL_SHORT, ONE_CALL_FULL) if one_call else (SHORT_ANSWER, FULL_ANSWER)
+    )
     if benchmark == "aa_omniscience":
-        return SHORT_ANSWER.format(today=today, question=task.question)
+        return short.format(today=today, question=task.question)
     question = task.question
     if benchmark == "browsecomp":
         question = BC_QUERY_TEMPLATE.format(Question=question)
-    return FULL_ANSWER.format(today=today, question=question)
+    return full.format(today=today, question=question)
 
 
 def pdf_text(data: bytes) -> str:
@@ -201,8 +215,59 @@ def make_tools(
     )
 
 
-async def answer(benchmark: str, task: Task, provider: Provider) -> dict[str, Any]:
+async def answer_in_one_call(
+    benchmark: str, task: Task, provider: OpenAIWebSearch
+) -> dict[str, Any]:
+    """Ask a model that searches by itself; the record has the agent's fields."""
+    today = dt.datetime.now(dt.UTC).date().isoformat()
+    question = prompt(benchmark, task, today, one_call=True)
+    empty = {"answer": "", "searches": [], "opens": [], "tokens_in": 0, "tokens_out": 0}
+
+    started = time.perf_counter()
+    try:
+        got = await asyncio.wait_for(provider.answer(question), QUESTION_TIMEOUT_S)
+    except TimeoutError:
+        got = None
+    wall_ms = (time.perf_counter() - started) * 1000
+
+    found = got or empty
+    searches = [
+        {
+            "query": s["query"],
+            "ms": None,
+            "cost": provider.list_price,
+            "results": [{"url": url, "title": "", "text": ""} for url in s["urls"]],
+        }
+        for s in found["searches"]
+    ]
+    return {
+        "id": task.id,
+        "answer": found["answer"],
+        "today": today,
+        "timed_out": got is None,
+        "turns": 1,
+        "searches": len(searches),
+        "search_errors": 0,
+        "fetches": len(found["opens"]),
+        "leaks_removed": 0,
+        "wall_ms": round(wall_ms),
+        "search_ms": None,
+        "fetch_ms": None,
+        "tokens_in": found["tokens_in"],
+        "tokens_out": found["tokens_out"],
+        "search_cost_usd": provider.list_price * len(searches),
+        "search_log": searches,
+        "fetch_log": found["opens"],
+    }
+
+
+async def answer(
+    benchmark: str, task: Task, provider: Provider | OpenAIWebSearch
+) -> dict[str, Any]:
     """Run the agent on one question; returns its answer, effort and search log."""
+    if isinstance(provider, OpenAIWebSearch):
+        return await answer_in_one_call(benchmark, task, provider)
+
     trace = Trace()
     today = dt.datetime.now(dt.UTC).date().isoformat()
     client = OpenResponsesClient(

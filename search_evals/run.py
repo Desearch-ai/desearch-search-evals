@@ -10,7 +10,7 @@ from search_evals import settings
 from search_evals.agent import answer
 from search_evals.datasets import Task, tasks
 from search_evals.graders import Judge, grade
-from search_evals.providers import AccountError, Provider
+from search_evals.providers import AccountError, OpenAIWebSearch, Provider
 
 
 def write_json(path: Path, value: object) -> None:
@@ -53,7 +53,7 @@ async def grade_into(record: dict, benchmark: str, task: Task, judge: Judge) -> 
 
 
 async def run_provider(
-    provider: Provider,
+    provider: Provider | OpenAIWebSearch,
     questions: dict[str, list[str]],
     out: Path,
     judge: Judge,
@@ -108,7 +108,7 @@ async def run_provider(
 
 
 async def run_all(
-    providers: list[Provider],
+    providers: list[Provider | OpenAIWebSearch],
     questions: dict[str, list[str]],
     out: Path,
     concurrency: int,

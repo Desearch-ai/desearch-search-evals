@@ -12,7 +12,14 @@ from search_evals import agent, cli, datasets, graders, leaderboard, run, settin
 from search_evals.agent import FetchParams, Trace, make_tools
 from search_evals.datasets import Task
 from search_evals.leaks import leaked
-from search_evals.providers import PROVIDERS, AccountError, Found, Query
+from search_evals.providers import (
+    PROVIDERS,
+    AccountError,
+    Found,
+    OpenAIWebSearch,
+    Query,
+    one_call_view,
+)
 
 
 class FakeProvider:
@@ -184,6 +191,40 @@ def test_a_failed_search_is_told_to_the_model_and_counted():
             "https://api.linkup.so/v1/search",
             0.005,
         ),
+        (
+            "tinyfish",
+            {"results": [{"url": "https://a.example", "title": "A", "snippet": "t"}]},
+            "https://api.search.tinyfish.ai/",
+            0.005,
+        ),
+        (
+            "deepseek",
+            {
+                "results": [
+                    {
+                        "url": "https://a.example",
+                        "title": "A",
+                        "summary": "t",
+                        "site_icon": "https://a.example/icon.png",
+                    }
+                ]
+            },
+            "https://api.deepseek.com/v1/tools/search",
+            0.00075,
+        ),
+        (
+            "brave",
+            {
+                "grounding": {
+                    "generic": [
+                        {"url": "https://a.example", "title": "A", "snippets": ["t"]}
+                    ]
+                },
+                "sources": {"https://a.example": {"age": ["2026-01-01"]}},
+            },
+            "https://api.search.brave.com/res/v1/llm/context",
+            0.005,
+        ),
     ],
 )
 def test_each_provider_sends_and_reads_its_own_format(
@@ -192,8 +233,10 @@ def test_each_provider_sends_and_reads_its_own_format(
     sent = {}
 
     def handler(request):
-        sent["url"] = str(request.url)
-        sent["body"] = json.loads(request.content)
+        sent["url"] = str(request.url.copy_with(query=None))
+        sent["body"] = (
+            json.loads(request.content) if request.content else dict(request.url.params)
+        )
         return httpx.Response(200, json=reply)
 
     provider = provider_for(name, monkeypatch, handler)
@@ -208,6 +251,19 @@ def test_each_provider_sends_and_reads_its_own_format(
     assert sent["url"] == url and "q" in json.dumps(sent["body"])
     assert found.cost == cost
     assert provider.fields(found.results[0]) == ("https://a.example", "A", "t")
+    assert "site_icon" not in found.results[0]
+
+
+@pytest.mark.parametrize(
+    ("name", "reply"),
+    [("tinyfish", "free_allowance_exhausted"), ("brave", "QUOTA_LIMITED")],
+)
+def test_a_spent_allowance_stops_the_run_without_retries(name, reply, monkeypatch):
+    replies = [httpx.Response(429, text=reply)]
+    provider = provider_for(name, monkeypatch, lambda request: replies.pop(0))
+
+    with pytest.raises(AccountError):
+        asyncio.run(provider.search(Query(query="q")))
 
 
 def test_a_rate_limited_search_is_retried(monkeypatch):
@@ -365,7 +421,8 @@ AAO = ["--benchmarks", "aa_omniscience"]
 def test_one_command_runs_every_provider_with_a_key(harness, capsys):
     cli.main(AAO)
 
-    assert {name for name, _ in harness} == {"exa", "tavily"} and len(harness) == 6
+    asked = {name for name, _ in harness}
+    assert asked == {"exa", "tavily", "openai"} and len(harness) == 9
     shown = capsys.readouterr().out
     assert "Skipping desearch: DESEARCH_API_KEY is not set" in shown
     assert "| 1 | exa | 100.0 | 100.0 |" in shown
@@ -385,6 +442,10 @@ def test_a_rerun_only_asks_what_is_missing(harness):
 def test_missing_keys_are_explained(harness, monkeypatch):
     with pytest.raises(SystemExit, match="PARALLEL_API_KEY"):
         cli.main(["--providers", "parallel"])
+    monkeypatch.delenv("EXA_API_KEY")
+    monkeypatch.delenv("TAVILY_API_KEY")
+    with pytest.raises(SystemExit, match="no provider key found"):
+        cli.main([])
     monkeypatch.delenv("OPENAI_API_KEY")
     with pytest.raises(SystemExit, match="OPENAI_API_KEY"):
         cli.main([])
@@ -446,6 +507,15 @@ def test_the_best_average_leads(tmp_path):
     assert "| exa | 50.0 | ±98 | 2/2 | 3.0 | 0 | 1,000 | 0.30s | $0.0150 |" in text
 
 
+def test_a_search_time_that_was_not_measured_shows_as_a_dash(tmp_path):
+    path = run.answer_path(tmp_path, "frames", "openai", "q1")
+    run.write_json(path, record("q1") | {"score": 1, "search_ms": None})
+
+    text = leaderboard.build(tmp_path, ["openai"], {"frames": ["q1"]})
+
+    assert "| openai | 100.0 | ±100 | 1/1 | 3.0 | 0 | 1,000 | - | $0.0150 |" in text
+
+
 def test_prompts_follow_each_benchmark():
     task = Task("t", "Which river?", "gold", {})
     assert "short, specific" in agent.prompt("aa_omniscience", task, "2026-01-01")
@@ -453,6 +523,9 @@ def test_prompts_follow_each_benchmark():
     for benchmark in settings.BENCHMARKS:
         text = agent.prompt(benchmark, task, "2026-01-01")
         assert "Which river?" in text and "2026-01-01" in text and "gold" not in text
+        alone = agent.prompt(benchmark, task, "2026-01-01", one_call=True)
+        assert "Which river?" in alone and "web_fetch" not in alone
+        assert "finish" not in alone
 
 
 class ScriptedModel:
@@ -540,3 +613,79 @@ def test_the_page_gets_shared_questions_and_no_browsecomp_text(tmp_path, monkeyp
     assert summary["benchmarks"][0]["questions"] == 1
     assert not (folder / "browsecomp.json").exists()
     assert "Secret?" not in (folder / "summary.json").read_text()
+
+
+ONE_CALL = {
+    "output": [
+        {"type": "reasoning", "summary": []},
+        {
+            "type": "web_search_call",
+            "action": {
+                "type": "search",
+                "queries": ["bridge opening", "bridge 1932"],
+                "sources": [{"url": "https://a.example"}, {"url": None}],
+            },
+        },
+        {
+            "type": "web_search_call",
+            "action": {"type": "open_page", "url": "https://a.example"},
+        },
+        {"type": "message", "content": [{"type": "output_text", "text": " 1932 "}]},
+    ],
+    "usage": {"input_tokens": 900, "output_tokens": 40},
+}
+
+
+def test_a_one_call_reply_is_read_into_searches_opens_and_the_answer():
+    got = one_call_view(ONE_CALL)
+
+    assert got["answer"] == "1932"
+    assert got["searches"] == [
+        {"query": "bridge opening; bridge 1932", "urls": ["https://a.example"]}
+    ]
+    assert got["opens"] == [{"url": "https://a.example", "kind": "open_page"}]
+    assert (got["tokens_in"], got["tokens_out"]) == (900, 40)
+
+
+class FakeResponses:
+    def __init__(self):
+        self.sent = {}
+
+    async def create(self, **request):
+        self.sent = request
+        return type("Reply", (), {"model_dump": lambda self: ONE_CALL})()
+
+
+def one_call_provider(monkeypatch):
+    monkeypatch.setenv("OPENAI_API_KEY", "test")
+    provider = OpenAIWebSearch()
+    provider.client = type("Client", (), {"responses": FakeResponses()})()
+    return provider
+
+
+def test_openai_web_search_answers_in_one_call_with_no_agent(monkeypatch):
+    provider = one_call_provider(monkeypatch)
+    task = Task("q1", "When did the bridge open?", "1932", {})
+
+    saved = asyncio.run(agent.answer("frames", task, provider))
+
+    sent = provider.client.responses.sent
+    assert sent["model"] == settings.MODEL and sent["tools"][0]["type"] == "web_search"
+    assert "When did the bridge open?" in sent["input"] and "1932" not in sent["input"]
+    assert saved["answer"] == "1932" and not saved["timed_out"]
+    assert (saved["turns"], saved["searches"], saved["fetches"]) == (1, 1, 1)
+    assert saved["search_ms"] is None and saved["search_cost_usd"] == 0.01
+    assert saved["search_log"][0]["results"][0]["url"] == "https://a.example"
+
+
+def test_a_one_call_question_over_the_time_limit_is_saved_as_unanswered(monkeypatch):
+    async def slow(**request):
+        await asyncio.sleep(5)
+
+    provider = one_call_provider(monkeypatch)
+    monkeypatch.setattr(provider.client.responses, "create", slow)
+    monkeypatch.setattr(agent, "QUESTION_TIMEOUT_S", 0.05)
+
+    saved = asyncio.run(agent.answer("frames", Task("q1", "Q", "A", {}), provider))
+
+    assert saved["timed_out"] and saved["answer"] == "" and saved["searches"] == 0
